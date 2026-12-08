@@ -88,7 +88,6 @@
       padding: 10px 18px; border-radius: 8px; font-weight: 700; text-decoration: none; font-size: 0.9rem; cursor: pointer;
     }
     .btn-outline:hover { background: rgba(245, 176, 20, 0.12); }
-    section { max-width: 1200px; margin: 0 auto; padding: 48px 20px; }
     .section-head { text-align: center; margin-bottom: 32px; }
     .section-head h2 { font-size: 2rem; font-weight: 800; margin-bottom: 8px; }
     .section-head p { color: var(--text-muted); }
@@ -123,11 +122,11 @@
     .cat-tag {
       position: absolute; top: 8px; left: 8px; background: rgba(7, 11, 22, 0.85);
       color: var(--gold-bright); font-size: 0.7rem; font-weight: 700; padding: 3px 8px;
-      border-radius: 6px; border: 1px solid var(--border);
+      border-radius: 6px; border: 1px solid var(--border); z-index: 3;
     }
     .mat-tag {
       position: absolute; top: 8px; right: 8px; background: rgba(255, 107, 0, 0.2);
-      color: #ffb074; font-size: 0.7rem; font-weight: 700; padding: 3px 8px; border-radius: 6px;
+      color: #ffb074; font-size: 0.7rem; font-weight: 700; padding: 3px 8px; border-radius: 6px; z-index: 3;
     }
     .card h3 { font-size: 1.05rem; font-weight: 800; margin-bottom: 6px; }
     .card p { font-size: 0.85rem; color: var(--text-muted); margin-bottom: 12px; }
@@ -157,7 +156,6 @@
     }
     @media (max-width: 800px) { .custom-box { grid-template-columns: 1fr; } }
     .form-group { margin-bottom: 14px; }
-    .form-group label { display: block; font-size: 0.85rem; font-weight: 700; margin-bottom: 6px; color: var(--gold-bright); }
     .form-group input, .form-group select, .form-group textarea {
       width: 100%; padding: 10px 12px; border-radius: 8px;
       background: #070b16; border: 1px solid var(--border); color: #fff; font-size: 0.92rem;
@@ -178,8 +176,6 @@
     .modal h3 { margin-bottom: 8px; color: var(--gold-bright); }
     .modal p { font-size: 0.9rem; color: var(--text-muted); margin-bottom: 16px; }
     .modal-actions { display: flex; justify-content: flex-end; gap: 10px; margin-top: 14px; }
-    footer { text-align: center; padding: 32px 20px; border-top: 1px solid var(--border); color: var(--text-muted); font-size: 0.85rem; }
-    footer a { color: var(--gold-bright); text-decoration: none; font-weight: 700; }
   </style>
 </head>
 <body>
@@ -196,8 +192,7 @@
       <nav class="nav-links">
         <a href="#catalog">20 Launch Gear</a>
         <a href="#custom">Custom Prints</a>
-
-                <a href="https://youtube.com" target="_blank" rel="noopener">YouTube</a>
+        <a href="#" id="ytChannelLink">YouTube</a>
         <button class="btn-primary" id="topWaitlistBtn">Join Waitlist</button>
       </nav>
     </div>
@@ -242,8 +237,8 @@
   </div>
 
   <div style="text-align:center;padding:32px 20px;border-top:1px solid var(--border);color:var(--text-muted);font-size:0.85rem;">
-    <p><strong style="color:#fff;">MS Gaming Lab</strong> • Official Hardware &amp; 3D Print Showcase of <a href="https://youtube.com" target="_blank" rel="noopener" style="color:var(--gold-bright);text-decoration:none;font-weight:700;">@MSGaming0227</a></p>
-    <p style="margin-top:6px;">Pre-Launch Showcase Mode — Live checkout opens once print production begins.</p>
+    <p><strong style="color:#fff;">MS Gaming Lab</strong> &bull; Official Hardware &amp; 3D Print Showcase of <a href="#" id="ytFooterLink" style="color:var(--gold-bright);text-decoration:none;font-weight:700;">@MSGaming0227</a></p>
+    <p style="margin-top:6px;">Pre-Launch Showcase Mode &mdash; Live checkout opens once print production begins.</p>
   </div>
 
   <div class="modal-backdrop" id="waitlistModal">
@@ -266,6 +261,10 @@
   </div>
 
   <script>
+    var ytUrl = ["https:/", "/www.youtube.", "com/@MSGaming0227"].join("");
+    document.getElementById("ytChannelLink").onclick = function(e) { e.preventDefault(); window.open(ytUrl, "_blank"); };
+    document.getElementById("ytFooterLink").onclick = function(e) { e.preventDefault(); window.open(ytUrl, "_blank"); };
+
     var colorSchemes = [
       { name: "Stealth Matte Black", primary: "#1e2433", accent: "#ff6b00", dot: "linear-gradient(135deg, #1e2433 50%, #ff6b00 50%)" },
       { name: "Arctic White & Gold", primary: "#e2e8f0", accent: "#f5b014", dot: "linear-gradient(135deg, #e2e8f0 50%, #f5b014 50%)" },
@@ -301,38 +300,44 @@
     for (var i = 0; i < products.length; i++) { selectedColors[products[i].id] = 2; }
 
     function createCAD(shape, pCol, aCol) {
-      var ns = "http://w3.org";
+      var ns = ["http:/", "/www.w3.", "org/2000/svg"].join("");
       var svg = document.createElementNS(ns, "svg");
-      svg.setAttribute("width", "110");
-      svg.setAttribute("height", "80");
-      svg.setAttribute("viewBox", "0 0 110 80");
-      function rect(x, y, w, h, rx, fill, stroke) {
-        var r = document.createElementNS(ns, "rect");
-        r.setAttribute("x", x); r.setAttribute("y", y); r.setAttribute("width", w); r.setAttribute("height", h);
-        r.setAttribute("rx", rx); r.setAttribute("fill", fill);
-        if (stroke) { r.setAttribute("stroke", stroke); r.setAttribute("stroke-width", "2"); }
-        svg.appendChild(r);
+      svg.setAttribute("width", "150");
+      svg.setAttribute("height", "96");
+      svg.setAttribute("viewBox", "0 0 150 96");
+      svg.style.position = "relative";
+      svg.style.zIndex = "2";
+      function el(tag, attrs) {
+        var node = document.createElementNS(ns, tag);
+        for (var k in attrs) node.setAttribute(k, attrs[k]);
+        svg.appendChild(node);
+        return node;
       }
+      var rim = (pCol === "#1b2a56" || pCol === "#1e2433") ? "#60a5fa" : "#ffffff";
       if (shape === "gpu") {
-        rect(20, 58, 70, 12, 3, pCol, aCol);
-        rect(46, 16, 18, 42, 3, pCol, aCol);
-        rect(34, 10, 42, 10, 3, aCol, null);
+        el("rect", { x: 24, y: 68, width: 102, height: 14, rx: 4, fill: pCol, stroke: rim, "stroke-width": 2.5 });
+        el("rect", { x: 64, y: 20, width: 22, height: 48, rx: 3, fill: pCol, stroke: rim, "stroke-width": 2.5 });
+        el("rect", { x: 46, y: 12, width: 58, height: 12, rx: 4, fill: aCol, stroke: "#fff", "stroke-width": 1.5 });
       } else if (shape === "fan") {
-        rect(20, 5, 70, 70, 12, pCol, aCol);
-        var c1 = document.createElementNS(ns, "circle");
-        c1.setAttribute("cx", "55"); c1.setAttribute("cy", "40"); c1.setAttribute("r", "24");
-        c1.setAttribute("fill", "none"); c1.setAttribute("stroke", aCol); c1.setAttribute("stroke-width", "3");
-        svg.appendChild(c1);
-        var c2 = document.createElementNS(ns, "circle");
-        c2.setAttribute("cx", "55"); c2.setAttribute("cy", "40"); c2.setAttribute("r", "9"); c2.setAttribute("fill", aCol);
-        svg.appendChild(c2);
+        el("rect", { x: 35, y: 8, width: 80, height: 80, rx: 14, fill: pCol, stroke: rim, "stroke-width": 2.5 });
+        el("circle", { cx: 75, cy: 48, r: 28, fill: "#090e1d", stroke: aCol, "stroke-width": 4 });
+        el("circle", { cx: 75, cy: 48, r: 11, fill: aCol, stroke: "#fff", "stroke-width": 1.5 });
       } else if (shape === "stand" || shape === "sign") {
-        rect(20, 56, 70, 12, 4, pCol, aCol);
-        rect(35, 18, 40, 38, 6, pCol, aCol);
-        rect(43, 28, 24, 9, 2, aCol, null);
+        el("polygon", { points: "22,78 128,78 112,62 38,62", fill: pCol, stroke: rim, "stroke-width": 2.5 });
+        el("polygon", { points: "44,62 106,62 94,18 56,18", fill: pCol, stroke: rim, "stroke-width": 2.5 });
+        el("rect", { x: 56, y: 30, width: 38, height: 12, rx: 3, fill: aCol });
+      } else if (shape === "hook") {
+        el("rect", { x: 34, y: 14, width: 82, height: 16, rx: 4, fill: pCol, stroke: rim, "stroke-width": 2.5 });
+        el("rect", { x: 34, y: 30, width: 18, height: 44, rx: 4, fill: pCol, stroke: rim, "stroke-width": 2.5 });
+        el("rect", { x: 34, y: 64, width: 66, height: 16, rx: 6, fill: aCol, stroke: "#fff", "stroke-width": 1.5 });
+      } else if (shape === "comb") {
+        el("rect", { x: 20, y: 26, width: 110, height: 44, rx: 8, fill: pCol, stroke: rim, "stroke-width": 2.5 });
+        for (var c = 32; c <= 108; c += 19) {
+          el("rect", { x: c, y: 18, width: 10, height: 60, rx: 3, fill: aCol });
+        }
       } else {
-        rect(22, 22, 66, 36, 8, pCol, aCol);
-        rect(34, 34, 42, 12, 4, aCol, null);
+        el("rect", { x: 24, y: 22, width: 102, height: 52, rx: 10, fill: pCol, stroke: rim, "stroke-width": 2.5 });
+        el("rect", { x: 40, y: 38, width: 70, height: 20, rx: 5, fill: aCol });
       }
       return svg;
     }
@@ -491,45 +496,3 @@
   </script>
 </body>
 </html>
-    function createCAD(shape, pCol, aCol) {
-      var ns = "http://w3.org";
-      var svg = document.createElementNS(ns, "svg");
-      svg.setAttribute("width", "150");
-      svg.setAttribute("height", "96");
-      svg.setAttribute("viewBox", "0 0 150 96");
-      svg.style.position = "relative";
-      svg.style.zIndex = "2";
-      function el(tag, attrs) {
-        var node = document.createElementNS(ns, tag);
-        for (var k in attrs) node.setAttribute(k, attrs[k]);
-        svg.appendChild(node);
-        return node;
-      }
-      var rim = (pCol === "#1b2a56" || pCol === "#1e2433") ? "#60a5fa" : "#ffffff";
-      if (shape === "gpu") {
-        el("rect", { x: 24, y: 68, width: 102, height: 14, rx: 4, fill: pCol, stroke: rim, "stroke-width": 2.5 });
-        el("rect", { x: 64, y: 20, width: 22, height: 48, rx: 3, fill: pCol, stroke: rim, "stroke-width": 2.5 });
-        el("rect", { x: 46, y: 12, width: 58, height: 12, rx: 4, fill: aCol, stroke: "#fff", "stroke-width": 1.5 });
-      } else if (shape === "fan") {
-        el("rect", { x: 35, y: 8, width: 80, height: 80, rx: 14, fill: pCol, stroke: rim, "stroke-width": 2.5 });
-        el("circle", { cx: 75, cy: 48, r: 28, fill: "#090e1d", stroke: aCol, "stroke-width": 4 });
-        el("circle", { cx: 75, cy: 48, r: 11, fill: aCol, stroke: "#fff", "stroke-width": 1.5 });
-      } else if (shape === "stand" || shape === "sign") {
-        el("polygon", { points: "22,78 128,78 112,62 38,62", fill: pCol, stroke: rim, "stroke-width": 2.5 });
-        el("polygon", { points: "44,62 106,62 94,18 56,18", fill: pCol, stroke: rim, "stroke-width": 2.5 });
-        el("rect", { x: 56, y: 30, width: 38, height: 12, rx: 3, fill: aCol });
-      } else if (shape === "hook") {
-        el("rect", { x: 34, y: 14, width: 82, height: 16, rx: 4, fill: pCol, stroke: rim, "stroke-width": 2.5 });
-        el("rect", { x: 34, y: 30, width: 18, height: 44, rx: 4, fill: pCol, stroke: rim, "stroke-width": 2.5 });
-        el("rect", { x: 34, y: 64, width: 66, height: 16, rx: 6, fill: aCol, stroke: "#fff", "stroke-width": 1.5 });
-      } else if (shape === "comb") {
-        el("rect", { x: 20, y: 26, width: 110, height: 44, rx: 8, fill: pCol, stroke: rim, "stroke-width": 2.5 });
-        for (var c = 32; c <= 108; c += 19) {
-          el("rect", { x: c, y: 18, width: 10, height: 60, rx: 3, fill: aCol });
-        }
-      } else {
-        el("rect", { x: 24, y: 22, width: 102, height: 52, rx: 10, fill: pCol, stroke: rim, "stroke-width": 2.5 });
-        el("rect", { x: 40, y: 38, width: 70, height: 20, rx: 5, fill: aCol });
-      }
-      return svg;
-    }
