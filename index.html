@@ -26,7 +26,7 @@
 
     .prelaunch-bar {
       background: linear-gradient(90deg, #1b2a56, #ff6b00, #f5b014);
-      color: #fff; text-align: center; font-size: 0.83rem; font-weight: 700; padding: 8px 16px;
+      color: #fff; text-align: center; font-size: 0.82rem; font-weight: 700; padding: 8px 16px;
     }
     .top-nav {
       position: sticky; top: 0; z-index: 50;
@@ -34,101 +34,111 @@
       border-bottom: 1px solid var(--border);
     }
     .nav-inner {
-      max-width: 1280px; margin: 0 auto; padding: 11px 18px;
-      display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;
+      max-width: 1320px; margin: 0 auto; padding: 10px 16px;
+      display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px;
     }
     .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--text-main); }
     .brand-badge {
-      width: 40px; height: 40px; border-radius: 50%;
+      width: 38px; height: 38px; border-radius: 50%;
       background: radial-gradient(circle at 30% 30%, var(--gold-bright), var(--orange), #1b2a56 75%);
       border: 2px solid var(--gold); display: flex; align-items: center; justify-content: center;
-      font-weight: 900; font-size: 0.92rem; color: #fff; box-shadow: 0 0 14px rgba(255, 107, 0, 0.45);
+      font-weight: 900; font-size: 0.9rem; color: #fff; box-shadow: 0 0 14px rgba(255, 107, 0, 0.45);
     }
-    .brand-title { font-size: 1.18rem; font-weight: 800; }
+    .brand-title { font-size: 1.12rem; font-weight: 800; }
     .brand-title span { color: var(--gold); }
 
-    .search-wrap { flex: 1; min-width: 190px; max-width: 350px; }
+    .search-wrap { flex: 1; min-width: 170px; max-width: 300px; }
     .search-input {
-      width: 100%; padding: 8px 13px; border-radius: 8px;
-      background: #0f172e; border: 1px solid var(--border); color: #fff; font-size: 0.88rem;
+      width: 100%; padding: 7px 12px; border-radius: 8px;
+      background: #0f172e; border: 1px solid var(--border); color: #fff; font-size: 0.85rem;
     }
     .search-input:focus { outline: none; border-color: var(--gold); }
 
-    .nav-links { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
-    .nav-links a { color: var(--text-muted); text-decoration: none; font-weight: 600; font-size: 0.84rem; }
+    .nav-links { display: flex; gap: 6px; align-items: center; flex-wrap: wrap; }
+    .nav-links a { color: var(--text-muted); text-decoration: none; font-weight: 600; font-size: 0.81rem; padding: 0 4px; }
     .nav-links a:hover { color: var(--gold-bright); }
 
     .btn-primary {
       background: linear-gradient(135deg, var(--orange), var(--gold));
-      color: #070b16; font-weight: 800; border: none; padding: 9px 15px;
-      border-radius: 8px; cursor: pointer; text-decoration: none; font-size: 0.85rem;
+      color: #070b16; font-weight: 800; border: none; padding: 8px 14px;
+      border-radius: 8px; cursor: pointer; text-decoration: none; font-size: 0.83rem; display: inline-block;
     }
     .btn-primary:hover { box-shadow: 0 6px 18px rgba(255, 107, 0, 0.4); }
     .btn-outline {
-      border: 1px solid var(--gold); color: var(--gold-bright); background: rgba(15, 23, 46, 0.85);
-      padding: 7px 11px; border-radius: 8px; font-weight: 700; text-decoration: none; font-size: 0.81rem; cursor: pointer;
+      border: 1px solid var(--gold); color: var(--gold-bright); background: rgba(15, 23, 46, 0.9);
+      padding: 6px 10px; border-radius: 8px; font-weight: 700; text-decoration: none; font-size: 0.78rem; cursor: pointer;
     }
     .cart-btn {
       background: #141f3d; border: 1px solid var(--gold); color: #fff;
-      padding: 7px 13px; border-radius: 8px; font-weight: 800; cursor: pointer;
-      display: inline-flex; align-items: center; gap: 7px; font-size: 0.85rem;
+      padding: 6px 12px; border-radius: 8px; font-weight: 800; cursor: pointer;
+      display: inline-flex; align-items: center; gap: 6px; font-size: 0.82rem;
     }
     .cart-count {
-      background: var(--orange); color: #fff; font-size: 0.74rem; font-weight: 900;
-      padding: 2px 7px; border-radius: 999px;
+      background: var(--orange); color: #fff; font-size: 0.72rem; font-weight: 900;
+      padding: 1px 6px; border-radius: 999px;
     }
 
-    .hero { max-width: 1280px; margin: 0 auto; padding: 42px 20px 26px; text-align: center; }
+    .hero { max-width: 1280px; margin: 0 auto; padding: 34px 20px 22px; text-align: center; }
     .status-pill {
       display: inline-flex; align-items: center; gap: 8px;
       background: rgba(245, 176, 20, 0.12); border: 1px solid var(--gold);
-      color: var(--gold-bright); padding: 5px 14px; border-radius: 999px;
-      font-size: 0.78rem; font-weight: 700; margin-bottom: 14px;
+      color: var(--gold-bright); padding: 5px 13px; border-radius: 999px;
+      font-size: 0.75rem; font-weight: 700; margin-bottom: 12px;
     }
     .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--orange); }
-    .hero h1 { font-size: clamp(1.9rem, 5vw, 3.1rem); font-weight: 900; line-height: 1.15; margin-bottom: 12px; }
+    .hero h1 { font-size: clamp(1.85rem, 5vw, 3rem); font-weight: 900; line-height: 1.15; margin-bottom: 10px; }
     .hero h1 span {
       background: linear-gradient(90deg, var(--orange), var(--gold-bright));
       -webkit-background-clip: text; -webkit-text-fill-color: transparent;
     }
-    .hero p { max-width: 680px; margin: 0 auto 20px; color: var(--text-muted); font-size: 1rem; }
-    .hero-actions { display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; }
+    .hero p { max-width: 690px; margin: 0 auto 18px; color: var(--text-muted); font-size: 0.96rem; }
+    .hero-actions { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; }
 
-    .section-head { text-align: center; margin-bottom: 22px; }
-    .section-head h2 { font-size: 1.85rem; font-weight: 800; margin-bottom: 6px; }
-    .section-head p { color: var(--text-muted); font-size: 0.95rem; }
+    .spool-bar {
+      max-width: 1280px; margin: 0 auto 18px; padding: 0 18px;
+    }
+    .spool-inner {
+      background: var(--bg-card); border: 1px solid var(--border); border-radius: 12px;
+      padding: 12px 16px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;
+      font-size: 0.81rem;
+    }
+
+    .section-wrap { max-width: 1280px; margin: 0 auto; padding: 30px 18px; }
+    .section-head { text-align: center; margin-bottom: 20px; }
+    .section-head h2 { font-size: 1.75rem; font-weight: 800; margin-bottom: 5px; }
+    .section-head p { color: var(--text-muted); font-size: 0.92rem; }
 
     .toolbar {
       display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap;
-      gap: 12px; margin-bottom: 22px;
+      gap: 10px; margin-bottom: 18px;
     }
-    .filters { display: flex; gap: 8px; flex-wrap: wrap; }
+    .filters { display: flex; gap: 7px; flex-wrap: wrap; }
     .filter-btn {
       background: var(--bg-card); color: var(--text-muted); border: 1px solid var(--border);
-      padding: 7px 14px; border-radius: 999px; font-weight: 700; cursor: pointer; font-size: 0.84rem;
+      padding: 6px 13px; border-radius: 999px; font-weight: 700; cursor: pointer; font-size: 0.81rem;
     }
     .filter-btn.active, .filter-btn:hover {
       background: linear-gradient(135deg, var(--orange), var(--gold)); color: #070b16; border-color: transparent;
     }
     .sort-select {
-      padding: 8px 12px; border-radius: 8px; background: var(--bg-card);
-      border: 1px solid var(--border); color: #fff; font-size: 0.85rem; font-weight: 600;
+      padding: 7px 11px; border-radius: 8px; background: var(--bg-card);
+      border: 1px solid var(--border); color: #fff; font-size: 0.82rem; font-weight: 600;
     }
 
-    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(275px, 1fr)); gap: 20px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(275px, 1fr)); gap: 18px; }
     .card {
       background: var(--bg-card); border: 1px solid var(--border); border-radius: 14px;
-      padding: 16px; display: flex; flex-direction: column; justify-content: space-between;
+      padding: 15px; display: flex; flex-direction: column; justify-content: space-between;
       cursor: pointer; transition: transform 0.2s, border-color 0.2s; position: relative;
     }
     .card:hover { transform: translateY(-4px); border-color: var(--gold); background: var(--bg-card-hover); }
 
     .cad-stage {
-      height: 148px; border-radius: 10px;
+      height: 145px; border-radius: 10px;
       background: radial-gradient(circle at center, #1b2c5c 0%, #090e1d 100%);
       border: 1px solid rgba(255, 255, 255, 0.12);
       display: flex; align-items: center; justify-content: center;
-      position: relative; margin-bottom: 12px; overflow: hidden;
+      position: relative; margin-bottom: 11px; overflow: hidden;
     }
     .cad-grid {
       position: absolute; inset: 0;
@@ -138,194 +148,28 @@
     }
     .cat-tag {
       position: absolute; top: 8px; left: 8px; background: rgba(7, 11, 22, 0.9);
-      color: var(--gold-bright); font-size: 0.67rem; font-weight: 700; padding: 3px 8px;
+      color: var(--gold-bright); font-size: 0.65rem; font-weight: 700; padding: 3px 7px;
       border-radius: 6px; border: 1px solid var(--border); z-index: 3;
     }
     .badge-ribbon {
       position: absolute; bottom: 8px; left: 8px; background: linear-gradient(135deg, var(--orange), var(--gold));
-      color: #070b16; font-size: 0.66rem; font-weight: 900; padding: 2px 7px; border-radius: 5px; z-index: 3;
+      color: #070b16; font-size: 0.64rem; font-weight: 900; padding: 2px 7px; border-radius: 5px; z-index: 3;
     }
     .wish-btn {
       position: absolute; top: 8px; right: 8px; background: rgba(7, 11, 22, 0.9);
-      border: 1px solid var(--border); color: #fff; width: 30px; height: 30px;
-      border-radius: 50%; font-size: 0.95rem; cursor: pointer; z-index: 4;
+      border: 1px solid var(--border); color: #fff; width: 28px; height: 28px;
+      border-radius: 50%; font-size: 0.92rem; cursor: pointer; z-index: 4;
       display: flex; align-items: center; justify-content: center;
     }
     .wish-btn.saved { color: #ff4d6d; border-color: #ff4d6d; }
+    .cmp-check {
+      position: absolute; bottom: 8px; right: 8px; background: rgba(7, 11, 22, 0.92);
+      border: 1px solid var(--border); color: var(--text-muted); font-size: 0.66rem; font-weight: 700;
+      padding: 2px 7px; border-radius: 5px; z-index: 4; cursor: pointer;
+    }
+    .cmp-check.active { background: var(--gold); color: #070b16; border-color: var(--gold); }
 
-    .model-box { position: relative; z-index: 2; display: flex; align-items: center; justify-content: center; width: 140px; height: 95px; }
-    .part-gpu-base { position: absolute; bottom: 8px; width: 96px; height: 14px; border-radius: 4px; border: 2px solid #93c5fd; }
-    .part-gpu-pillar { position: absolute; bottom: 20px; width: 20px; height: 48px; border-radius: 3px; border: 2px solid #93c5fd; }
-    .part-gpu-top { position: absolute; top: 14px; width: 54px; height: 12px; border-radius: 4px; border: 1.5px solid #fff; }
-    .part-fan-frame { width: 78px; height: 78px; border-radius: 14px; border: 2.5px solid #93c5fd; display: flex; align-items: center; justify-content: center; }
-    .part-fan-ring { width: 54px; height: 54px; border-radius: 50%; background: #070b16; border: 4px solid; display: flex; align-items: center; justify-content: center; }
-    .part-fan-hub { width: 20px; height: 20px; border-radius: 50%; border: 1.5px solid #fff; }
-    .part-stand-base { position: absolute; bottom: 10px; width: 104px; height: 14px; border-radius: 5px; border: 2px solid #93c5fd; }
-    .part-stand-back { position: absolute; bottom: 20px; width: 48px; height: 54px; border-radius: 8px; border: 2px solid #93c5fd; display: flex; align-items: center; justify-content: center; }
-    .part-stand-badge { width: 28px; height: 10px; border-radius: 3px; }
-    .part-hook-top { position: absolute; top: 14px; left: 26px; width: 76px; height: 15px; border-radius: 4px; border: 2px solid #93c5fd; }
-    .part-hook-arm { position: absolute; top: 27px; left: 26px; width: 16px; height: 44px; border-radius: 4px; border: 2px solid #93c5fd; }
-    .part-hook-lip { position: absolute; bottom: 12px; left: 26px; width: 64px; height: 15px; border-radius: 6px; border: 1.5px solid #fff; }
-    .part-tray-box { width: 104px; height: 54px; border-radius: 10px; border: 2.5px solid #93c5fd; display: flex; align-items: center; justify-content: center; }
-    .part-tray-stripe { width: 68px; height: 18px; border-radius: 4px; border: 1.5px solid #fff; }
-    .part-stick-base { position: absolute; bottom: 10px; width: 88px; height: 22px; border-radius: 8px; border: 2px solid #93c5fd; }
-    .part-stick-stem { position: absolute; bottom: 30px; width: 16px; height: 30px; border-radius: 4px; border: 2px solid #93c5fd; }
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#070b16" />
-  <title>MS Gaming Lab | Custom 3D-Printed PC &amp; Gaming Gear</title>
-  <link id="faviconLink" rel="icon" type="image/png" />
-  <link id="appleIconLink" rel="apple-touch-icon" />
-  <link id="manifestLink" rel="manifest" />
-  <style>
-    :root {
-      --bg-dark: #070b16;
-      --bg-card: #0f172e;
-      --bg-card-hover: #152142;
-      --orange: #ff6b00;
-      --gold: #f5b014;
-      --gold-bright: #ffd13b;
-      --text-main: #f8fafc;
-      --text-muted: #94a3b8;
-      --border: rgba(245, 176, 20, 0.28);
-    }
-    * { box-sizing: border-box; margin: 0; padding: 0; font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; }
-    html { scroll-behavior: smooth; }
-    body { background: var(--bg-dark); color: var(--text-main); line-height: 1.6; }
-
-    .prelaunch-bar {
-      background: linear-gradient(90deg, #1b2a56, #ff6b00, #f5b014);
-      color: #fff; text-align: center; font-size: 0.83rem; font-weight: 700; padding: 8px 16px;
-    }
-    .top-nav {
-      position: sticky; top: 0; z-index: 50;
-      background: rgba(7, 11, 22, 0.96); backdrop-filter: blur(10px);
-      border-bottom: 1px solid var(--border);
-    }
-    .nav-inner {
-      max-width: 1280px; margin: 0 auto; padding: 11px 18px;
-      display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;
-    }
-    .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--text-main); }
-    .brand-badge {
-      width: 40px; height: 40px; border-radius: 50%;
-      background: radial-gradient(circle at 30% 30%, var(--gold-bright), var(--orange), #1b2a56 75%);
-      border: 2px solid var(--gold); display: flex; align-items: center; justify-content: center;
-      font-weight: 900; font-size: 0.92rem; color: #fff; box-shadow: 0 0 14px rgba(255, 107, 0, 0.45);
-    }
-    .brand-title { font-size: 1.18rem; font-weight: 800; }
-    .brand-title span { color: var(--gold); }
-
-    .search-wrap { flex: 1; min-width: 190px; max-width: 350px; }
-    .search-input {
-      width: 100%; padding: 8px 13px; border-radius: 8px;
-      background: #0f172e; border: 1px solid var(--border); color: #fff; font-size: 0.88rem;
-    }
-    .search-input:focus { outline: none; border-color: var(--gold); }
-
-    .nav-links { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
-    .nav-links a { color: var(--text-muted); text-decoration: none; font-weight: 600; font-size: 0.84rem; }
-    .nav-links a:hover { color: var(--gold-bright); }
-
-    .btn-primary {
-      background: linear-gradient(135deg, var(--orange), var(--gold));
-      color: #070b16; font-weight: 800; border: none; padding: 9px 15px;
-      border-radius: 8px; cursor: pointer; text-decoration: none; font-size: 0.85rem;
-    }
-    .btn-primary:hover { box-shadow: 0 6px 18px rgba(255, 107, 0, 0.4); }
-    .btn-outline {
-      border: 1px solid var(--gold); color: var(--gold-bright); background: rgba(15, 23, 46, 0.85);
-      padding: 7px 11px; border-radius: 8px; font-weight: 700; text-decoration: none; font-size: 0.81rem; cursor: pointer;
-    }
-    .cart-btn {
-      background: #141f3d; border: 1px solid var(--gold); color: #fff;
-      padding: 7px 13px; border-radius: 8px; font-weight: 800; cursor: pointer;
-      display: inline-flex; align-items: center; gap: 7px; font-size: 0.85rem;
-    }
-    .cart-count {
-      background: var(--orange); color: #fff; font-size: 0.74rem; font-weight: 900;
-      padding: 2px 7px; border-radius: 999px;
-    }
-
-    .hero { max-width: 1280px; margin: 0 auto; padding: 42px 20px 26px; text-align: center; }
-    .status-pill {
-      display: inline-flex; align-items: center; gap: 8px;
-      background: rgba(245, 176, 20, 0.12); border: 1px solid var(--gold);
-      color: var(--gold-bright); padding: 5px 14px; border-radius: 999px;
-      font-size: 0.78rem; font-weight: 700; margin-bottom: 14px;
-    }
-    .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--orange); }
-    .hero h1 { font-size: clamp(1.9rem, 5vw, 3.1rem); font-weight: 900; line-height: 1.15; margin-bottom: 12px; }
-    .hero h1 span {
-      background: linear-gradient(90deg, var(--orange), var(--gold-bright));
-      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
-    }
-    .hero p { max-width: 680px; margin: 0 auto 20px; color: var(--text-muted); font-size: 1rem; }
-    .hero-actions { display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; }
-
-    .section-head { text-align: center; margin-bottom: 22px; }
-    .section-head h2 { font-size: 1.85rem; font-weight: 800; margin-bottom: 6px; }
-    .section-head p { color: var(--text-muted); font-size: 0.95rem; }
-
-    .toolbar {
-      display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap;
-      gap: 12px; margin-bottom: 22px;
-    }
-    .filters { display: flex; gap: 8px; flex-wrap: wrap; }
-    .filter-btn {
-      background: var(--bg-card); color: var(--text-muted); border: 1px solid var(--border);
-      padding: 7px 14px; border-radius: 999px; font-weight: 700; cursor: pointer; font-size: 0.84rem;
-    }
-    .filter-btn.active, .filter-btn:hover {
-      background: linear-gradient(135deg, var(--orange), var(--gold)); color: #070b16; border-color: transparent;
-    }
-    .sort-select {
-      padding: 8px 12px; border-radius: 8px; background: var(--bg-card);
-      border: 1px solid var(--border); color: #fff; font-size: 0.85rem; font-weight: 600;
-    }
-
-    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(275px, 1fr)); gap: 20px; }
-    .card {
-      background: var(--bg-card); border: 1px solid var(--border); border-radius: 14px;
-      padding: 16px; display: flex; flex-direction: column; justify-content: space-between;
-      cursor: pointer; transition: transform 0.2s, border-color 0.2s; position: relative;
-    }
-    .card:hover { transform: translateY(-4px); border-color: var(--gold); background: var(--bg-card-hover); }
-
-    .cad-stage {
-      height: 148px; border-radius: 10px;
-      background: radial-gradient(circle at center, #1b2c5c 0%, #090e1d 100%);
-      border: 1px solid rgba(255, 255, 255, 0.12);
-      display: flex; align-items: center; justify-content: center;
-      position: relative; margin-bottom: 12px; overflow: hidden;
-    }
-    .cad-grid {
-      position: absolute; inset: 0;
-      background-image: linear-gradient(rgba(255,255,255,0.06) 1px, transparent 1px),
-                        linear-gradient(90deg, rgba(255,255,255,0.06) 1px, transparent 1px);
-      background-size: 16px 16px;
-    }
-    .cat-tag {
-      position: absolute; top: 8px; left: 8px; background: rgba(7, 11, 22, 0.9);
-      color: var(--gold-bright); font-size: 0.67rem; font-weight: 700; padding: 3px 8px;
-      border-radius: 6px; border: 1px solid var(--border); z-index: 3;
-    }
-    .badge-ribbon {
-      position: absolute; bottom: 8px; left: 8px; background: linear-gradient(135deg, var(--orange), var(--gold));
-      color: #070b16; font-size: 0.66rem; font-weight: 900; padding: 2px 7px; border-radius: 5px; z-index: 3;
-    }
-    .wish-btn {
-      position: absolute; top: 8px; right: 8px; background: rgba(7, 11, 22, 0.9);
-      border: 1px solid var(--border); color: #fff; width: 30px; height: 30px;
-      border-radius: 50%; font-size: 0.95rem; cursor: pointer; z-index: 4;
-      display: flex; align-items: center; justify-content: center;
-    }
-    .wish-btn.saved { color: #ff4d6d; border-color: #ff4d6d; }
-
-    .model-box { position: relative; z-index: 2; display: flex; align-items: center; justify-content: center; width: 140px; height: 95px; }
+    .model-box { position: relative; z-index: 2; display: flex; align-items: center; justify-content: center; width: 140px; height: 95px; transition: transform 0.25s; }
     .part-gpu-base { position: absolute; bottom: 8px; width: 96px; height: 14px; border-radius: 4px; border: 2px solid #93c5fd; }
     .part-gpu-pillar { position: absolute; bottom: 20px; width: 20px; height: 48px; border-radius: 3px; border: 2px solid #93c5fd; }
     .part-gpu-top { position: absolute; top: 14px; width: 54px; height: 12px; border-radius: 4px; border: 1.5px solid #fff; }
@@ -350,129 +194,147 @@
     .part-hex-row { display: flex; gap: 6px; align-items: center; }
     .part-hex-tile { width: 32px; height: 32px; border-radius: 8px; border: 2px solid #93c5fd; transform: rotate(45deg); }
 
-    .rating-row { font-size: 0.78rem; color: var(--gold-bright); font-weight: 700; margin-bottom: 4px; }
-    .card h3 { font-size: 1.02rem; font-weight: 800; margin-bottom: 5px; }
-    .card p { font-size: 0.83rem; color: var(--text-muted); margin-bottom: 10px; }
-
-    .variant-pills { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
+    .rating-row { font-size: 0.76rem; color: var(--gold-bright); font-weight: 700; margin-bottom: 4px; }
+    .card h3 { font-size: 1rem; font-weight: 800; margin-bottom: 5px; }
+    .card p { font-size: 0.82rem; color: var(--text-muted); margin-bottom: 9px; }
+    .variant-pills { display: flex; flex-wrap: wrap; gap: 5px; margin-bottom: 9px; }
     .var-pill {
       background: #070b16; color: var(--text-muted); border: 1px solid var(--border);
-      padding: 4px 9px; border-radius: 6px; font-size: 0.71rem; font-weight: 700; cursor: pointer;
+      padding: 4px 8px; border-radius: 6px; font-size: 0.7rem; font-weight: 700; cursor: pointer;
     }
-    .var-pill.active {
-      background: rgba(245, 176, 20, 0.2); border-color: var(--gold); color: var(--gold-bright);
-    }
-
-    .swatch-label { font-size: 0.73rem; color: var(--text-muted); margin-bottom: 6px; font-weight: 600; }
-    .swatches { display: flex; gap: 8px; margin-bottom: 12px; align-items: center; }
+    .var-pill.active { background: rgba(245, 176, 20, 0.2); border-color: var(--gold); color: var(--gold-bright); }
+    .swatch-label { font-size: 0.72rem; color: var(--text-muted); margin-bottom: 5px; font-weight: 600; }
+    .swatches { display: flex; gap: 7px; margin-bottom: 11px; align-items: center; }
     .swatch {
-      width: 22px; height: 22px; border-radius: 50%; cursor: pointer;
+      width: 21px; height: 21px; border-radius: 50%; cursor: pointer;
       border: 2px solid rgba(255,255,255,0.3); transition: transform 0.15s;
     }
     .swatch.active { transform: scale(1.2); border-color: #fff; box-shadow: 0 0 8px var(--gold); }
-
     .card-footer {
       display: flex; justify-content: space-between; align-items: center;
-      padding-top: 10px; border-top: 1px solid rgba(255,255,255,0.08);
+      padding-top: 9px; border-top: 1px solid rgba(255,255,255,0.08);
     }
-    .price { font-size: 1.12rem; font-weight: 900; color: var(--gold-bright); }
-    .price small { display: block; font-size: 0.65rem; color: var(--text-muted); font-weight: 600; }
+    .price { font-size: 1.1rem; font-weight: 900; color: var(--gold-bright); }
+    .price small { display: block; font-size: 0.64rem; color: var(--text-muted); font-weight: 600; }
     .btn-add {
       background: linear-gradient(135deg, var(--orange), var(--gold));
-      border: none; color: #070b16; padding: 7px 12px; border-radius: 8px;
-      font-size: 0.79rem; font-weight: 800; cursor: pointer;
+      border: none; color: #070b16; padding: 7px 11px; border-radius: 8px;
+      font-size: 0.78rem; font-weight: 800; cursor: pointer;
     }
 
-    .bundle-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 18px; }
+    .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+    @media (max-width: 820px) { .two-col { grid-template-columns: 1fr; } }
+    .panel-box {
+      background: linear-gradient(145deg, #0f172e, #141f3d);
+      border: 1px solid var(--gold); border-radius: 16px; padding: 22px;
+    }
+    .form-group { margin-bottom: 11px; }
+    .form-group input, .form-group select, .form-group textarea {
+      width: 100%; padding: 9px 11px; border-radius: 8px;
+      background: #070b16; border: 1px solid var(--border); color: #fff; font-size: 0.88rem;
+    }
+    .bundle-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; }
     .bundle-card {
       background: linear-gradient(145deg, #0f172e, #162244);
-      border: 1px solid var(--gold); border-radius: 14px; padding: 20px;
+      border: 1px solid var(--gold); border-radius: 14px; padding: 18px;
       display: flex; flex-direction: column; justify-content: space-between;
     }
     .spec-table {
       width: 100%; border-collapse: collapse; background: var(--bg-card);
-      border: 1px solid var(--border); border-radius: 12px; overflow: hidden; font-size: 0.88rem;
+      border: 1px solid var(--border); border-radius: 12px; overflow: hidden; font-size: 0.85rem;
     }
     .spec-table th, .spec-table td {
-      padding: 13px 16px; text-align: left; border-bottom: 1px solid rgba(255,255,255,0.08);
+      padding: 11px 14px; text-align: left; border-bottom: 1px solid rgba(255,255,255,0.08);
     }
     .spec-table th { background: #141f3d; color: var(--gold-bright); font-weight: 800; }
 
-    .recent-strip { display: flex; gap: 12px; flex-wrap: wrap; justify-content: center; }
-    .recent-pill {
-      background: var(--bg-card); border: 1px solid var(--border); border-radius: 10px;
-      padding: 10px 14px; cursor: pointer; font-size: 0.84rem; font-weight: 700;
+    .pixel-grid {
+      display: grid; grid-template-columns: repeat(8, 26px); gap: 3px;
+      background: #070b16; padding: 10px; border-radius: 10px; border: 1px solid var(--border); width: fit-content;
     }
-    .recent-pill:hover { border-color: var(--gold); color: var(--gold-bright); }
+    .px-cell {
+      width: 26px; height: 26px; border-radius: 4px; background: #1e293b; cursor: pointer; border: 1px solid rgba(255,255,255,0.1);
+    }
+    .px-cell.on { background: var(--gold-bright); box-shadow: 0 0 6px var(--orange); }
 
-    .custom-box {
-      background: linear-gradient(145deg, #0f172e, #141f3d);
-      border: 1px solid var(--gold); border-radius: 18px; padding: 26px;
-      display: grid; grid-template-columns: 1fr 1fr; gap: 26px;
+    .hotspot-stage {
+      position: relative; height: 260px; border-radius: 14px;
+      background: radial-gradient(circle at 50% 45%, #1d356e 0%, #070b16 100%);
+      border: 1px solid var(--gold); overflow: hidden;
     }
-    @media (max-width: 800px) { .custom-box { grid-template-columns: 1fr; } }
-    .form-group { margin-bottom: 12px; }
-    .form-group input, .form-group select, .form-group textarea {
-      width: 100%; padding: 10px 12px; border-radius: 8px;
-      background: #070b16; border: 1px solid var(--border); color: #fff; font-size: 0.9rem;
+    .hs-dot {
+      position: absolute; width: 28px; height: 28px; border-radius: 50%;
+      background: var(--orange); border: 3px solid #fff; color: #fff; font-weight: 900; font-size: 0.78rem;
+      display: flex; align-items: center; justify-content: center; cursor: pointer;
+      box-shadow: 0 0 16px var(--gold-bright);
     }
-    .estimate-card {
-      background: #070b16; border: 1px solid var(--border); border-radius: 12px;
-      padding: 20px; display: flex; flex-direction: column; justify-content: space-between;
-    }
-    .est-price { font-size: 2.2rem; font-weight: 900; color: var(--orange); margin: 8px 0; }
 
+    .ai-fab {
+      position: fixed; bottom: 20px; right: 20px; z-index: 90;
+      background: linear-gradient(135deg, var(--orange), var(--gold));
+      color: #070b16; font-weight: 900; border: 2px solid #fff;
+      padding: 12px 18px; border-radius: 999px; cursor: pointer;
+      box-shadow: 0 8px 25px rgba(255, 107, 0, 0.55); font-size: 0.9rem;
+    }
+    .ai-panel {
+      position: fixed; bottom: 76px; right: 20px; z-index: 95;
+      width: 350px; max-width: calc(100vw - 36px); background: var(--bg-card);
+      border: 2px solid var(--gold); border-radius: 16px; padding: 16px;
+      display: none; flex-direction: column; gap: 10px; box-shadow: 0 12px 35px rgba(0,0,0,0.85);
+    }
+    .ai-log {
+      height: 230px; overflow-y: auto; background: #070b16; border: 1px solid var(--border);
+      border-radius: 10px; padding: 10px; font-size: 0.82rem; display: flex; flex-direction: column; gap: 8px;
+    }
+    .ai-msg-bot { background: #141f3d; padding: 8px 10px; border-radius: 8px; border-left: 3px solid var(--gold); }
+    .ai-msg-usr { background: rgba(255,107,0,0.2); padding: 8px 10px; border-radius: 8px; align-self: flex-end; }
     .drawer-backdrop, .modal-backdrop {
-      position: fixed; inset: 0; background: rgba(0, 0, 0, 0.84);
+      position: fixed; inset: 0; background: rgba(0, 0, 0, 0.85);
       display: none; z-index: 100;
     }
     .drawer-backdrop { justify-content: flex-end; }
-    .modal-backdrop { align-items: center; justify-content: center; padding: 18px; }
+    .modal-backdrop { align-items: center; justify-content: center; padding: 16px; }
     .cart-drawer {
       background: var(--bg-card); border-left: 1px solid var(--gold);
-      width: 100%; max-width: 440px; height: 100%; padding: 22px;
+      width: 100%; max-width: 450px; height: 100%; padding: 20px;
       display: flex; flex-direction: column; justify-content: space-between; overflow-y: auto;
     }
     .modal {
       background: var(--bg-card); border: 1px solid var(--gold); border-radius: 16px;
-      max-width: 510px; width: 100%; padding: 24px; max-height: 92vh; overflow-y: auto;
+      max-width: 530px; width: 100%; padding: 22px; max-height: 92vh; overflow-y: auto;
     }
-    .modal h3, .cart-drawer h3 { color: var(--gold-bright); font-size: 1.25rem; margin-bottom: 8px; }
+    .modal h3, .cart-drawer h3 { color: var(--gold-bright); font-size: 1.2rem; margin-bottom: 8px; }
     .spec-box {
       background: #070b16; border: 1px solid var(--border); border-radius: 10px;
-      padding: 12px; margin: 12px 0; font-size: 0.85rem; line-height: 1.7;
+      padding: 11px; margin: 10px 0; font-size: 0.83rem; line-height: 1.65;
     }
     .ship-meter {
       background: #070b16; border: 1px solid var(--border); border-radius: 10px;
-      padding: 10px 12px; margin-bottom: 12px; font-size: 0.8rem;
+      padding: 9px 11px; margin-bottom: 10px; font-size: 0.78rem;
     }
-    .ship-track {
-      height: 8px; background: #1e293b; border-radius: 999px; overflow: hidden; margin-top: 6px;
-    }
-    .ship-fill {
-      height: 100%; background: linear-gradient(90deg, var(--orange), var(--gold-bright)); width: 0%; transition: width 0.3s;
-    }
+    .ship-track { height: 8px; background: #1e293b; border-radius: 999px; overflow: hidden; margin-top: 5px; }
+    .ship-fill { height: 100%; background: linear-gradient(90deg, var(--orange), var(--gold-bright)); width: 0%; transition: width 0.3s; }
     .cart-item {
       background: #070b16; border: 1px solid var(--border); border-radius: 10px;
-      padding: 12px; margin-bottom: 10px; display: flex; justify-content: space-between; align-items: center; gap: 10px;
+      padding: 10px; margin-bottom: 9px; display: flex; justify-content: space-between; align-items: center; gap: 8px;
     }
-    .qty-ctrl { display: flex; align-items: center; gap: 8px; margin-top: 6px; }
+    .qty-ctrl { display: flex; align-items: center; gap: 7px; margin-top: 5px; }
     .qty-btn {
       background: #1b2a56; color: #fff; border: 1px solid var(--gold);
-      width: 26px; height: 26px; border-radius: 6px; font-weight: 800; cursor: pointer;
+      width: 24px; height: 24px; border-radius: 6px; font-weight: 800; cursor: pointer;
     }
-    .modal-actions { display: flex; justify-content: flex-end; gap: 10px; margin-top: 14px; flex-wrap: wrap; }
-    .tab-bar { display: flex; gap: 8px; margin-bottom: 14px; }
+    .modal-actions { display: flex; justify-content: flex-end; gap: 8px; margin-top: 12px; flex-wrap: wrap; }
+    .tab-bar { display: flex; gap: 6px; margin-bottom: 12px; }
     .tab-btn {
-      flex: 1; padding: 8px; border-radius: 8px; border: 1px solid var(--border);
-      background: #070b16; color: var(--text-muted); font-weight: 700; cursor: pointer;
+      flex: 1; padding: 7px; border-radius: 8px; border: 1px solid var(--border);
+      background: #070b16; color: var(--text-muted); font-weight: 700; cursor: pointer; font-size: 0.8rem;
     }
     .tab-btn.active { background: var(--gold); color: #070b16; border-color: var(--gold); }
     .wheel-box {
-      width: 170px; height: 170px; border-radius: 50%; margin: 14px auto;
+      width: 165px; height: 165px; border-radius: 50%; margin: 12px auto;
       background: conic-gradient(#ff6b00 0deg 90deg, #1e3a8a 90deg 180deg, #f5b014 180deg 270deg, #b91c1c 270deg 360deg);
       border: 5px solid var(--gold-bright); display: flex; align-items: center; justify-content: center;
-      font-weight: 900; font-size: 1.1rem; color: #fff; box-shadow: 0 0 24px rgba(255, 107, 0, 0.5);
+      font-weight: 900; font-size: 1.05rem; color: #fff; box-shadow: 0 0 24px rgba(255, 107, 0, 0.5);
       transition: transform 1.4s cubic-bezier(0.2, 0.8, 0.2, 1);
     }
   </style>
@@ -525,1113 +387,1566 @@
 
     var ytUrl = ["https:/", "/www.youtube.", "com/@MSGaming0227"].join("");
     var colorSchemes = new Array(
-      { name: "Stealth Matte Black", primary: "#22293a", accent: "#ff6b00", dot: "linear-gradient(135deg, #22293a 50%, #ff6b00 50%)" },
-      { name: "Arctic White & Gold", primary: "#e2e8f0", accent: "#f5b014", dot: "linear-gradient(135deg, #e2e8f0 50%, #f5b014 50%)" },
-      { name: "MS Navy & Gold", primary: "#1e3a8a", accent: "#ffd13b", dot: "linear-gradient(135deg, #1e3a8a 50%, #ffd13b 50%)" },
-      { name: "Iron Red & Gold", primary: "#b91c1c", accent: "#f5b014", dot: "linear-gradient(135deg, #b91c1c 50%, #f5b014 50%)" },
-      { name: "Cyber Orange & Black", primary: "#ff6b00", accent: "#111827", dot: "linear-gradient(135deg, #ff6b00 50%, #111827 50%)" }
+      { name: "Stealth Matte Black", primary: "#22293a", accent: "#ff6b00", dot: "linear-gradient(135deg, #22293a 50%, #ff6b00 50%)", setup: "Black" },
+      { name: "Arctic White & Gold", primary: "#e2e8f0", accent: "#f5b014", dot: "linear-gradient(135deg, #e2e8f0 50%, #f5b014 50%)", setup: "White" },
+      { name: "MS Navy & Gold", primary: "#1e3a8a", accent: "#ffd13b", dot: "linear-gradient(135deg, #1e3a8a 50%, #ffd13b 50%)", setup: "PS5" },
+      { name: "Iron Red & Gold", primary: "#b91c1c", accent: "#f5b014", dot: "linear-gradient(135deg, #b91c1c 50%, #f5b014 50%)", setup: "Red" },
+      { name: "Cyber Orange & Black", primary: "#ff6b00", accent: "#111827", dot: "linear-gradient(135deg, #ff6b00 50%, #111827 50%)", setup: "RGB" }
+    );
+    var products = new Array(
+      { id: 1, name: "WASD Keyboard Thumbstick Mod", cat: "PC & Keyboard", mat: "PLA+", price: 14, retail: 29, rating: 5.0, badge: "MS #1 Pick", printTime: "1h 15m • 38g", dims: "58 x 44 x 36 mm (Universal WASD)", compat: "All Mechanical & Gaming Keyboards", desc: "Analog-style concave thumbstick cradle that sits over your WASD keys for smoother movement.", shape: "stick" },
+      { id: 2, name: "Screw-Adjustable GPU Anti-Sag Pillar", cat: "PC & Keyboard", mat: "PETG", price: 18, retail: 35, rating: 4.9, badge: "Best Seller", printTime: "1h 50m • 64g", dims: "45 x 45 x 70-120 mm (Adjustable)", compat: "RTX 30/40/50 & RX 7000/8000 Triple-Fan GPUs", desc: "Threaded precision support pillar to prevent heavy triple-fan GPU droop.", shape: "gpu" },
+      { id: 3, name: "120mm Honeycomb PC Fan Grill", cat: "PC & Keyboard", mat: "PETG", price: 14, retail: 26, rating: 4.8, badge: "", customTag: true, printTime: "1h 05m • 34g", dims: "120 x 120 x 6 mm", compat: "All Standard 120mm PC Case Fans", desc: "Custom hex-mesh protective PC fan shroud with optional center gamertag emblem.", shape: "fan" },
+      { id: 4, name: "Fan-Mounted Collectible Display Shelf", cat: "PC & Keyboard", mat: "PETG", price: 16, retail: 30, rating: 4.9, badge: "", printTime: "1h 35m • 52g", dims: "120 x 95 x 120 mm", compat: "120mm Case Fans (Tempered Glass Rigs)", desc: "Mounts onto 120mm case fan holes to display mini figures inside tempered-glass rigs.", shape: "gpu" },
+      { id: 5, name: "Weighted Desktop Gaming Headset Tower", cat: "Desk & Streaming", mat: "PLA+", price: 22, retail: 49, rating: 4.9, badge: "Best Seller", printTime: "3h 20m • 145g", dims: "130 x 130 x 245 mm", compat: "Razer, HyperX, Logitech, SteelSeries, Sony", desc: "Stable weighted desk stand with wide curved headband cradle for gaming headsets.", shape: "stand" },
+      { id: 6, name: "Dual-Tier Vertical Controller Tower", cat: "Console & VR", mat: "PLA+", price: 22, retail: 45, rating: 4.8, badge: "", printTime: "3h 10m • 138g", dims: "120 x 135 x 220 mm", compat: "PS5 DualSense, Xbox Series X/S, Switch Pro", desc: "Two-tier vertical desk stand compatible with PS5 DualSense, Xbox, and Switch Pro pads.", shape: "stand" },
+      { id: 7, name: "Combo Wall Mount (1 Headset + 2 Pads)", cat: "Console & VR", mat: "PLA+", price: 20, retail: 42, rating: 4.9, badge: "Space Saver", printTime: "2h 45m • 118g", dims: "185 x 95 x 140 mm", compat: "All Headsets + PS5 / Xbox / Switch Controllers", desc: "All-in-one wall bracket holding one gaming headset and two controllers off your desk.", shape: "hook" },
+      { id: 8, name: "Meta Quest 3 & Touch Plus Desk Stand", cat: "Console & VR", mat: "PLA+", price: 24, retail: 55, rating: 5.0, badge: "VR Favorite", printTime: "3h 45m • 175g", dims: "210 x 180 x 195 mm", compat: "Meta Quest 3 & Quest 3S + Touch Plus", desc: "Balanced desk display stand cradling your Quest 3 headset plus both Touch Plus controllers.", shape: "stand" },
+      { id: 9, name: "PS5 Slim Wide-Stance Stabilizer Feet", cat: "Console & VR", mat: "PETG", price: 15, retail: 30, rating: 4.8, badge: "", printTime: "1h 30m • 58g", dims: "140 x 45 x 38 mm (Pair)", compat: "PS5 Slim Disc & Digital Editions", desc: "Upgraded wide-stance horizontal cooling feet for PS5 Slim Disc & Digital editions.", shape: "gpu" },
+      { id: 10, name: "Gaming Mouse Display & Charging Cradle", cat: "PC & Keyboard", mat: "PLA+", price: 15, retail: 32, rating: 4.7, badge: "", printTime: "1h 25m • 49g", dims: "85 x 70 x 92 mm", compat: "Logitech G Pro, Razer Viper, Finalmouse", desc: "Angled desktop trophy stand with front USB-C pass-through slot for wireless gaming mice.", shape: "stand" },
+      { id: 11, name: "Angled Mechanical Keyboard Display Stand", cat: "PC & Keyboard", mat: "PLA+", price: 16, retail: 34, rating: 4.8, badge: "", printTime: "1h 40m • 62g", dims: "145 x 110 x 85 mm (Pair)", compat: "60%, 65%, 75%, and TKL Keyboards", desc: "Two-piece angled riser for showcasing 60%, 75%, and TKL mechanical keyboards.", shape: "stand" },
+      { id: 12, name: "Under-Desk Slide-Out Stream Deck Mount", cat: "Desk & Streaming", mat: "PLA+", price: 19, retail: 39, rating: 4.9, badge: "Creator Pick", printTime: "2h 15m • 92g", dims: "155 x 135 x 55 mm", compat: "Elgato Stream Deck MK.2 / 15-Key & Macro Pads", desc: "Sliding under-desk rail bracket that tucks your Stream Deck or macro pad away when not streaming.", shape: "tray" },
+      { id: 13, name: "Sliding Webcam Privacy Lens Cover & Hood", cat: "Desk & Streaming", mat: "PLA+", price: 11, retail: 22, rating: 4.7, badge: "", printTime: "0h 55m • 24g", dims: "98 x 45 x 32 mm", compat: "Logitech C920, C922, Brio 4K", desc: "Print-in-place sliding shutter privacy cover plus glare hood for C920 / 4K webcams.", shape: "hook" },
+      { id: 14, name: "External Portable SSD Under-Desk Sleeve", cat: "PC & Keyboard", mat: "PETG", price: 13, retail: 25, rating: 4.8, badge: "", printTime: "1h 05m • 31g", dims: "95 x 64 x 18 mm", compat: "Samsung T7 / T9 & SanDisk Extreme SSD", desc: "Slide-in under-desk mounting sleeve sized for Samsung T7 and SanDisk portable SSDs.", shape: "tray" },
+      { id: 15, name: "Clip-On Monitor Riser Side Caddy", cat: "Desk & Streaming", mat: "PLA+", price: 18, retail: 34, rating: 4.8, badge: "", printTime: "2h 05m • 84g", dims: "130 x 65 x 75 mm", compat: "Universal Desk Shelves & Monitor Risers", desc: "Side organizer pocket for pens, remotes, wireless earbuds, and picks.", shape: "tray" },
+      { id: 16, name: "Dual-Color 3D Gamertag Desk Sign", cat: "Desk & Streaming", mat: "PLA+", price: 20, retail: 42, rating: 5.0, badge: "Custom Name", customTag: true, printTime: "2h 10m • 78g", dims: "210 x 45 x 55 mm", compat: "Custom 3D Extruded Nameplate (Up to 16 Chars)", desc: "3D-extruded dual-tone nameplate featuring your custom channel name or gamertag.", shape: "stand" },
+      { id: 17, name: "Monitor-Side Clamp Phone Mount", cat: "Desk & Streaming", mat: "PLA+", price: 16, retail: 29, rating: 4.8, badge: "", printTime: "1h 35m • 54g", dims: "95 x 68 x 55 mm", compat: "Flat & Curved Gaming Monitors (iPhone & Galaxy)", desc: "Clamps onto your monitor bezel to hold your phone upright for live stream chat or Discord.", shape: "hook" },
+      { id: 18, name: "Textured Grip Controller Back-Paddle Kit", cat: "Console & VR", mat: "PETG", price: 15, retail: 35, rating: 4.9, badge: "Pro Aim", printTime: "1h 20m • 42g", dims: "82 x 54 x 22 mm", compat: "PS5 DualSense & Xbox Series Controllers", desc: "Clip-on ergonomic back paddles with textured grip for faster jumps and reloads.", shape: "stick" },
+      { id: 19, name: "Ergonomic Comfort Grip Case for Switch", cat: "Console & VR", mat: "PLA+", price: 18, retail: 36, rating: 4.9, badge: "", printTime: "2h 30m • 96g", dims: "245 x 105 x 42 mm", compat: "Nintendo Switch & Switch OLED", desc: "Snap-on contoured controller handles that eliminate hand cramps during handheld Switch play.", shape: "tray" },
+      {
+        id: 20,
+        name: "Gamer Collectibles & Setup Flair",
+        cat: "Collectibles",
+        mat: "PLA+",
+        price: 18,
+        retail: 38,
+        rating: 5.0,
+        badge: "3-in-1 Pack",
+        printTime: "2h 40m • 95g",
+        dims: "Varies by Style Option",
+        compat: "Desk Display, Wall Flair & Custom Gifts",
+        desc: "Choose between 3 fan-favorite 3D prints — each available in all 5 multi-color filament schemes!",
+        shape: "dragon",
+        variants: new Array(
+          { name: "Articulated Cyber Dragon Desk Companion", price: 18, retail: 38, shape: "dragon", printTime: "2h 55m • 98g", dims: "230 x 55 x 42 mm (Print-in-Place Articulated)" },
+          { name: "Miniature Articulated Iron Man / Mecha Helmet", price: 15, retail: 34, shape: "helmet", printTime: "2h 10m • 74g", dims: "72 x 60 x 82 mm (Movable Faceplate)" },
+          { name: "Modular Hex Wall Tile Starter Pack (6-Pack)", price: 20, retail: 44, shape: "hex", printTime: "3h 15m • 125g", dims: "115 x 100 x 12 mm per tile (6 Tiles)" }
+        )
+      }
     );
 
-var products = new Array(
-  { id: 1, name: "WASD Keyboard Thumbstick Mod", cat: "PC & Keyboard", mat: "PLA+", price: 14, rating: 5.0, badge: "MS #1 Pick", printTime: "1h 15m • 38g", dims: "58 x 44 x 36 mm (Universal WASD)", desc: "Analog-style concave thumbstick cradle that sits over your WASD keys for smoother movement.", shape: "stick" },
-  { id: 2, name: "Screw-Adjustable GPU Anti-Sag Pillar", cat: "PC & Keyboard", mat: "PETG", price: 18, rating: 4.9, badge: "Best Seller", printTime: "1h 50m • 64g", dims: "45 x 45 x 70-120 mm (Adjustable)", desc: "Threaded precision support pillar to prevent heavy triple-fan GPU droop.", shape: "gpu" },
-  { id: 3, name: "120mm Honeycomb PC Fan Grill", cat: "PC & Keyboard", mat: "PETG", price: 14, rating: 4.8, badge: "", customTag: true, printTime: "1h 05m • 34g", dims: "120 x 120 x 6 mm", desc: "Custom hex-mesh protective PC fan shroud with optional center gamertag emblem.", shape: "fan" },
-  { id: 4, name: "Fan-Mounted Collectible Display Shelf", cat: "PC & Keyboard", mat: "PETG", price: 16, rating: 4.9, badge: "", printTime: "1h 35m • 52g", dims: "120 x 95 x 120 mm", desc: "Mounts onto 120mm case fan holes to display mini figures inside tempered-glass rigs.", shape: "gpu" },
-  { id: 5, name: "Weighted Desktop Gaming Headset Tower", cat: "Desk & Streaming", mat: "PLA+", price: 22, rating: 4.9, badge: "Best Seller", printTime: "3h 20m • 145g", dims: "130 x 130 x 245 mm", desc: "Stable weighted desk stand with wide curved headband cradle for gaming headsets.", shape: "stand" },
-  { id: 6, name: "Dual-Tier Vertical Controller Tower", cat: "Console & VR", mat: "PLA+", price: 22, rating: 4.8, badge: "", printTime: "3h 10m • 138g", dims: "120 x 135 x 220 mm", desc: "Two-tier vertical desk stand compatible with PS5 DualSense, Xbox, and Switch Pro pads.", shape: "stand" },
-  { id: 7, name: "Combo Wall Mount (1 Headset + 2 Pads)", cat: "Console & VR", mat: "PLA+", price: 20, rating: 4.9, badge: "Space Saver", printTime: "2h 45m • 118g", dims: "185 x 95 x 140 mm", desc: "All-in-one wall bracket holding one gaming headset and two controllers off your desk.", shape: "hook" },
-  { id: 8, name: "Meta Quest 3 & Touch Plus Desk Stand", cat: "Console & VR", mat: "PLA+", price: 24, rating: 5.0, badge: "VR Favorite", printTime: "3h 45m • 175g", dims: "210 x 180 x 195 mm", desc: "Balanced desk display stand cradling your Quest 3 headset plus both Touch Plus controllers.", shape: "stand" },
-  { id: 9, name: "PS5 Slim Wide-Stance Stabilizer Feet", cat: "Console & VR", mat: "PETG", price: 15, rating: 4.8, badge: "", printTime: "1h 30m • 58g", dims: "140 x 45 x 38 mm (Pair)", desc: "Upgraded wide-stance horizontal cooling feet for PS5 Slim Disc & Digital editions.", shape: "gpu" },
-  { id: 10, name: "Gaming Mouse Display & Charging Cradle", cat: "PC & Keyboard", mat: "PLA+", price: 15, rating: 4.7, badge: "", printTime: "1h 25m • 49g", dims: "85 x 70 x 92 mm", desc: "Angled desktop trophy stand with front USB-C pass-through slot for wireless gaming mice.", shape: "stand" },
-  { id: 11, name: "Angled Mechanical Keyboard Display Stand", cat: "PC & Keyboard", mat: "PLA+", price: 16, rating: 4.8, badge: "", printTime: "1h 40m • 62g", dims: "145 x 110 x 85 mm (Pair)", desc: "Two-piece angled riser for showcasing 60%, 75%, and TKL mechanical keyboards.", shape: "stand" },
-  { id: 12, name: "Under-Desk Slide-Out Stream Deck Mount", cat: "Desk & Streaming", mat: "PLA+", price: 19, rating: 4.9, badge: "Creator Pick", printTime: "2h 15m • 92g", dims: "155 x 135 x 55 mm", desc: "Sliding under-desk rail bracket that tucks your Stream Deck or macro pad away when not streaming.", shape: "tray" },
-  { id: 13, name: "Sliding Webcam Privacy Lens Cover & Hood", cat: "Desk & Streaming", mat: "PLA+", price: 11, rating: 4.7, badge: "", printTime: "0h 55m • 24g", dims: "98 x 45 x 32 mm", desc: "Print-in-place sliding shutter privacy cover plus glare hood for C920 / 4K webcams.", shape: "hook" },
-  { id: 14, name: "External Portable SSD Under-Desk Sleeve", cat: "PC & Keyboard", mat: "PETG", price: 13, rating: 4.8, badge: "", printTime: "1h 05m • 31g", dims: "95 x 64 x 18 mm", desc: "Slide-in under-desk mounting sleeve sized for Samsung T7 and SanDisk portable SSDs.", shape: "tray" },
-  { id: 15, name: "Clip-On Monitor Riser Side Caddy", cat: "Desk & Streaming", mat: "PLA+", price: 18, rating: 4.8, badge: "", printTime: "2h 05m • 84g", dims: "130 x 65 x 75 mm", desc: "Side organizer pocket for pens, remotes, wireless earbuds, and picks.", shape: "tray" },
-  { id: 16, name: "Dual-Color 3D Gamertag Desk Sign", cat: "Desk & Streaming", mat: "PLA+", price: 20, rating: 5.0, badge: "Custom Name", customTag: true, printTime: "2h 10m • 78g", dims: "210 x 45 x 55 mm", desc: "3D-extruded dual-tone nameplate featuring your custom channel name or gamertag.", shape: "stand" },
-  { id: 17, name: "Monitor-Side Clamp Phone Mount", cat: "Desk & Streaming", mat: "PLA+", price: 16, rating: 4.8, badge: "", printTime: "1h 35m • 54g", dims: "95 x 68 x 55 mm", desc: "Clamps onto your monitor bezel to hold your phone upright for live stream chat or Discord.", shape: "hook" },
-  { id: 18, name: "Textured Grip Controller Back-Paddle Kit", cat: "Console & VR", mat: "PETG", price: 15, rating: 4.9, badge: "Pro Aim", printTime: "1h 20m • 42g", dims: "82 x 54 x 22 mm", desc: "Clip-on ergonomic back paddles with textured grip for faster jumps and reloads.", shape: "stick" },
-  { id: 19, name: "Ergonomic Comfort Grip Case for Switch", cat: "Console & VR", mat: "PLA+", price: 18, rating: 4.9, badge: "", printTime: "2h 30m • 96g", dims: "245 x 105 x 42 mm", desc: "Snap-on contoured controller handles that eliminate hand cramps during handheld Switch play.", shape: "tray" },
-  {
-    id: 20,
-    name: "Gamer Collectibles & Setup Flair",
-    cat: "Collectibles",
-    mat: "PLA+",
-    price: 18,
-    rating: 5.0,
-    badge: "3-in-1 Pack",
-    printTime: "2h 40m • 95g",
-    dims: "Varies by Style Option",
-    desc: "Choose between 3 fan-favorite 3D prints — each available in all 5 multi-color filament schemes!",
-    shape: "dragon",
-    variants: new Array(
-      { name: "Articulated Cyber Dragon Desk Companion", price: 18, shape: "dragon", printTime: "2h 55m • 98g", dims: "230 x 55 x 42 mm (Print-in-Place Articulated)" },
-      { name: "Miniature Articulated Iron Man / Mecha Helmet", price: 15, shape: "helmet", printTime: "2h 10m • 74g", dims: "72 x 60 x 82 mm (Movable Faceplate)" },
-      { name: "Modular Hex Wall Tile Starter Pack (6-Pack)", price: 20, shape: "hex", printTime: "3h 15m • 125g", dims: "115 x 100 x 12 mm per tile (6 Tiles)" }
-    )
-  }
-);
-
-function loadJSON(key, fallback) {
-  try {
-    var raw = localStorage.getItem(key);
-    return raw ? JSON.parse(raw) : fallback;
-  } catch (e) {
-    return fallback;
-  }
-}
-
-var cart = loadJSON("ms_lab_cart", new Array());
-var wishlist = loadJSON("ms_lab_wish", new Array());
-var usersDB = loadJSON("ms_lab_users", new Array());
-var currentUser = loadJSON("ms_lab_current_user", null);
-var ordersDB = loadJSON("ms_lab_orders", new Array());
-var reviewsDB = loadJSON("ms_lab_reviews", {});
-var recentIDs = loadJSON("ms_lab_recent", new Array());
-
-var selectedColors = {};
-var selectedVariants = {};
-for (var i = 0; i < products.length; i++) {
-  selectedColors[products[i].id] = 2;
-  selectedVariants[products[i].id] = 0;
-}
-var currentFilter = "All";
-var currentSearch = "";
-var currentSort = "featured";
-var activePromoDiscount = 0;
-var activePromoLabel = "";
-
-function saveAllStorage() {
-  localStorage.setItem("ms_lab_cart", JSON.stringify(cart));
-  localStorage.setItem("ms_lab_wish", JSON.stringify(wishlist));
-  localStorage.setItem("ms_lab_users", JSON.stringify(usersDB));
-  localStorage.setItem("ms_lab_current_user", JSON.stringify(currentUser));
-  localStorage.setItem("ms_lab_orders", JSON.stringify(ordersDB));
-  localStorage.setItem("ms_lab_reviews", JSON.stringify(reviewsDB));
-  localStorage.setItem("ms_lab_recent", JSON.stringify(recentIDs));
-}
-
-function mk(tag, cls, css) {
-  var e = document.createElement(tag);
-  if (cls) e.className = cls;
-  if (css) e.style.cssText = css;
-  return e;
-}
-
-function buildModelNode(shape, pCol, aCol) {
-  var box = mk("div", "model-box");
-  if (shape === "gpu") {
-    box.appendChild(mk("div", "part-gpu-base", "background:" + pCol));
-    box.appendChild(mk("div", "part-gpu-pillar", "background:" + pCol));
-    box.appendChild(mk("div", "part-gpu-top", "background:" + aCol));
-  } else if (shape === "fan") {
-    var fr = mk("div", "part-fan-frame", "background:" + pCol);
-    var rg = mk("div", "part-fan-ring", "border-color:" + aCol);
-    rg.appendChild(mk("div", "part-fan-hub", "background:" + aCol));
-    fr.appendChild(rg); box.appendChild(fr);
-  } else if (shape === "stand") {
-    box.appendChild(mk("div", "part-stand-base", "background:" + pCol));
-    var bk = mk("div", "part-stand-back", "background:" + pCol);
-    bk.appendChild(mk("div", "part-stand-badge", "background:" + aCol));
-    box.appendChild(bk);
-  } else if (shape === "hook") {
-    box.appendChild(mk("div", "part-hook-top", "background:" + pCol));
-    box.appendChild(mk("div", "part-hook-arm", "background:" + pCol));
-    box.appendChild(mk("div", "part-hook-lip", "background:" + aCol));
-  } else if (shape === "stick") {
-    box.appendChild(mk("div", "part-stick-base", "background:" + pCol));
-    box.appendChild(mk("div", "part-stick-stem", "background:" + pCol));
-    box.appendChild(mk("div", "part-stick-cap", "background:" + aCol));
-  } else if (shape === "helmet") {
-    var hm = mk("div", "part-helmet-dome", "background:" + pCol);
-    hm.appendChild(mk("div", "part-helmet-eyes", "background:" + aCol));
-    hm.appendChild(mk("div", "part-helmet-chin", "background:" + aCol));
-    box.appendChild(hm);
-  } else if (shape === "dragon") {
-    for (var d = 0; d < 4; d++) {
-      box.appendChild(mk("div", "part-dragon-seg", "background:" + (d % 2 === 0 ? pCol : aCol)));
-    }
-  } else if (shape === "hex") {
-    var hr = mk("div", "part-hex-row");
-    hr.appendChild(mk("div", "part-hex-tile", "background:" + pCol));
-    hr.appendChild(mk("div", "part-hex-tile", "background:" + aCol));
-    hr.appendChild(mk("div", "part-hex-tile", "background:" + pCol));
-    box.appendChild(hr);
-  } else {
-    var tr = mk("div", "part-tray-box", "background:" + pCol);
-    tr.appendChild(mk("div", "part-tray-stripe", "background:" + aCol));
-    box.appendChild(tr);
-  }
-  return box;
-}
-
-function getActiveItemData(item) {
-  if (item.variants && item.variants.length > 0) {
-    var v = item.variants[selectedVariants[item.id]];
-    return { displayName: v.name, price: v.price, shape: v.shape, dims: v.dims, printTime: v.printTime };
-  }
-  return { displayName: item.name, price: item.price, shape: item.shape, dims: item.dims, printTime: item.printTime };
-}
-
-function isWishlisted(id) {
-  return wishlist.indexOf(id) !== -1;
-}
-
-var wishFilterBtnRef = null;
-function updateWishTabLabel() {
-  if (wishFilterBtnRef) {
-    wishFilterBtnRef.textContent = "♥ Wishlist (" + wishlist.length + ")";
-  }
-}
-
-function toggleWishlist(id) {
-  var idx = wishlist.indexOf(id);
-  if (idx === -1) wishlist.push(id);
-  else wishlist.splice(idx, 1);
-  saveAllStorage();
-  updateWishTabLabel();
-  renderGrid();
-}
-
-function populateStage(stage, item, scheme, includeWish) {
-  var active = getActiveItemData(item);
-  stage.textContent = "";
-  stage.appendChild(mk("div", "cad-grid"));
-  var cTag = mk("span", "cat-tag"); cTag.textContent = item.cat + " • " + item.mat; stage.appendChild(cTag);
-  if (item.badge) {
-    var rb = mk("span", "badge-ribbon"); rb.textContent = item.badge; stage.appendChild(rb);
-  }
-  if (includeWish) {
-    var wb = mk("button", "wish-btn" + (isWishlisted(item.id) ? " saved" : ""));
-    wb.textContent = isWishlisted(item.id) ? "♥" : "♡";
-    wb.title = "Save to Wishlist";
-    wb.onclick = function(e) {
-      e.stopPropagation();
-      toggleWishlist(item.id);
+    var stateTaxRates = {
+      NY: 0.08875, NJ: 0.06625, CA: 0.0725, TX: 0.0625, FL: 0.06, IL: 0.0625,
+      PA: 0.06, OH: 0.0575, GA: 0.04, NC: 0.0475, MI: 0.06, VA: 0.053,
+      WA: 0.065, AZ: 0.056, MA: 0.0625, OR: 0, NH: 0, DE: 0, MT: 0, AK: 0
     };
-    stage.appendChild(wb);
-  }
-  stage.appendChild(buildModelNode(active.shape, scheme.primary, scheme.accent));
-}
+    function loadJSON(key, fallback) {
+      try {
+        var raw = localStorage.getItem(key);
+        return raw ? JSON.parse(raw) : fallback;
+      } catch (e) {
+        return fallback;
+      }
+    }
 
-var app = document.getElementById("app");
+    var cart = loadJSON("ms_lab_cart", new Array());
+    var savedForLater = loadJSON("ms_lab_saved_later", new Array());
+    var wishlist = loadJSON("ms_lab_wish", new Array());
+    var usersDB = loadJSON("ms_lab_users", new Array());
+    var currentUser = loadJSON("ms_lab_current_user", null);
+    var ordersDB = loadJSON("ms_lab_orders", new Array());
+    var reviewsDB = loadJSON("ms_lab_reviews", {});
+    var recentIDs = loadJSON("ms_lab_recent", new Array());
+    var compareIDs = new Array();
+    var userXP = Number(localStorage.getItem("ms_lab_xp") || 50);
+    var lastCheckin = localStorage.getItem("ms_lab_checkin") || "";
+    var pollVotes = loadJSON("ms_lab_polls", { "PS5 Vertical Cooling Dock": 14, "RGB Headphone Wall Hook": 19, "Switch 2 Cartridge Tower": 23 });
+    var comboVotes = loadJSON("ms_lab_combos", { "Neon Green & Matte Black": 18, "Purple & Metallic Gold": 24, "Chameleon Silk & White": 15 });
 
-var bar = mk("div", "prelaunch-bar");
-bar.textContent = "PRE-LAUNCH STORE — Cart, Wishlist & Account save automatically in your browser. Zero payment collected until Bambu Lab A1 launch!";
-app.appendChild(bar);
+    var urlParams = new URLSearchParams(window.location.search);
+    if (urlParams.get("cart")) {
+      try {
+        var shared = JSON.parse(decodeURIComponent(atob(urlParams.get("cart"))));
+        if (Array.isArray(shared) && shared.length > 0) cart = shared;
+      } catch (e) {}
+    }
 
-var hdr = mk("div", "top-nav");
-var navIn = mk("div", "nav-inner");
-var br = mk("a", "brand"); br.href = "#";
-var badge = mk("div", "brand-badge"); badge.textContent = "MS";
-var bTitle = mk("div", "brand-title");
-bTitle.appendChild(document.createTextNode("MS Gaming "));
-var bSpan = mk("span"); bSpan.textContent = "Lab"; bTitle.appendChild(bSpan);
-br.appendChild(badge); br.appendChild(bTitle); navIn.appendChild(br);
+    var selectedColors = {};
+    var selectedVariants = {};
+    for (var i = 0; i < products.length; i++) {
+      selectedColors[products[i].id] = 2;
+      selectedVariants[products[i].id] = 0;
+    }
+    var currentFilter = "All";
+    var currentSearch = "";
+    var currentSort = "featured";
+    var activePromoDiscount = 0;
+    var activePromoLabel = "";
 
-var sWrap = mk("div", "search-wrap");
-var sInp = mk("input", "search-input");
-sInp.placeholder = "Search WASD joystick, GPU, Quest 3, Dragon, Iron Man...";
-sInp.oninput = function() { currentSearch = sInp.value.toLowerCase(); renderGrid(); };
-sWrap.appendChild(sInp); navIn.appendChild(sWrap);
+    function saveAllStorage() {
+      localStorage.setItem("ms_lab_cart", JSON.stringify(cart));
+      localStorage.setItem("ms_lab_saved_later", JSON.stringify(savedForLater));
+      localStorage.setItem("ms_lab_wish", JSON.stringify(wishlist));
+      localStorage.setItem("ms_lab_users", JSON.stringify(usersDB));
+      localStorage.setItem("ms_lab_current_user", JSON.stringify(currentUser));
+      localStorage.setItem("ms_lab_orders", JSON.stringify(ordersDB));
+      localStorage.setItem("ms_lab_reviews", JSON.stringify(reviewsDB));
+      localStorage.setItem("ms_lab_recent", JSON.stringify(recentIDs));
+      localStorage.setItem("ms_lab_xp", String(userXP));
+      localStorage.setItem("ms_lab_polls", JSON.stringify(pollVotes));
+      localStorage.setItem("ms_lab_combos", JSON.stringify(comboVotes));
+    }
 
-var links = mk("div", "nav-links");
-var l1 = mk("a"); l1.href = "#catalog"; l1.textContent = "20 Gear"; links.appendChild(l1);
-var l2 = mk("a"); l2.href = "#bundles"; l2.textContent = "Bundles"; links.appendChild(l2);
-var l3 = mk("a"); l3.href = "#custom"; l3.textContent = "Custom"; links.appendChild(l3);
-var l4 = mk("a"); l4.href = "#"; l4.textContent = "YouTube";
-l4.onclick = function(e) { e.preventDefault(); window.open(ytUrl, "_blank"); };
-links.appendChild(l4);
+    function addXP(pts) {
+      userXP += pts;
+      saveAllStorage();
+      refreshAccountBtn();
+    }
 
-var spinBtn = mk("button", "btn-outline");
-spinBtn.textContent = "Spin Coupon";
-spinBtn.onclick = function() { openSpinModal(); };
-links.appendChild(spinBtn);
+    function mk(tag, cls, css) {
+      var e = document.createElement(tag);
+      if (cls) e.className = cls;
+      if (css) e.style.cssText = css;
+      return e;
+    }
 
-var trackBtn = mk("button", "btn-outline");
-trackBtn.textContent = "Track Order";
-trackBtn.onclick = function() { openTrackModal(); };
-links.appendChild(trackBtn);
+    function buildModelNode(shape, pCol, aCol) {
+      var box = mk("div", "model-box");
+      if (shape === "gpu") {
+        box.appendChild(mk("div", "part-gpu-base", "background:" + pCol));
+        box.appendChild(mk("div", "part-gpu-pillar", "background:" + pCol));
+        box.appendChild(mk("div", "part-gpu-top", "background:" + aCol));
+      } else if (shape === "fan") {
+        var fr = mk("div", "part-fan-frame", "background:" + pCol);
+        var rg = mk("div", "part-fan-ring", "border-color:" + aCol);
+        rg.appendChild(mk("div", "part-fan-hub", "background:" + aCol));
+        fr.appendChild(rg); box.appendChild(fr);
+      } else if (shape === "stand") {
+        box.appendChild(mk("div", "part-stand-base", "background:" + pCol));
+        var bk = mk("div", "part-stand-back", "background:" + pCol);
+        bk.appendChild(mk("div", "part-stand-badge", "background:" + aCol));
+        box.appendChild(bk);
+      } else if (shape === "hook") {
+        box.appendChild(mk("div", "part-hook-top", "background:" + pCol));
+        box.appendChild(mk("div", "part-hook-arm", "background:" + pCol));
+        box.appendChild(mk("div", "part-hook-lip", "background:" + aCol));
+      } else if (shape === "stick") {
+        box.appendChild(mk("div", "part-stick-base", "background:" + pCol));
+        box.appendChild(mk("div", "part-stick-stem", "background:" + pCol));
+        box.appendChild(mk("div", "part-stick-cap", "background:" + aCol));
+      } else if (shape === "helmet") {
+        var hm = mk("div", "part-helmet-dome", "background:" + pCol);
+        hm.appendChild(mk("div", "part-helmet-eyes", "background:" + aCol));
+        hm.appendChild(mk("div", "part-helmet-chin", "background:" + aCol));
+        box.appendChild(hm);
+      } else if (shape === "dragon") {
+        for (var d = 0; d < 4; d++) {
+          box.appendChild(mk("div", "part-dragon-seg", "background:" + (d % 2 === 0 ? pCol : aCol)));
+        }
+      } else if (shape === "hex") {
+        var hr = mk("div", "part-hex-row");
+        hr.appendChild(mk("div", "part-hex-tile", "background:" + pCol));
+        hr.appendChild(mk("div", "part-hex-tile", "background:" + aCol));
+        hr.appendChild(mk("div", "part-hex-tile", "background:" + pCol));
+        box.appendChild(hr);
+      } else {
+        var tr = mk("div", "part-tray-box", "background:" + pCol);
+        tr.appendChild(mk("div", "part-tray-stripe", "background:" + aCol));
+        box.appendChild(tr);
+      }
+      return box;
+    }
 
-var installBtn = mk("button", "btn-outline");
-installBtn.textContent = "Install App";
-installBtn.onclick = function() {
-  if (deferredInstallPrompt) {
-    deferredInstallPrompt.prompt();
-  } else {
-    alert("Install MS Gaming Lab App:\n\n• Chrome / Chromebook / PC: Click the Install icon in the right side of your address bar (or Menu -> Save and share -> Install page as app).\n• iPhone / Safari: Tap Share -> Add to Home Screen.\n• Android / Chrome: Tap Menu -> Install app.");
-  }
-};
-links.appendChild(installBtn);
+    function getActiveItemData(item) {
+      if (item.variants && item.variants.length > 0) {
+        var v = item.variants[selectedVariants[item.id]];
+        return { displayName: v.name, price: v.price, retail: v.retail, shape: v.shape, dims: v.dims, printTime: v.printTime };
+      }
+      return { displayName: item.name, price: item.price, retail: item.retail, shape: item.shape, dims: item.dims, printTime: item.printTime };
+    }
+    function isWishlisted(id) { return wishlist.indexOf(id) !== -1; }
+    var wishFilterBtnRef = null;
+    function updateWishTabLabel() {
+      if (wishFilterBtnRef) wishFilterBtnRef.textContent = "♥ Wishlist (" + wishlist.length + ")";
+    }
+    function toggleWishlist(id) {
+      var idx = wishlist.indexOf(id);
+      if (idx === -1) { wishlist.push(id); addXP(10); }
+      else wishlist.splice(idx, 1);
+      saveAllStorage();
+      updateWishTabLabel();
+      renderGrid();
+    }
 
-var acctBtn = mk("button", "btn-outline");
-acctBtn.onclick = function() { openAccountModal(); };
-links.appendChild(acctBtn);
+    function populateStage(stage, item, scheme, includeControls) {
+      var active = getActiveItemData(item);
+      stage.textContent = "";
+      stage.appendChild(mk("div", "cad-grid"));
+      var cTag = mk("span", "cat-tag"); cTag.textContent = item.cat + " • " + item.mat; stage.appendChild(cTag);
+      if (item.badge) {
+        var rb = mk("span", "badge-ribbon"); rb.textContent = item.badge; stage.appendChild(rb);
+      }
+      if (includeControls) {
+        var wb = mk("button", "wish-btn" + (isWishlisted(item.id) ? " saved" : ""));
+        wb.textContent = isWishlisted(item.id) ? "♥" : "♡";
+        wb.onclick = function(e) { e.stopPropagation(); toggleWishlist(item.id); };
+        stage.appendChild(wb);
 
-var cartBtn = mk("button", "cart-btn");
-cartBtn.appendChild(document.createTextNode("Cart "));
-var cartBadge = mk("span", "cart-count"); cartBadge.textContent = "0";
-cartBtn.appendChild(cartBadge);
-cartBtn.onclick = function() { openCart(); };
-links.appendChild(cartBtn);
+        var isCmp = compareIDs.indexOf(item.id) !== -1;
+        var cb = mk("button", "cmp-check" + (isCmp ? " active" : ""));
+        cb.textContent = isCmp ? "✓ Comparing" : "+ Compare";
+        cb.onclick = function(e) {
+          e.stopPropagation();
+          var ci = compareIDs.indexOf(item.id);
+          if (ci === -1) {
+            if (compareIDs.length >= 3) compareIDs.shift();
+            compareIDs.push(item.id);
+          } else {
+            compareIDs.splice(ci, 1);
+          }
+          renderGrid();
+          updateCompareBar();
+        };
+        stage.appendChild(cb);
+      }
+      stage.appendChild(buildModelNode(active.shape, scheme.primary, scheme.accent));
+    }
 
-navIn.appendChild(links); hdr.appendChild(navIn); app.appendChild(hdr);
+    var app = document.getElementById("app");
 
-function refreshAccountBtn() {
-  acctBtn.textContent = currentUser ? ("Hi, " + currentUser.gamertag) : "Sign In";
-}
-refreshAccountBtn();
-var hero = mk("div", "hero");
-var pill = mk("div", "status-pill");
-pill.appendChild(mk("span", "dot"));
-pill.appendChild(document.createTextNode(" 100% PURE 3D-PRINTED GEAR • BAMBU LAB A1 STUDIO"));
-hero.appendChild(pill);
+    var bar = mk("div", "prelaunch-bar");
+    bar.textContent = "MID-DECEMBER LAUNCH QUEUE: 14 OF 25 FOUNDER SPOTS LEFT • Free 3D Founder Keychain on every launch reservation!";
+    app.appendChild(bar);
 
-var h1 = mk("h1");
-h1.appendChild(document.createTextNode("Precision 3D-Printed "));
-var h1s = mk("span"); h1s.textContent = "PC & Gaming Gear"; h1.appendChild(h1s);
-hero.appendChild(h1);
+    var hdr = mk("div", "top-nav");
+    var navIn = mk("div", "nav-inner");
+    var br = mk("a", "brand"); br.href = "#";
+    var badge = mk("div", "brand-badge"); badge.textContent = "MS";
+    var bTitle = mk("div", "brand-title");
+    bTitle.appendChild(document.createTextNode("MS Gaming "));
+    var bSpan = mk("span"); bSpan.textContent = "Lab"; bTitle.appendChild(bSpan);
+    br.appendChild(badge); br.appendChild(bTitle); navIn.appendChild(br);
 
-var hp = mk("p");
-hp.textContent = "Engineered for clean desk setups, GPU protection, PS5 stations, and Meta Quest 3 rigs. Save items to your wishlist, spin for a coupon, or reserve your launch order.";
-hero.appendChild(hp);
+    var sWrap = mk("div", "search-wrap");
+    var sInp = mk("input", "search-input");
+    sInp.placeholder = "Search WASD joystick, GPU, Quest 3, Dragon...";
+    sInp.oninput = function() { currentSearch = sInp.value.toLowerCase(); renderGrid(); };
+    sWrap.appendChild(sInp); navIn.appendChild(sWrap);
 
-var hAct = mk("div", "hero-actions");
-var a1 = mk("a", "btn-primary"); a1.href = "#catalog"; a1.textContent = "Shop 20 Launch Items"; hAct.appendChild(a1);
-var a2 = mk("a", "btn-outline"); a2.href = "#bundles"; a2.textContent = "View Starter Bundles"; hAct.appendChild(a2);
-hero.appendChild(hAct); app.appendChild(hero);
+    var links = mk("div", "nav-links");
+    var l1 = mk("a"); l1.href = "#catalog"; l1.textContent = "Gear"; links.appendChild(l1);
+    var l2 = mk("a"); l2.href = "#interactive"; l2.textContent = "Tools"; links.appendChild(l2);
+    var l3 = mk("a"); l3.href = "#bundles"; l3.textContent = "Bundles"; links.appendChild(l3);
+    var l4 = mk("a"); l4.href = "#"; l4.textContent = "YouTube";
+    l4.onclick = function(e) { e.preventDefault(); window.open(ytUrl, "_blank"); };
+    links.appendChild(l4);
 
-var catSec = mk("div", "", "max-width:1280px;margin:0 auto;padding:34px 18px;"); catSec.id = "catalog";
-var cHead = mk("div", "section-head");
-var ch2 = mk("h2"); ch2.textContent = "20 Launch Catalog Designs"; cHead.appendChild(ch2);
-var cp = mk("p"); cp.textContent = "Click any product card for print times, specs, custom engraving & reviews, or tap ♥ to save to Wishlist."; cHead.appendChild(cp);
-catSec.appendChild(cHead);
+    var quizBtn = mk("button", "btn-outline"); quizBtn.textContent = "Setup Quiz";
+    quizBtn.onclick = function() { openQuizModal(); }; links.appendChild(quizBtn);
 
-var toolbar = mk("div", "toolbar");
-var filterBar = mk("div", "filters"); toolbar.appendChild(filterBar);
+    var chestBtn = mk("button", "btn-outline"); chestBtn.textContent = "Daily Loot";
+    chestBtn.onclick = function() { claimDailyLoot(); }; links.appendChild(chestBtn);
 
-var sortSel = mk("select", "sort-select");
-var sortOpts = new Array(
-  { v: "featured", t: "Sort: Featured" },
-  { v: "low", t: "Price: Low to High" },
-  { v: "high", t: "Price: High to Low" },
-  { v: "rating", t: "Top Customer Rated" }
-);
-for (var so = 0; so < sortOpts.length; so++) {
-  var sop = mk("option"); sop.value = sortOpts[so].v; sop.textContent = sortOpts[so].t;
-  sortSel.appendChild(sop);
-}
-sortSel.onchange = function() { currentSort = sortSel.value; renderGrid(); };
-toolbar.appendChild(sortSel);
-catSec.appendChild(toolbar);
+    var spinBtn = mk("button", "btn-outline"); spinBtn.textContent = "Spin Wheel";
+    spinBtn.onclick = function() { openSpinModal(); }; links.appendChild(spinBtn);
 
-var grid = mk("div", "grid"); catSec.appendChild(grid);
-app.appendChild(catSec);
+    var trackBtn = mk("button", "btn-outline"); trackBtn.textContent = "Track Order";
+    trackBtn.onclick = function() { openTrackModal(); }; links.appendChild(trackBtn);
 
-var recSec = mk("div", "", "max-width:1280px;margin:0 auto;padding:24px 18px;display:none;");
-var rHead = mk("div", "section-head");
-var rh2 = mk("h2", "", "font-size:1.45rem;"); rh2.textContent = "Recently Viewed Gear"; rHead.appendChild(rh2);
-recSec.appendChild(rHead);
-var recStrip = mk("div", "recent-strip"); recSec.appendChild(recStrip);
-app.appendChild(recSec);
+    var installBtn = mk("button", "btn-outline"); installBtn.textContent = "Install App";
+    installBtn.onclick = function() {
+      if (deferredInstallPrompt) deferredInstallPrompt.prompt();
+      else alert("Install MS Gaming Lab:\n• Chrome / Chromebook: Click Install icon in address bar\n• Android / iPhone: Share / Menu -> Add to Home Screen");
+    };
+    links.appendChild(installBtn);
 
-function renderRecent() {
-  recStrip.textContent = "";
-  if (recentIDs.length === 0) {
-    recSec.style.display = "none";
-    return;
-  }
-  recSec.style.display = "block";
-  for (var i = 0; i < recentIDs.length; i++) {
-    (function(pid) {
-      var item = products.find(function(x) { return x.id === pid; });
-      if (!item) return;
-      var rp = mk("div", "recent-pill");
-      rp.textContent = "#" + item.id + " " + item.name + " ($" + item.price + ")";
-      rp.onclick = function() { openDetail(item); };
-      recStrip.appendChild(rp);
-    })(recentIDs[i]);
-  }
-}
+    var acctBtn = mk("button", "btn-outline");
+    acctBtn.onclick = function() { openAccountModal(); }; links.appendChild(acctBtn);
 
-var bunSec = mk("div", "", "max-width:1280px;margin:0 auto;padding:38px 18px;"); bunSec.id = "bundles";
-var bHead = mk("div", "section-head");
-var bh2 = mk("h2"); bh2.textContent = "Frequently Bought Together Bundles"; bHead.appendChild(bh2);
-var bp = mk("p"); bp.textContent = "Add a complete matching 3-piece setup pack to your reservation cart in one click."; bHead.appendChild(bp);
-bunSec.appendChild(bHead);
+    var cartBtn = mk("button", "cart-btn");
+    cartBtn.appendChild(document.createTextNode("Cart "));
+    var cartBadge = mk("span", "cart-count"); cartBadge.textContent = "0";
+    cartBtn.appendChild(cartBadge);
+    cartBtn.onclick = function() { openCart(); };
+    links.appendChild(cartBtn);
 
-var bundles = new Array(
-  { key: "bundle-pc", name: "Ultimate PC Rig Starter Pack (3-Piece)", items: "WASD Thumbstick Mod + GPU Anti-Sag Pillar + 120mm Honeycomb Fan Grill", price: 40, orig: "$46.00 (Save $6)" },
-  { key: "bundle-console", name: "Console & VR Pro Station Bundle (3-Piece)", items: "Meta Quest 3 Stand + Dual Controller Tower + Back-Paddle Kit", price: 54, orig: "$61.00 (Save $7)" },
-  { key: "bundle-creator", name: "Streamer & Clean Desk Pack (3-Piece)", items: "Weighted Headset Tower + Custom Gamertag Sign + Monitor Phone Clamp", price: 51, orig: "$58.00 (Save $7)" }
-);
+    navIn.appendChild(links); hdr.appendChild(navIn); app.appendChild(hdr);
 
-var bunGrid = mk("div", "bundle-grid");
-for (var bIdx = 0; bIdx < bundles.length; bIdx++) {
-  (function(bItem) {
-    var bc = mk("div", "bundle-card");
-    var bTop = mk("div");
-    var tag = mk("span", "status-pill", "margin-bottom:10px;"); tag.textContent = "BUNDLE DEAL • " + bItem.orig; bTop.appendChild(tag);
-    var bt = mk("h3", "", "font-size:1.12rem;margin-bottom:6px;"); bt.textContent = bItem.name; bTop.appendChild(bt);
-    var bd = mk("p", "", "font-size:0.86rem;color:var(--text-muted);margin-bottom:14px;"); bd.textContent = bItem.items; bTop.appendChild(bd);
-    bc.appendChild(bTop);
+    function refreshAccountBtn() {
+      acctBtn.textContent = currentUser ? (currentUser.gamertag + " (" + userXP + " XP)") : ("Sign In (" + userXP + " XP)");
+    }
+    refreshAccountBtn();
+    var hero = mk("div", "hero");
+    var pill = mk("div", "status-pill");
+    pill.appendChild(mk("span", "dot"));
+    pill.appendChild(document.createTextNode(" 100% PURE 3D-PRINTED GEAR • BAMBU LAB A1 STUDIO"));
+    hero.appendChild(pill);
 
-    var bFoot = mk("div", "", "display:flex;justify-content:space-between;align-items:center;padding-top:12px;border-top:1px solid rgba(255,255,255,0.1);");
-    var bPr = mk("div", "price"); bPr.textContent = "$" + bItem.price + ".00";
-    var bAdd = mk("button", "btn-primary"); bAdd.textContent = "+ Add Bundle";
-    bAdd.onclick = function() {
-      addToCart(bItem.key, bItem.name, "MS Navy & Gold (Matching Set)", bItem.price, 1);
+    var h1 = mk("h1");
+    h1.appendChild(document.createTextNode("Precision 3D-Printed "));
+    var h1s = mk("span"); h1s.textContent = "PC & Gaming Gear"; h1.appendChild(h1s);
+    hero.appendChild(h1);
+
+    var hp = mk("p");
+    hp.textContent = "Custom desk mounts, GPU anti-sag pillars, PS5 & Quest 3 docks, KIRI head-scan mini-busts, and custom keycaps. Nationwide 50-state shipping ($5.99 or Free $50+) + Free Staten Island Pickup.";
+    hero.appendChild(hp);
+
+    var hAct = mk("div", "hero-actions");
+    var a1 = mk("a", "btn-primary"); a1.href = "#catalog"; a1.textContent = "Shop 20 Launch Items"; hAct.appendChild(a1);
+    var a2 = mk("a", "btn-outline"); a2.href = "#interactive"; a2.textContent = "Interactive Tools & Keycap Painter"; hAct.appendChild(a2);
+    var a3 = mk("a", "btn-outline"); a3.href = "#bundles"; a3.textContent = "Build-Your-Own Bundle"; hAct.appendChild(a3);
+    hero.appendChild(hAct); app.appendChild(hero);
+
+    var spoolWrap = mk("div", "spool-bar");
+    var spoolIn = mk("div", "spool-inner");
+    var spLeft = mk("div");
+    var spB = mk("strong", "", "color:var(--gold-bright);"); spB.textContent = "Bambu Lab A1 AMS Spools Loaded: "; spLeft.appendChild(spB);
+    spLeft.appendChild(document.createTextNode("MS Navy (840g) • Metallic Gold (610g) • Matte Black (920g) • Arctic White (780g)"));
+    var spRight = mk("div", "", "color:var(--gold-bright);font-weight:700;");
+    spRight.textContent = "@MSGaming0227 Sub Milestone: 780 / 1,000 (Unlocks Free Gold Silk Upgrade!)";
+    spoolIn.appendChild(spLeft); spoolIn.appendChild(spRight);
+    spoolWrap.appendChild(spoolIn); app.appendChild(spoolWrap);
+
+    var cmpBar = mk("div", "spool-bar", "display:none;");
+    var cmpIn = mk("div", "spool-inner");
+    var cmpTxt = mk("div", "", "font-weight:700;color:var(--gold-bright);");
+    var cmpBtns = mk("div", "", "display:flex;gap:8px;");
+    var cmpOpen = mk("button", "btn-primary"); cmpOpen.textContent = "Compare Now";
+    cmpOpen.onclick = function() { openCompareModal(); };
+    var cmpClear = mk("button", "btn-outline"); cmpClear.textContent = "Clear";
+    cmpClear.onclick = function() { compareIDs = new Array(); renderGrid(); updateCompareBar(); };
+    cmpBtns.appendChild(cmpOpen); cmpBtns.appendChild(cmpClear);
+    cmpIn.appendChild(cmpTxt); cmpIn.appendChild(cmpBtns);
+    cmpBar.appendChild(cmpIn); app.appendChild(cmpBar);
+
+    function updateCompareBar() {
+      if (compareIDs.length === 0) { cmpBar.style.display = "none"; return; }
+      cmpBar.style.display = "block";
+      var names = new Array();
+      for (var c = 0; c < compareIDs.length; c++) {
+        var found = products.find(function(x) { return x.id === compareIDs[c]; });
+        if (found) names.push(found.name);
+      }
+      cmpTxt.textContent = "Side-by-Side Compare (" + compareIDs.length + "/3): " + names.join(" vs. ");
+    }
+
+    var catSec = mk("div", "section-wrap"); catSec.id = "catalog";
+    var cHead = mk("div", "section-head");
+    var ch2 = mk("h2"); ch2.textContent = "20 Launch Catalog Designs"; cHead.appendChild(ch2);
+    var cp = mk("p"); cp.textContent = "Tap any card for 3D Spin & Zoom, GPU Sag Helper, Compatibility Check & Reviews."; cHead.appendChild(cp);
+    catSec.appendChild(cHead);
+
+    var toolbar = mk("div", "toolbar");
+    var filterBar = mk("div", "filters"); toolbar.appendChild(filterBar);
+
+    var rightTools = mk("div", "", "display:flex;gap:8px;flex-wrap:wrap;");
+    var setupSel = mk("select", "sort-select");
+    var setupOpts = new Array("Match My Setup: All", "Black Setup", "White Setup", "PS5 Navy/Gold", "Red Rig", "RGB Orange");
+    for (var su = 0; su < setupOpts.length; su++) {
+      var suo = mk("option"); suo.value = su === 0 ? "-1" : String(su - 1); suo.textContent = setupOpts[su];
+      setupSel.appendChild(suo);
+    }
+    setupSel.onchange = function() {
+      var val = Number(setupSel.value);
+      if (val >= 0) {
+        for (var k = 0; k < products.length; k++) selectedColors[products[k].id] = val;
+        renderGrid();
+      }
+    };
+    rightTools.appendChild(setupSel);
+
+    var sortSel = mk("select", "sort-select");
+    var sortOpts = new Array(
+      { v: "featured", t: "Sort: Featured" },
+      { v: "low", t: "Price: Low to High" },
+      { v: "high", t: "Price: High to Low" },
+      { v: "rating", t: "Top Rated" }
+    );
+    for (var so = 0; so < sortOpts.length; so++) {
+      var sop = mk("option"); sop.value = sortOpts[so].v; sop.textContent = sortOpts[so].t;
+      sortSel.appendChild(sop);
+    }
+    sortSel.onchange = function() { currentSort = sortSel.value; renderGrid(); };
+    rightTools.appendChild(sortSel);
+    toolbar.appendChild(rightTools);
+    catSec.appendChild(toolbar);
+
+    var grid = mk("div", "grid"); catSec.appendChild(grid);
+    app.appendChild(catSec);
+    var intSec = mk("div", "section-wrap"); intSec.id = "interactive";
+    var iHead = mk("div", "section-head");
+    var ih2 = mk("h2"); ih2.textContent = "Interactive Studio Tools & Customizers"; iHead.appendChild(ih2);
+    var ip = mk("p"); ip.textContent = "Click hotspots on the rig, paint a custom 8x8 pixel keycap, or vote on our next print!"; iHead.appendChild(ip);
+    intSec.appendChild(iHead);
+
+    var twoCol1 = mk("div", "two-col");
+
+    var hsBox = mk("div", "panel-box");
+    var hsH = mk("h3", "", "color:var(--gold-bright);margin-bottom:6px;"); hsH.textContent = "Shop the Setup: Interactive Rig Hotspots"; hsBox.appendChild(hsH);
+    var hsP = mk("p", "", "font-size:0.82rem;color:var(--text-muted);margin-bottom:10px;");
+    hsP.textContent = "Tap any glowing number (#1-#5) on the setup map to inspect that 3D print:"; hsBox.appendChild(hsP);
+    var hsStage = mk("div", "hotspot-stage");
+    hsStage.appendChild(mk("div", "cad-grid"));
+    var spots = new Array(
+      { top: "24%", left: "22%", pid: 2, lbl: "GPU Pillar" },
+      { top: "55%", left: "18%", pid: 3, lbl: "120mm Fan Grill" },
+      { top: "62%", left: "48%", pid: 1, lbl: "WASD Stick" },
+      { top: "28%", left: "72%", pid: 5, lbl: "Headset Tower" },
+      { top: "66%", left: "78%", pid: 8, lbl: "Quest 3 Stand" }
+    );
+    for (var sp = 0; sp < spots.length; sp++) {
+      (function(sObj, idx) {
+        var dot = mk("div", "hs-dot", "top:" + sObj.top + ";left:" + sObj.left);
+        dot.textContent = String(idx + 1);
+        dot.title = sObj.lbl;
+        dot.onclick = function() {
+          var found = products.find(function(x) { return x.id === sObj.pid; });
+          if (found) openDetail(found);
+        };
+        hsStage.appendChild(dot);
+      })(spots[sp], sp);
+    }
+    hsBox.appendChild(hsStage);
+    twoCol1.appendChild(hsBox);
+
+    var pxBox = mk("div", "panel-box");
+    var pxH = mk("h3", "", "color:var(--gold-bright);margin-bottom:6px;"); pxH.textContent = "8x8 Pixel Keycap Designer ($14)"; pxBox.appendChild(pxH);
+    var pxP = mk("p", "", "font-size:0.82rem;color:var(--text-muted);margin-bottom:10px;");
+    pxP.textContent = "Click squares to draw your custom 2-color mechanical keycap icon:"; pxBox.appendChild(pxP);
+    var pxGrid = mk("div", "pixel-grid");
+    var pxState = new Array();
+    for (var px = 0; px < 64; px++) {
+      (function(pIdx) {
+        pxState[pIdx] = false;
+        var cell = mk("div", "px-cell");
+        cell.onclick = function() {
+          pxState[pIdx] = !pxState[pIdx];
+          if (pxState[pIdx]) cell.classList.add("on");
+          else cell.classList.remove("on");
+        };
+        pxGrid.appendChild(cell);
+      })(px);
+    }
+    pxBox.appendChild(pxGrid);
+    var pxActs = mk("div", "", "display:flex;gap:8px;margin-top:12px;");
+    var pxClr = mk("button", "btn-outline"); pxClr.textContent = "Clear Grid";
+    pxClr.onclick = function() {
+      var cells = pxGrid.querySelectorAll(".px-cell");
+      for (var c = 0; c < cells.length; c++) { cells[c].classList.remove("on"); pxState[c] = false; }
+    };
+    var pxAdd = mk("button", "btn-primary"); pxAdd.textContent = "+ Add Custom Keycap ($14)";
+    pxAdd.onclick = function() {
+      var lit = pxState.filter(Boolean).length;
+      addToCart("px-keycap-" + lit + "-" + Date.now(), "Custom 8x8 Pixel Keycap (" + lit + " Gold Pixels)", "MS Navy & Gold", 14, 1);
+      addXP(25);
       openCart();
     };
-    bFoot.appendChild(bPr); bFoot.appendChild(bAdd);
-    bc.appendChild(bFoot);
-    bunGrid.appendChild(bc);
-  })(bundles[bIdx]);
-}
-bunSec.appendChild(bunGrid);
-app.appendChild(bunSec);
-var custSec = mk("div", "", "max-width:1280px;margin:0 auto;padding:38px 18px;"); custSec.id = "custom";
-var cuHead = mk("div", "section-head");
-var cuh2 = mk("h2"); cuh2.textContent = "Custom 3D Print Studio"; cuHead.appendChild(cuh2);
-var cup = mk("p"); cup.textContent = "Need a custom GPU bracket, desk mount, or STL file printed? Estimate your quote & add it to your cart."; cuHead.appendChild(cup);
-custSec.appendChild(cuHead);
+    pxActs.appendChild(pxClr); pxActs.appendChild(pxAdd);
+    pxBox.appendChild(pxActs);
+    twoCol1.appendChild(pxBox);
+    intSec.appendChild(twoCol1);
 
-var custBox = mk("div", "custom-box");
-var custLeft = mk("div");
-function addSelect(id, labelText, opts) {
-  var g = mk("div", "form-group");
-  var l = mk("span", "", "display:block;font-size:0.85rem;font-weight:700;margin-bottom:6px;color:var(--gold-bright);");
-  l.textContent = labelText; g.appendChild(l);
-  var sel = mk("select"); sel.id = id;
-  for (var i = 0; i < opts.length; i++) {
-    var o = mk("option"); o.value = opts[i].v; o.textContent = opts[i].t;
-    if (opts[i].sel) o.selected = true;
-    sel.appendChild(o);
-  }
-  sel.onchange = updateEstimate;
-  g.appendChild(sel); custLeft.appendChild(g);
-}
-addSelect("calcSize", "Part Size Category (Max 256 x 256 x 256 mm)", new Array(
-  { v: 12, t: "Small (Keycaps, adapters, mini props — under 80mm)" },
-  { v: 20, t: "Medium (Controller stand, headset hook, GPU pillar)", sel: true },
-  { v: 34, t: "Large (Console wall mount, Quest 3 stand, full tray)" }
-));
-addSelect("calcMat", "Filament Material", new Array(
-  { v: 0, t: "PLA Matte / Silk+ (Clean aesthetic & desk gear)" },
-  { v: 4, t: "PETG High-Heat (Inside PC cases & heavy mounts +$4)" }
-));
-addSelect("calcColor", "AMS Multi-Color Scheme", new Array(
-  { v: 0, t: "Single Color (Stealth Black or Arctic White)" },
-  { v: 3, t: "Dual-Tone AMS (MS Navy & Gold / Iron Red & Gold +$3)", sel: true }
-));
-var g4 = mk("div", "form-group");
-var l4 = mk("span", "", "display:block;font-size:0.85rem;font-weight:700;margin-bottom:6px;color:var(--gold-bright);");
-l4.textContent = "Describe Your Custom Idea or Paste STL Link"; g4.appendChild(l4);
-var ta = mk("textarea"); ta.id = "customIdea"; ta.rows = 3;
-ta.placeholder = "e.g., Custom RTX 5070 anti-sag support with MS logo in Navy & Gold...";
-g4.appendChild(ta); custLeft.appendChild(g4);
-custBox.appendChild(custLeft);
-
-var estCard = mk("div", "estimate-card");
-var estTop = mk("div");
-var epill = mk("span", "status-pill", "margin-bottom:10px;"); epill.textContent = "ESTIMATED LAUNCH QUOTE"; estTop.appendChild(epill);
-var eh3 = mk("h3"); eh3.textContent = "Custom Build Preview"; estTop.appendChild(eh3);
-var estOut = mk("div", "est-price"); estOut.id = "estOutput"; estOut.textContent = "$23.00"; estTop.appendChild(estOut);
-var ep = mk("p", "", "color:var(--text-muted);font-size:0.88rem;");
-ep.textContent = "Final quote confirmed when our Bambu Lab A1 Combo goes live. Zero payment collected during pre-launch.";
-estTop.appendChild(ep); estCard.appendChild(estTop);
-
-var custBtn = mk("button", "btn-primary", "width:100%;margin-top:18px;");
-custBtn.textContent = "Add Custom Print to Cart";
-custBtn.onclick = function() {
-  var idea = document.getElementById("customIdea").value.trim() || "Custom 3D Print Build";
-  var val = Number(document.getElementById("calcSize").value) + Number(document.getElementById("calcMat").value) + Number(document.getElementById("calcColor").value);
-  addToCart("custom-" + Date.now(), "Custom Print: " + idea, "Custom AMS", val, 1);
-  document.getElementById("customIdea").value = "";
-  openCart();
-};
-estCard.appendChild(custBtn); custBox.appendChild(estCard); custSec.appendChild(custBox); app.appendChild(custSec);
-
-var matSec = mk("div", "", "max-width:1280px;margin:0 auto;padding:34px 18px;");
-var mHead = mk("div", "section-head");
-var mh2 = mk("h2"); mh2.textContent = "Filament Material Comparison Guide"; mHead.appendChild(mh2);
-var mp = mk("p"); mp.textContent = "Every item is sliced at 0.20mm layer precision on our Bambu Lab A1 Combo."; mHead.appendChild(mp);
-matSec.appendChild(mHead);
-
-var tbl = mk("table", "spec-table");
-var thead = mk("thead");
-var hr = mk("tr");
-var headers = new Array("Filament Type", "Heat Limit", "Surface Finish", "Best MS Gaming Lab Use-Cases");
-for (var h = 0; h < headers.length; h++) {
-  var th = mk("th"); th.textContent = headers[h]; hr.appendChild(th);
-}
-thead.appendChild(hr); tbl.appendChild(thead);
-
-var tbody = mk("tbody");
-var rows = new Array(
-  new Array("PLA+ Matte & Silk+", "Up to 55°C (131°F)", "Ultra-clean low-glare matte", "Controller docks, Quest 3 stands, headset towers, Dragon & Iron Man collectibles"),
-  new Array("PETG High-Heat", "Up to 80°C (176°F)", "Semi-gloss impact-tough", "GPU anti-sag pillars, 120mm PC fan grills, PS5 Slim feet, SSD mounts")
-);
-for (var r = 0; r < rows.length; r++) {
-  var tr = mk("tr");
-  for (var c = 0; c < rows[r].length; c++) {
-    var td = mk("td");
-    if (c === 0) {
-      var b = mk("strong", "", "color:var(--gold-bright);"); b.textContent = rows[r][c]; td.appendChild(b);
-    } else {
-      td.textContent = rows[r][c];
-    }
-    tr.appendChild(td);
-  }
-  tbody.appendChild(tr);
-}
-tbl.appendChild(tbody);
-matSec.appendChild(tbl);
-app.appendChild(matSec);
-
-var foot = mk("div", "", "text-align:center;padding:32px 20px;border-top:1px solid var(--border);color:var(--text-muted);font-size:0.85rem;");
-var fp1 = mk("p");
-var fstr = mk("strong", "", "color:#fff;"); fstr.textContent = "MS Gaming Lab"; fp1.appendChild(fstr);
-fp1.appendChild(document.createTextNode(" • Official Hardware & 3D Print Studio of "));
-var fyt = mk("a", "", "color:var(--gold-bright);text-decoration:none;font-weight:700;");
-fyt.href = "#"; fyt.textContent = "@MSGaming0227";
-fyt.onclick = function(e) { e.preventDefault(); window.open(ytUrl, "_blank"); };
-fp1.appendChild(fyt); foot.appendChild(fp1);
-var fp2 = mk("p", "", "margin-top:6px;"); fp2.textContent = "Pre-Launch Showcase Mode — Zero charges or cards collected until studio launch.";
-foot.appendChild(fp2); app.appendChild(foot);
-var detBack = mk("div", "modal-backdrop");
-var detMod = mk("div", "modal");
-var detTitle = mk("h3"); detMod.appendChild(detTitle);
-var detStage = mk("div", "cad-stage", "height:170px;margin:12px 0;"); detMod.appendChild(detStage);
-var detDesc = mk("p", "", "color:var(--text-muted);font-size:0.92rem;"); detMod.appendChild(detDesc);
-var detVarWrap = mk("div"); detMod.appendChild(detVarWrap);
-var detCustomWrap = mk("div"); detMod.appendChild(detCustomWrap);
-var detSpecs = mk("div", "spec-box"); detMod.appendChild(detSpecs);
-
-var qtyRow = mk("div", "form-group", "display:flex;align-items:center;gap:12px;");
-var qLbl = mk("strong", "", "color:var(--gold-bright);font-size:0.9rem;"); qLbl.textContent = "Quantity:"; qtyRow.appendChild(qLbl);
-var qSel = mk("select", "", "width:90px;");
-for (var q = 1; q <= 10; q++) {
-  var qo = mk("option"); qo.value = q; qo.textContent = q; qSel.appendChild(qo);
-}
-qtyRow.appendChild(qSel); detMod.appendChild(qtyRow);
-
-var detActs = mk("div", "modal-actions");
-var detClose = mk("button", "btn-outline"); detClose.textContent = "Close";
-detClose.onclick = function() { detBack.style.display = "none"; };
-var detAdd = mk("button", "btn-primary"); detAdd.textContent = "Add to Cart";
-detActs.appendChild(detClose); detActs.appendChild(detAdd); detMod.appendChild(detActs);
-
-var revBox = mk("div", "spec-box", "margin-top:16px;");
-detMod.appendChild(revBox);
-detBack.appendChild(detMod); app.appendChild(detBack);
-
-var spinBack = mk("div", "modal-backdrop");
-var spinMod = mk("div", "modal", "text-align:center;");
-var spH = mk("h3"); spH.textContent = "Spin for a Pre-Launch Discount!"; spinMod.appendChild(spH);
-var spP = mk("p", "", "color:var(--text-muted);font-size:0.88rem;");
-spP.textContent = "Spin the MS Gaming Lab wheel to unlock an instant discount code for your reservation cart.";
-spinMod.appendChild(spP);
-var wheel = mk("div", "wheel-box"); wheel.textContent = "MS LAB"; spinMod.appendChild(wheel);
-var spRes = mk("div", "", "font-weight:800;color:var(--gold-bright);min-height:28px;margin-bottom:12px;");
-spinMod.appendChild(spRes);
-var spActs = mk("div", "modal-actions", "justify-content:center;");
-var spClose = mk("button", "btn-outline"); spClose.textContent = "Close";
-spClose.onclick = function() { spinBack.style.display = "none"; };
-var spGo = mk("button", "btn-primary"); spGo.textContent = "Spin Now!";
-var wheelDeg = 0;
-spGo.onclick = function() {
-  var prizes = new Array(
-    { label: "10% OFF (Code: MSGAMING10)", disc: 0.10 },
-    { label: "15% OFF VIP (Code: MSVIP15)", disc: 0.15 },
-    { label: "5% OFF (Code: MSLAB5)", disc: 0.05 },
-    { label: "10% OFF (Code: MSGAMING10)", disc: 0.10 }
-  );
-  var pick = prizes[Math.floor(Math.random() * prizes.length)];
-  wheelDeg += 1080 + Math.floor(Math.random() * 360);
-  wheel.style.transform = "rotate(" + wheelDeg + "deg)";
-  spRes.textContent = "Spinning...";
-  setTimeout(function() {
-    activePromoDiscount = pick.disc;
-    activePromoLabel = pick.label;
-    spRes.textContent = "You won: " + pick.label + " — Applied to your cart!";
-    updateCartUI();
-  }, 1450);
-};
-spActs.appendChild(spClose); spActs.appendChild(spGo); spinMod.appendChild(spActs);
-spinBack.appendChild(spinMod); app.appendChild(spinBack);
-function openSpinModal() { spinBack.style.display = "flex"; }
-
-var trkBack = mk("div", "modal-backdrop");
-var trkMod = mk("div", "modal");
-var trkH = mk("h3"); trkH.textContent = "Track Your MS Gaming Lab Reservation"; trkMod.appendChild(trkH);
-var trkP = mk("p", "", "color:var(--text-muted);font-size:0.88rem;margin-bottom:12px;");
-trkP.textContent = "Enter your reservation number (e.g., MS-4821) to check build & queue status.";
-trkMod.appendChild(trkP);
-var trkG = mk("div", "form-group");
-var trkInp = mk("input"); trkInp.placeholder = "Enter Order # (e.g., MS-1234)";
-trkG.appendChild(trkInp); trkMod.appendChild(trkG);
-var trkOut = mk("div", "spec-box", "display:none;"); trkMod.appendChild(trkOut);
-var trkActs = mk("div", "modal-actions");
-var trkClose = mk("button", "btn-outline"); trkClose.textContent = "Close";
-trkClose.onclick = function() { trkBack.style.display = "none"; };
-var trkCheck = mk("button", "btn-primary"); trkCheck.textContent = "Check Status";
-trkCheck.onclick = function() {
-  var q = trkInp.value.trim().toUpperCase().replace("#", "");
-  if (!q) return;
-  var found = ordersDB.find(function(o) { return o.id === q; });
-  trkOut.style.display = "block";
-  trkOut.textContent = "";
-  if (found) {
-    var s1 = mk("div"); s1.textContent = "Order #" + found.id + " (" + found.date + ") — " + found.total;
-    var s2 = mk("div"); s2.textContent = "Items: " + found.summary;
-    var s3 = mk("div", "", "color:var(--gold-bright);font-weight:700;margin-top:4px;");
-    s3.textContent = "Status: Reserved in Pre-Launch Print Queue (Bambu Lab A1 Combo)";
-    trkOut.appendChild(s1); trkOut.appendChild(s2); trkOut.appendChild(s3);
-  } else {
-    trkOut.textContent = "Order #" + q + " — Status: Queued for Pre-Launch Production (Sign in or place a reservation on this device to view full item breakdown).";
-  }
-};
-trkActs.appendChild(trkClose); trkActs.appendChild(trkCheck); trkMod.appendChild(trkActs);
-trkBack.appendChild(trkMod); app.appendChild(trkBack);
-function openTrackModal() {
-  if (ordersDB.length > 0 && !trkInp.value) trkInp.value = ordersDB[ordersDB.length - 1].id;
-  trkBack.style.display = "flex";
-}
-var acctBack = mk("div", "modal-backdrop");
-var acctMod = mk("div", "modal");
-acctBack.appendChild(acctMod); app.appendChild(acctBack);
-
-function openAccountModal() {
-  acctMod.textContent = "";
-  if (currentUser) {
-    var ah = mk("h3"); ah.textContent = "Welcome, " + currentUser.gamertag; acctMod.appendChild(ah);
-    var ap = mk("p", "", "color:var(--text-muted);font-size:0.88rem;");
-    ap.textContent = currentUser.email + " • Default Location: " + currentUser.location;
-    acctMod.appendChild(ap);
-
-    var oh = mk("h4", "", "color:var(--gold-bright);margin:14px 0 8px;");
-    oh.textContent = "Your Saved Reservations (" + ordersDB.length + ")";
-    acctMod.appendChild(oh);
-
-    if (ordersDB.length === 0) {
-      var noOrd = mk("p", "", "color:var(--text-muted);font-size:0.85rem;");
-      noOrd.textContent = "No reservations placed yet. Add items to your cart and place a $0 pre-launch reservation!";
-      acctMod.appendChild(noOrd);
-    } else {
-      for (var o = ordersDB.length - 1; o >= 0; o--) {
-        var ord = ordersDB[o];
-        var ob = mk("div", "spec-box");
-        var r1 = mk("div");
-        var b1 = mk("strong"); b1.textContent = "Order #" + ord.id; r1.appendChild(b1);
-        r1.appendChild(document.createTextNode(" (" + ord.date + ") — " + ord.total));
-        var r2 = mk("div"); r2.textContent = ord.summary;
-        ob.appendChild(r1); ob.appendChild(r2);
-        acctMod.appendChild(ob);
+    var twoCol2 = mk("div", "two-col", "margin-top:20px;");
+    var pollBox = mk("div", "panel-box");
+    var plH = mk("h3", "", "color:var(--gold-bright);margin-bottom:8px;"); plH.textContent = "Vote on Next @MSGaming0227 Print (+15 XP)"; pollBox.appendChild(plH);
+    var pollList = mk("div"); pollBox.appendChild(pollList);
+    function renderPolls() {
+      pollList.textContent = "";
+      var keys = Object.keys(pollVotes);
+      for (var k = 0; k < keys.length; k++) {
+        (function(kName) {
+          var row = mk("div", "", "display:flex;justify-content:space-between;align-items:center;padding:7px 0;border-bottom:1px solid rgba(255,255,255,0.08);");
+          var lbl = mk("span", "", "font-size:0.84rem;"); lbl.textContent = kName + " (" + pollVotes[kName] + " votes)";
+          var vb = mk("button", "btn-outline"); vb.textContent = "Vote";
+          vb.onclick = function() {
+            pollVotes[kName]++;
+            addXP(15);
+            renderPolls();
+          };
+          row.appendChild(lbl); row.appendChild(vb); pollList.appendChild(row);
+        })(keys[k]);
       }
     }
+    renderPolls();
+    twoCol2.appendChild(pollBox);
 
-    var aActs = mk("div", "modal-actions");
-    var outBtn = mk("button", "btn-outline"); outBtn.textContent = "Log Out";
-    outBtn.onclick = function() {
-      currentUser = null;
-      saveAllStorage();
-      refreshAccountBtn();
-      acctBack.style.display = "none";
+    var lbBox = mk("div", "panel-box");
+    var lbH = mk("h3", "", "color:var(--gold-bright);margin-bottom:8px;"); lbH.textContent = "Squad MS XP Leaderboard"; lbBox.appendChild(lbH);
+    var lbList = mk("div"); lbBox.appendChild(lbList);
+    function renderLeaderboard() {
+      lbList.textContent = "";
+      var youName = currentUser ? currentUser.gamertag : "You (Guest)";
+      var board = new Array(
+        { name: "MSGaming0227 (Founder)", xp: 1450 },
+        { name: "ShadowRig_NY", xp: 620 },
+        { name: "Quest3Pro_SI", xp: 480 },
+        { name: youName, xp: userXP }
+      );
+      board.sort(function(a, b) { return b.xp - a.xp; });
+      for (var b = 0; b < board.length; b++) {
+        var r = mk("div", "", "display:flex;justify-content:space-between;padding:7px 0;border-bottom:1px solid rgba(255,255,255,0.08);font-size:0.84rem;");
+        var n = mk("strong"); n.textContent = "#" + (b + 1) + " " + board[b].name;
+        var x = mk("span", "", "color:var(--gold-bright);font-weight:800;"); x.textContent = board[b].xp + " XP";
+        r.appendChild(n); r.appendChild(x); lbList.appendChild(r);
+      }
+    }
+    renderLeaderboard();
+    twoCol2.appendChild(lbBox);
+    intSec.appendChild(twoCol2);
+    app.appendChild(intSec);
+    var bunSec = mk("div", "section-wrap"); bunSec.id = "bundles";
+    var bHead = mk("div", "section-head");
+    var bh2 = mk("h2"); bh2.textContent = "Starter Bundles, Mystery Loot Box & Custom 3-Pack"; bHead.appendChild(bh2);
+    var bp = mk("p"); bp.textContent = "Save up to 15% with curated bundles, a Mystery Loot Box, or build your own 3-item pack."; bHead.appendChild(bp);
+    bunSec.appendChild(bHead);
+
+    var bundles = new Array(
+      { key: "bundle-pc", name: "Ultimate PC Rig Starter Pack (3-Piece)", items: "WASD Thumbstick Mod + GPU Anti-Sag Pillar + 120mm Honeycomb Fan Grill", price: 40, orig: "Save $6" },
+      { key: "bundle-console", name: "Console & VR Pro Station Bundle (3-Piece)", items: "Meta Quest 3 Stand + Dual Controller Tower + Back-Paddle Kit", price: 54, orig: "Save $7" },
+      { key: "bundle-mystery", name: "MS Gaming Lab Mystery Loot Box ($29)", items: "Surprise 3-Pack: 1 Main Stand + 1 Desk Organizer + 1 Articulated Collectible", price: 29, orig: "$48 Value!" }
+    );
+
+    var bunGrid = mk("div", "bundle-grid");
+    for (var bIdx = 0; bIdx < bundles.length; bIdx++) {
+      (function(bItem) {
+        var bc = mk("div", "bundle-card");
+        var bTop = mk("div");
+        var tag = mk("span", "status-pill", "margin-bottom:8px;"); tag.textContent = "BUNDLE • " + bItem.orig; bTop.appendChild(tag);
+        var bt = mk("h3", "", "font-size:1.08rem;margin-bottom:6px;"); bt.textContent = bItem.name; bTop.appendChild(bt);
+        var bd = mk("p", "", "font-size:0.84rem;color:var(--text-muted);margin-bottom:12px;"); bd.textContent = bItem.items; bTop.appendChild(bd);
+        bc.appendChild(bTop);
+
+        var bFoot = mk("div", "", "display:flex;justify-content:space-between;align-items:center;padding-top:10px;border-top:1px solid rgba(255,255,255,0.1);");
+        var bPr = mk("div", "price"); bPr.textContent = "$" + bItem.price + ".00";
+        var bAdd = mk("button", "btn-primary"); bAdd.textContent = "+ Add Bundle";
+        bAdd.onclick = function() {
+          addToCart(bItem.key, bItem.name, "MS Navy & Gold", bItem.price, 1);
+          addXP(40);
+          openCart();
+        };
+        bFoot.appendChild(bPr); bFoot.appendChild(bAdd);
+        bc.appendChild(bFoot);
+        bunGrid.appendChild(bc);
+      })(bundles[bIdx]);
+    }
+    bunSec.appendChild(bunGrid);
+
+    var byoBox = mk("div", "panel-box", "margin-top:20px;");
+    var byoH = mk("h3", "", "color:var(--gold-bright);margin-bottom:6px;"); byoH.textContent = "Build Your Own 3-Item Bundle (Automatic 15% Off)"; byoBox.appendChild(byoH);
+    var byoRow = mk("div", "", "display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin:10px 0;");
+    var byoSels = new Array();
+    for (var s = 0; s < 3; s++) {
+      var sel = mk("select", "sort-select", "width:100%;padding:9px;");
+      for (var p = 0; p < products.length; p++) {
+        var opt = mk("option"); opt.value = p; opt.textContent = "#" + products[p].id + " " + products[p].name + " ($" + products[p].price + ")";
+        if (p === s) opt.selected = true;
+        sel.appendChild(opt);
+      }
+      byoSels.push(sel);
+      byoRow.appendChild(sel);
+    }
+    byoBox.appendChild(byoRow);
+    var byoBtn = mk("button", "btn-primary"); byoBtn.textContent = "+ Add Custom 3-Pack (15% Off)";
+    byoBtn.onclick = function() {
+      var p1 = products[Number(byoSels[0].value)];
+      var p2 = products[Number(byoSels[1].value)];
+      var p3 = products[Number(byoSels[2].value)];
+      var discPrice = Math.round((p1.price + p2.price + p3.price) * 0.85);
+      addToCart("byo-" + p1.id + "-" + p2.id + "-" + p3.id, "Custom 3-Pack: " + p1.name + " + " + p2.name + " + " + p3.name, "MS Navy & Gold", discPrice, 1);
+      addXP(45);
+      openCart();
     };
-    var clBtn = mk("button", "btn-primary"); clBtn.textContent = "Done";
-    clBtn.onclick = function() { acctBack.style.display = "none"; };
-    aActs.appendChild(outBtn); aActs.appendChild(clBtn);
-    acctMod.appendChild(aActs);
-  } else {
-    var mode = "signup";
-    var title = mk("h3"); title.textContent = "Create MS Gaming Lab Account"; acctMod.appendChild(title);
-    var sub = mk("p", "", "color:var(--text-muted);font-size:0.86rem;margin-bottom:12px;");
-    sub.textContent = "Save your cart, wishlist, and launch reservations automatically.";
-    acctMod.appendChild(sub);
+    byoBox.appendChild(byoBtn);
+    bunSec.appendChild(byoBox);
+    app.appendChild(bunSec);
 
-    var tBar = mk("div", "tab-bar");
-    var tSign = mk("button", "tab-btn active"); tSign.textContent = "Sign Up";
-    var tLog = mk("button", "tab-btn"); tLog.textContent = "Log In";
-    tBar.appendChild(tSign); tBar.appendChild(tLog); acctMod.appendChild(tBar);
+    var custSec = mk("div", "section-wrap"); custSec.id = "custom";
+    var cuHead = mk("div", "section-head");
+    var cuh2 = mk("h2"); cuh2.textContent = "Custom 3D Print & Head-Scan Mini-Bust Studio"; cuHead.appendChild(cuh2);
+    var cup = mk("p"); cup.textContent = "Estimate a custom STL build (up to 256x256x256mm) or reserve a KIRI Engine 3D Head-Scan Mini-Bust!"; cuHead.appendChild(cup);
+    custSec.appendChild(cuHead);
 
-    function mkInp(ph, type) {
+    var custBox = mk("div", "two-col");
+    var custLeft = mk("div", "panel-box");
+    function addSelect(id, labelText, opts) {
       var g = mk("div", "form-group");
-      var i = mk("input"); i.placeholder = ph; if (type) i.type = type;
-      g.appendChild(i); acctMod.appendChild(g);
-      return i;
-    }
-    var inTag = mkInp("Gamertag / Full Name *");
-    var inEmail = mkInp("Email Address *", "email");
-    var inPass = mkInp("Password *", "password");
-    var inLoc = mkInp("US City/State or Staten Island Pickup *");
-
-    tSign.onclick = function() {
-      mode = "signup"; tSign.classList.add("active"); tLog.classList.remove("active");
-      title.textContent = "Create MS Gaming Lab Account";
-      inTag.parentElement.style.display = "block";
-      inLoc.parentElement.style.display = "block";
-    };
-    tLog.onclick = function() {
-      mode = "login"; tLog.classList.add("active"); tSign.classList.remove("active");
-      title.textContent = "Log In to MS Gaming Lab";
-      inTag.parentElement.style.display = "none";
-      inLoc.parentElement.style.display = "none";
-    };
-
-    var acts = mk("div", "modal-actions");
-    var cBtn = mk("button", "btn-outline"); cBtn.textContent = "Cancel";
-    cBtn.onclick = function() { acctBack.style.display = "none"; };
-    var subBtn = mk("button", "btn-primary"); subBtn.textContent = "Continue";
-    subBtn.onclick = function() {
-      var em = inEmail.value.trim().toLowerCase();
-      var pw = inPass.value.trim();
-      if (!em || !pw) { alert("Please enter your email and password."); return; }
-      if (mode === "signup") {
-        var tg = inTag.value.trim();
-        var lc = inLoc.value.trim();
-        if (!tg || !lc) { alert("Please enter your Gamertag and Location."); return; }
-        var newUser = { gamertag: tg, email: em, password: pw, location: lc };
-        usersDB.push(newUser);
-        currentUser = newUser;
-      } else {
-        var found = null;
-        for (var u = 0; u < usersDB.length; u++) {
-          if (usersDB[u].email === em && usersDB[u].password === pw) { found = usersDB[u]; break; }
-        }
-        if (!found) { alert("Account not found or wrong password. Try signing up first!"); return; }
-        currentUser = found;
+      var l = mk("span", "", "display:block;font-size:0.83rem;font-weight:700;margin-bottom:5px;color:var(--gold-bright);");
+      l.textContent = labelText; g.appendChild(l);
+      var sel = mk("select"); sel.id = id;
+      for (var i = 0; i < opts.length; i++) {
+        var o = mk("option"); o.value = opts[i].v; o.textContent = opts[i].t;
+        if (opts[i].sel) o.selected = true;
+        sel.appendChild(o);
       }
-      saveAllStorage();
-      refreshAccountBtn();
-      acctBack.style.display = "none";
+      sel.onchange = updateEstimate;
+      g.appendChild(sel); custLeft.appendChild(g);
+    }
+    addSelect("calcSize", "Part Size / Build Type (Max 256 x 256 x 256 mm)", new Array(
+      { v: 12, t: "Small Part (Keycaps, clips, mini props — under 80mm)" },
+      { v: 20, t: "Medium Part (Controller dock, headset hook, GPU pillar)", sel: true },
+      { v: 28, t: "Custom 3D Friend / Gamer Head-Scan Mini-Bust (KIRI Engine STL)" },
+      { v: 34, t: "Large Build (Console wall mount, Quest 3 stand, full tray)" }
+    ));
+    addSelect("calcMat", "Filament Material", new Array(
+      { v: 0, t: "PLA Matte / Silk+ (Clean aesthetic & desk gear)" },
+      { v: 4, t: "PETG High-Heat (Inside PC cases & heavy mounts +$4)" }
+    ));
+    addSelect("calcColor", "AMS Multi-Color Scheme", new Array(
+      { v: 0, t: "Single Color (Stealth Black or Arctic White)" },
+      { v: 3, t: "Dual-Tone AMS (MS Navy & Gold / Iron Red & Gold +$3)", sel: true }
+    ));
+    var g4 = mk("div", "form-group");
+    var l4 = mk("span", "", "display:block;font-size:0.83rem;font-weight:700;margin-bottom:5px;color:var(--gold-bright);");
+    l4.textContent = "Describe Custom Idea, STL Link, or Scan Notes"; g4.appendChild(l4);
+    var ta = mk("textarea"); ta.id = "customIdea"; ta.rows = 2;
+    ta.placeholder = "e.g., 3D Head-Scan Mini-Bust in Metallic Gold or RTX 5070 bracket...";
+    g4.appendChild(ta); custLeft.appendChild(g4);
+    custBox.appendChild(custLeft);
+
+    var estCard = mk("div", "panel-box", "display:flex;flex-direction:column;justify-content:space-between;");
+    var estTop = mk("div");
+    var epill = mk("span", "status-pill", "margin-bottom:8px;"); epill.textContent = "BAMBU A1 256MM VERIFIED"; estTop.appendChild(epill);
+    var eh3 = mk("h3"); eh3.textContent = "Custom Build Quote"; estTop.appendChild(eh3);
+    var estOut = mk("div", "", "font-size:2.1rem;font-weight:900;color:var(--orange);margin:8px 0;"); estOut.id = "estOutput"; estOut.textContent = "$23.00"; estTop.appendChild(estOut);
+    var ep = mk("p", "", "color:var(--text-muted);font-size:0.85rem;");
+    ep.textContent = "Includes 0.20mm layer precision slicing & build-plate fit check. $0 due during pre-launch.";
+    estTop.appendChild(ep); estCard.appendChild(estTop);
+
+    var custBtn = mk("button", "btn-primary", "width:100%;margin-top:14px;");
+    custBtn.textContent = "+ Add Custom Print to Cart";
+    custBtn.onclick = function() {
+      var idea = document.getElementById("customIdea").value.trim() || "Custom 3D Print Build";
+      var val = Number(document.getElementById("calcSize").value) + Number(document.getElementById("calcMat").value) + Number(document.getElementById("calcColor").value);
+      addToCart("custom-" + Date.now(), "Custom Print: " + idea, "Custom AMS", val, 1);
+      addXP(30);
+      document.getElementById("customIdea").value = "";
+      openCart();
     };
-    acts.appendChild(cBtn); acts.appendChild(subBtn); acctMod.appendChild(acts);
-  }
-  acctBack.style.display = "flex";
-}
+    estCard.appendChild(custBtn); custBox.appendChild(estCard); custSec.appendChild(custBox); app.appendChild(custSec);
+    var foot = mk("div", "", "text-align:center;padding:28px 18px;border-top:1px solid var(--border);color:var(--text-muted);font-size:0.84rem;");
+    var fp1 = mk("p");
+    var fstr = mk("strong", "", "color:#fff;"); fstr.textContent = "MS Gaming Lab"; fp1.appendChild(fstr);
+    fp1.appendChild(document.createTextNode(" • Official 3D Print & Hardware Studio of "));
+    var fyt = mk("a", "", "color:var(--gold-bright);text-decoration:none;font-weight:700;");
+    fyt.href = "#"; fyt.textContent = "@MSGaming0227";
+    fyt.onclick = function(e) { e.preventDefault(); window.open(ytUrl, "_blank"); };
+    fp1.appendChild(fyt); foot.appendChild(fp1);
+    var fp2 = mk("p", "", "margin-top:5px;"); fp2.textContent = "Nationwide 50-State US Shipping ($5.99 or Free $50+) • Free Staten Island Local Pickup • $0 Due Pre-Launch.";
+    foot.appendChild(fp2); app.appendChild(foot);
 
-var cartBack = mk("div", "drawer-backdrop");
-var drawer = mk("div", "cart-drawer");
-var drawerTop = mk("div");
-var dHead = mk("div", "", "display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;");
-var dh3 = mk("h3"); dh3.textContent = "Your Cart"; dHead.appendChild(dh3);
-var dBtnWrap = mk("div", "", "display:flex;gap:6px;");
-var copyCartBtn = mk("button", "btn-outline", "padding:5px 9px;"); copyCartBtn.textContent = "Copy List";
-copyCartBtn.onclick = function() {
-  if (cart.length === 0) { alert("Cart is empty!"); return; }
-  var lines = new Array("MS Gaming Lab Reservation List:");
-  for (var i = 0; i < cart.length; i++) {
-    lines.push("- " + cart[i].qty + "x " + cart[i].name + " (" + cart[i].color + ") — $" + (cart[i].price * cart[i].qty));
-  }
-  lines.push("Subtotal: " + subVal.textContent);
-  if (navigator.clipboard) navigator.clipboard.writeText(lines.join("\n"));
-  alert("Copied your setup cart to clipboard!");
-};
-var clearCartBtn = mk("button", "btn-outline", "padding:5px 9px;"); clearCartBtn.textContent = "Clear";
-clearCartBtn.onclick = function() {
-  if (cart.length === 0) return;
-  cart = new Array();
-  saveAllStorage();
-  updateCartUI();
-};
-var dClose = mk("button", "btn-outline", "padding:5px 11px;"); dClose.textContent = "X";
-dClose.onclick = function() { cartBack.style.display = "none"; };
-dBtnWrap.appendChild(copyCartBtn); dBtnWrap.appendChild(clearCartBtn); dBtnWrap.appendChild(dClose);
-dHead.appendChild(dBtnWrap); drawerTop.appendChild(dHead);
+    var detBack = mk("div", "modal-backdrop");
+    var detMod = mk("div", "modal");
+    var detTitle = mk("h3"); detMod.appendChild(detTitle);
+    var detStage = mk("div", "cad-stage", "height:175px;margin:10px 0;"); detMod.appendChild(detStage);
 
-var shipMeter = mk("div", "ship-meter");
-var shipText = mk("div", "", "font-weight:700;color:var(--gold-bright);");
-var shipTrack = mk("div", "ship-track");
-var shipFill = mk("div", "ship-fill");
-shipTrack.appendChild(shipFill);
-shipMeter.appendChild(shipText); shipMeter.appendChild(shipTrack);
-drawerTop.appendChild(shipMeter);
+    var viewRow = mk("div", "", "display:flex;gap:6px;flex-wrap:wrap;margin-bottom:8px;");
+    var rotBtn = mk("button", "btn-outline"); rotBtn.textContent = "3D Spin & Zoom";
+    var scaleBtn = mk("button", "btn-outline"); scaleBtn.textContent = "Scale vs. PS5 Pad";
+    var infillBtn = mk("button", "btn-outline"); infillBtn.textContent = "Infill Strength View";
+    viewRow.appendChild(rotBtn); viewRow.appendChild(scaleBtn); viewRow.appendChild(infillBtn);
+    detMod.appendChild(viewRow);
 
-var cartList = mk("div"); drawerTop.appendChild(cartList);
-drawer.appendChild(drawerTop);
-var drawerBot = mk("div", "", "border-top:1px solid var(--border);padding-top:14px;margin-top:14px;");
+    var detDesc = mk("p", "", "color:var(--text-muted);font-size:0.88rem;"); detMod.appendChild(detDesc);
+    var detVarWrap = mk("div"); detMod.appendChild(detVarWrap);
+    var detCustomWrap = mk("div"); detMod.appendChild(detCustomWrap);
+    var detSpecs = mk("div", "spec-box"); detMod.appendChild(detSpecs);
 
-var promoRow = mk("div", "form-group", "display:flex;gap:8px;");
-var promoInp = mk("input"); promoInp.placeholder = "Promo code (try MSGAMING10)";
-var promoBtn = mk("button", "btn-outline"); promoBtn.textContent = "Apply";
-promoBtn.onclick = function() {
-  var code = promoInp.value.trim().toUpperCase();
-  if (code === "MSGAMING10") {
-    activePromoDiscount = 0.10; activePromoLabel = "10% Off";
-    updateCartUI();
-  } else if (code === "MSVIP15") {
-    activePromoDiscount = 0.15; activePromoLabel = "15% Off";
-    updateCartUI();
-  } else if (code === "MSLAB5") {
-    activePromoDiscount = 0.05; activePromoLabel = "5% Off";
-    updateCartUI();
-  } else {
-    alert("Try MSGAMING10 or spin the wheel in the top bar!");
-  }
-};
-promoRow.appendChild(promoInp); promoRow.appendChild(promoBtn); drawerBot.appendChild(promoRow);
+    var qtyRow = mk("div", "form-group", "display:flex;align-items:center;gap:10px;");
+    var qLbl = mk("strong", "", "color:var(--gold-bright);font-size:0.88rem;"); qLbl.textContent = "Quantity:"; qtyRow.appendChild(qLbl);
+    var qSel = mk("select", "", "width:85px;");
+    for (var q = 1; q <= 10; q++) {
+      var qo = mk("option"); qo.value = q; qo.textContent = q; qSel.appendChild(qo);
+    }
+    qtyRow.appendChild(qSel); detMod.appendChild(qtyRow);
 
-var subRow = mk("div", "", "display:flex;justify-content:space-between;font-size:1.15rem;font-weight:900;margin-bottom:12px;");
-subRow.appendChild(document.createTextNode("Estimated Subtotal:"));
-var subVal = mk("span", "", "color:var(--gold-bright);"); subVal.textContent = "$0.00";
-subRow.appendChild(subVal); drawerBot.appendChild(subRow);
+    var detActs = mk("div", "modal-actions");
+    var detClose = mk("button", "btn-outline"); detClose.textContent = "Close";
+    detClose.onclick = function() { detBack.style.display = "none"; };
+    var detAdd = mk("button", "btn-primary"); detAdd.textContent = "+ Add to Cart";
+    detActs.appendChild(detClose); detActs.appendChild(detAdd); detMod.appendChild(detActs);
 
-var chkForm = mk("div");
-function addChkInput(ph) {
-  var g = mk("div", "form-group");
-  var inp = mk("input"); inp.placeholder = ph;
-  g.appendChild(inp); chkForm.appendChild(g);
-  return inp;
-}
-var chkName = addChkInput("Full Name or Gamertag *");
-var chkContact = addChkInput("Email or Discord Handle (For Launch Alert) *");
-var chkAddr = addChkInput("US City/State or Staten Island Local Pickup *");
-drawerBot.appendChild(chkForm);
+    var revBox = mk("div", "spec-box", "margin-top:12px;");
+    detMod.appendChild(revBox);
+    detBack.appendChild(detMod); app.appendChild(detBack);
 
-var placeBtn = mk("button", "btn-primary", "width:100%;padding:12px;");
-placeBtn.textContent = "Place Pre-Launch Reservation ($0 Due Now)";
-placeBtn.onclick = function() {
-  if (cart.length === 0) { alert("Your cart is empty!"); return; }
-  if (!chkName.value.trim() || !chkContact.value.trim() || !chkAddr.value.trim()) {
-    alert("Please fill in your Name, Email/Discord, and Delivery/Pickup location.");
-    return;
-  }
-  var orderNum = "MS-" + Math.floor(1000 + Math.random() * 9000);
-  var totalStr = subVal.textContent;
-  var savedName = chkName.value.trim();
-  var summaryParts = new Array();
-  for (var c = 0; c < cart.length; c++) summaryParts.push(cart[c].qty + "x " + cart[c].name);
-  ordersDB.push({
-    id: orderNum,
-    date: new Date().toLocaleDateString(),
-    total: totalStr,
-    summary: summaryParts.join(", ")
-  });
-  cart = new Array();
-  activePromoDiscount = 0;
-  activePromoLabel = "";
-  promoInp.value = "";
-  saveAllStorage();
-  updateCartUI();
-  cartBack.style.display = "none";
-  alert("Order " + orderNum + " Reserved!\n\nThank you, " + savedName + "! Your pre-launch reservation (" + totalStr + ") is saved. Check status anytime under Track Order.");
-};
-drawerBot.appendChild(placeBtn);
-drawer.appendChild(drawerBot);
-cartBack.appendChild(drawer); app.appendChild(cartBack);
+    var spinBack = mk("div", "modal-backdrop");
+    var spinMod = mk("div", "modal", "text-align:center;");
+    var spH = mk("h3"); spH.textContent = "Spin for a Pre-Launch Discount!"; spinMod.appendChild(spH);
+    var spP = mk("p", "", "color:var(--text-muted);font-size:0.85rem;");
+    spP.textContent = "1 Free Spin per visitor — subscribe to @MSGaming0227 to unlock 1 Bonus Spin!";
+    spinMod.appendChild(spP);
+    var wheel = mk("div", "wheel-box"); wheel.textContent = "MS LAB"; spinMod.appendChild(wheel);
+    var spRes = mk("div", "", "font-weight:800;color:var(--gold-bright);min-height:26px;margin-bottom:10px;font-size:0.88rem;");
+    spinMod.appendChild(spRes);
+    var spActs = mk("div", "modal-actions", "justify-content:center;");
+    var spClose = mk("button", "btn-outline"); spClose.textContent = "Close";
+    spClose.onclick = function() { spinBack.style.display = "none"; };
+    var spGo = mk("button", "btn-primary"); spGo.textContent = "Spin Now!";
+    var spSubBtn = mk("button", "btn-outline");
+    spSubBtn.textContent = "Subscribe @MSGaming0227 (+1 Spin)";
+    spSubBtn.style.display = "none";
+    var wheelDeg = 0;
 
-function addToCart(key, name, color, price, qty) {
-  for (var i = 0; i < cart.length; i++) {
-    if (cart[i].key === key) {
-      cart[i].qty += qty;
+    function refreshWheelState() {
+      var spinCount = Number(localStorage.getItem("ms_lab_spin_count") || 0);
+      var bonusUnlocked = localStorage.getItem("ms_lab_bonus_unlocked") === "true";
+      var savedPrize = loadJSON("ms_lab_spin_prize", null);
+      if (savedPrize && savedPrize.disc > 0) {
+        activePromoDiscount = savedPrize.disc;
+        activePromoLabel = savedPrize.label;
+      }
+      if (spinCount === 0) {
+        spGo.disabled = false; spGo.textContent = "Spin Now! (1 Free)"; spGo.style.opacity = "1";
+        spSubBtn.style.display = "none";
+      } else if (spinCount === 1 && !bonusUnlocked) {
+        spGo.disabled = true; spGo.textContent = "Free Spin Used"; spGo.style.opacity = "0.5";
+        spSubBtn.style.display = "inline-block";
+        spRes.textContent = savedPrize ? ("Result: " + savedPrize.label + " — Subscribe for +1 Spin!") : "Subscribe below for +1 Bonus Spin!";
+      } else if (spinCount === 1 && bonusUnlocked) {
+        spGo.disabled = false; spGo.textContent = "Use Bonus Spin!"; spGo.style.opacity = "1";
+        spSubBtn.style.display = "none";
+      } else {
+        spGo.disabled = true; spGo.textContent = "All Spins Used"; spGo.style.opacity = "0.5";
+        spSubBtn.style.display = "none";
+        if (savedPrize) spRes.textContent = "Final Active Prize: " + savedPrize.label;
+      }
+    }
+
+    spSubBtn.onclick = function() {
+      window.open(ytUrl, "_blank");
+      localStorage.setItem("ms_lab_bonus_unlocked", "true");
+      addXP(50);
+      refreshWheelState();
+    };
+
+    spGo.onclick = function() {
+      var spinCount = Number(localStorage.getItem("ms_lab_spin_count") || 0);
+      var bonusUnlocked = localStorage.getItem("ms_lab_bonus_unlocked") === "true";
+      if (spinCount >= 2 || (spinCount === 1 && !bonusUnlocked)) return;
+      spGo.disabled = true; spGo.style.opacity = "0.5";
+      var prizes = new Array(
+        { label: "10% OFF (Code: MSGAMING10)", disc: 0.10 },
+        { label: "Better Luck Next Time ($0 Off)", disc: 0 },
+        { label: "15% OFF VIP (Code: MSVIP15)", disc: 0.15 },
+        { label: "5% OFF (Code: MSLAB5)", disc: 0.05 }
+      );
+      var pick = prizes[Math.floor(Math.random() * prizes.length)];
+      wheelDeg += 1080 + Math.floor(Math.random() * 360);
+      wheel.style.transform = "rotate(" + wheelDeg + "deg)";
+      spRes.textContent = "Spinning...";
+      setTimeout(function() {
+        localStorage.setItem("ms_lab_spin_count", String(spinCount + 1));
+        var prev = loadJSON("ms_lab_spin_prize", null);
+        var best = (prev && prev.disc > pick.disc) ? prev : pick;
+        localStorage.setItem("ms_lab_spin_prize", JSON.stringify(best));
+        if (best.disc > 0) { activePromoDiscount = best.disc; activePromoLabel = best.label; }
+        spRes.textContent = pick.disc === 0 ? "Better Luck Next Time!" : ("Won: " + pick.label);
+        updateCartUI();
+        refreshWheelState();
+      }, 1450);
+    };
+    spActs.appendChild(spClose); spActs.appendChild(spSubBtn); spActs.appendChild(spGo);
+    spinMod.appendChild(spActs); spinBack.appendChild(spinMod); app.appendChild(spinBack);
+    refreshWheelState();
+    function openSpinModal() { refreshWheelState(); spinBack.style.display = "flex"; }
+    function claimDailyLoot() {
+      var today = new Date().toDateString();
+      if (lastCheckin === today) {
+        alert("Daily Loot Already Claimed Today!\n\nCurrent Balance: " + userXP + " MS XP. Come back tomorrow to keep your streak alive!");
+        return;
+      }
+      lastCheckin = today;
+      localStorage.setItem("ms_lab_checkin", today);
+      addXP(50);
+      renderLeaderboard();
+      alert("Daily Loot Chest Opened! +50 MS XP!\n\nNew Balance: " + userXP + " MS XP (300 XP unlocks a Free Custom Keychain on launch!)");
+    }
+
+    var quizBack = mk("div", "modal-backdrop");
+    var quizMod = mk("div", "modal");
+    var qH = mk("h3"); qH.textContent = "60-Second Setup Gear Matcher"; quizMod.appendChild(qH);
+    var qG1 = mk("div", "form-group");
+    var qS1 = mk("select");
+    var qO1 = new Array("PC Gaming Rig", "PS5 / Xbox / Switch Console", "Meta Quest 3 VR + Desk", "Streaming & Content Creation");
+    for (var i = 0; i < qO1.length; i++) { var o = mk("option"); o.value = i; o.textContent = "Platform: " + qO1[i]; qS1.appendChild(o); }
+    qG1.appendChild(qS1); quizMod.appendChild(qG1);
+
+    var qActs = mk("div", "modal-actions");
+    var qCl = mk("button", "btn-outline"); qCl.textContent = "Close"; qCl.onclick = function() { quizBack.style.display = "none"; };
+    var qGo = mk("button", "btn-primary"); qGo.textContent = "+ Add My Matched 3-Piece Setup (15% Off)";
+    qGo.onclick = function() {
+      var idx = Number(qS1.value);
+      var picks = idx === 0 ? new Array(1, 2, 3) : idx === 1 ? new Array(6, 9, 18) : idx === 2 ? new Array(8, 7, 5) : new Array(5, 12, 16);
+      var sum = 0; var names = new Array();
+      for (var p = 0; p < picks.length; p++) {
+        var it = products.find(function(x) { return x.id === picks[p]; });
+        sum += it.price; names.push(it.name);
+      }
+      addToCart("quiz-" + idx, "Quiz Matched Setup: " + names.join(" + "), "MS Navy & Gold", Math.round(sum * 0.85), 1);
+      addXP(35);
+      quizBack.style.display = "none";
+      openCart();
+    };
+    qActs.appendChild(qCl); qActs.appendChild(qGo); quizMod.appendChild(qActs);
+    quizBack.appendChild(quizMod); app.appendChild(quizBack);
+    function openQuizModal() { quizBack.style.display = "flex"; }
+
+    var cmpBack = mk("div", "modal-backdrop");
+    var cmpMod = mk("div", "modal", "max-width:650px;");
+    var cmpMH = mk("h3"); cmpMH.textContent = "Side-by-Side Gear Comparison"; cmpMod.appendChild(cmpMH);
+    var cmpBody = mk("div"); cmpMod.appendChild(cmpBody);
+    var cmpMActs = mk("div", "modal-actions");
+    var cmpMCl = mk("button", "btn-primary"); cmpMCl.textContent = "Done"; cmpMCl.onclick = function() { cmpBack.style.display = "none"; };
+    cmpMActs.appendChild(cmpMCl); cmpMod.appendChild(cmpMActs);
+    cmpBack.appendChild(cmpMod); app.appendChild(cmpBack);
+
+    function openCompareModal() {
+      cmpBody.textContent = "";
+      var tbl = mk("table", "spec-table");
+      var tb = mk("tbody");
+      var rows = new Array(new Array("Spec"), new Array("Price vs Retail"), new Array("Material"), new Array("Print Time"), new Array("Dimensions"));
+      for (var c = 0; c < compareIDs.length; c++) {
+        var it = products.find(function(x) { return x.id === compareIDs[c]; });
+        if (!it) continue;
+        rows[0].push(it.name);
+        rows[1].push("$" + it.price + " (Retail $" + it.retail + ")");
+        rows[2].push(it.mat);
+        rows[3].push(it.printTime);
+        rows[4].push(it.dims);
+      }
+      for (var r = 0; r < rows.length; r++) {
+        var tr = mk("tr");
+        for (var d = 0; d < rows[r].length; d++) {
+          var td = mk("td"); td.textContent = rows[r][d];
+          if (d === 0 || r === 0) td.style.fontWeight = "800";
+          tr.appendChild(td);
+        }
+        tb.appendChild(tr);
+      }
+      tbl.appendChild(tb); cmpBody.appendChild(tbl);
+      cmpBack.style.display = "flex";
+    }
+
+    var trkBack = mk("div", "modal-backdrop");
+    var trkMod = mk("div", "modal");
+    var trkH = mk("h3"); trkH.textContent = "Live 4-Step Order & Print Queue Tracker"; trkMod.appendChild(trkH);
+    var trkG = mk("div", "form-group");
+    var trkInp = mk("input"); trkInp.placeholder = "Enter Order # (e.g., MS-4821)";
+    trkG.appendChild(trkInp); trkMod.appendChild(trkG);
+    var trkOut = mk("div", "spec-box", "display:none;"); trkMod.appendChild(trkOut);
+    var trkActs = mk("div", "modal-actions");
+    var trkClose = mk("button", "btn-outline"); trkClose.textContent = "Close"; trkClose.onclick = function() { trkBack.style.display = "none"; };
+    var trkCheck = mk("button", "btn-primary"); trkCheck.textContent = "Track Order";
+    trkCheck.onclick = function() {
+      var q = trkInp.value.trim().toUpperCase().replace("#", "");
+      if (!q) return;
+      var found = ordersDB.find(function(o) { return o.id === q; });
+      trkOut.style.display = "block";
+      trkOut.textContent = "";
+      var steps = mk("div", "", "font-weight:800;color:var(--gold-bright);margin-bottom:6px;");
+      steps.textContent = "[✓] 1. Reserved -> [•] 2. Slicing & AMS Loaded -> [ ] 3. Printing on Bambu A1 -> [ ] 4. Ready for Pickup/Ship";
+      trkOut.appendChild(steps);
+      var info = mk("div");
+      info.textContent = found ? ("Order #" + found.id + " (" + found.date + ") — " + found.total + " • " + found.summary) : ("Order #" + q + " — Reserved in Pre-Launch Print Queue.");
+      trkOut.appendChild(info);
+    };
+    trkActs.appendChild(trkClose); trkActs.appendChild(trkCheck); trkMod.appendChild(trkActs);
+    trkBack.appendChild(trkMod); app.appendChild(trkBack);
+    function openTrackModal() {
+      if (ordersDB.length > 0 && !trkInp.value) trkInp.value = ordersDB[ordersDB.length - 1].id;
+      trkBack.style.display = "flex";
+    }
+    var acctBack = mk("div", "modal-backdrop");
+    var acctMod = mk("div", "modal");
+    acctBack.appendChild(acctMod); app.appendChild(acctBack);
+
+    function openAccountModal() {
+      acctMod.textContent = "";
+      if (currentUser) {
+        var ah = mk("h3"); ah.textContent = "Welcome, " + currentUser.gamertag + " (" + userXP + " MS XP)"; acctMod.appendChild(ah);
+        var ap = mk("p", "", "color:var(--text-muted);font-size:0.85rem;");
+        ap.textContent = currentUser.email + " • Location: " + currentUser.location;
+        acctMod.appendChild(ap);
+
+        var badgeBox = mk("div", "spec-box");
+        var bTitle = mk("strong", "", "color:var(--gold-bright);display:block;margin-bottom:4px;"); bTitle.textContent = "Unlocked Badges:"; badgeBox.appendChild(bTitle);
+        var badges = new Array("Founder Member (#01-25)");
+        if (wishlist.length > 0) badges.push("Wishlist Collector");
+        if (ordersDB.length > 0) badges.push("First Reservation");
+        if (userXP >= 150) badges.push("XP Grinder");
+        var bTxt = mk("div"); bTxt.textContent = badges.join(" • "); badgeBox.appendChild(bTxt);
+        acctMod.appendChild(badgeBox);
+
+        var refBox = mk("div", "spec-box");
+        var rLbl = mk("strong", "", "color:var(--gold-bright);display:block;margin-bottom:4px;"); rLbl.textContent = "Squad Invite Link (+100 XP per friend):"; refBox.appendChild(rLbl);
+        var rUrl = mk("input", "", "width:100%;padding:6px;background:#0f172e;border:1px solid var(--border);color:#fff;font-size:0.78rem;");
+        rUrl.value = window.location.origin + window.location.pathname + "?ref=" + encodeURIComponent(currentUser.gamertag);
+        rUrl.readOnly = true; refBox.appendChild(rUrl);
+        acctMod.appendChild(refBox);
+
+        var oh = mk("h4", "", "color:var(--gold-bright);margin:10px 0 6px;"); oh.textContent = "Saved Reservations (" + ordersDB.length + ")"; acctMod.appendChild(oh);
+        for (var o = ordersDB.length - 1; o >= 0; o--) {
+          var ord = ordersDB[o];
+          var ob = mk("div", "spec-box");
+          ob.textContent = "Order #" + ord.id + " (" + ord.date + ") — " + ord.total + " • " + ord.summary;
+          acctMod.appendChild(ob);
+        }
+
+        var aActs = mk("div", "modal-actions");
+        var outBtn = mk("button", "btn-outline"); outBtn.textContent = "Log Out";
+        outBtn.onclick = function() { currentUser = null; saveAllStorage(); refreshAccountBtn(); acctBack.style.display = "none"; };
+        var clBtn = mk("button", "btn-primary"); clBtn.textContent = "Done"; clBtn.onclick = function() { acctBack.style.display = "none"; };
+        aActs.appendChild(outBtn); aActs.appendChild(clBtn); acctMod.appendChild(aActs);
+      } else {
+        var mode = "signup";
+        var title = mk("h3"); title.textContent = "Create MS Gaming Lab Account"; acctMod.appendChild(title);
+        var tBar = mk("div", "tab-bar");
+        var tSign = mk("button", "tab-btn active"); tSign.textContent = "Sign Up";
+        var tLog = mk("button", "tab-btn"); tLog.textContent = "Log In";
+        tBar.appendChild(tSign); tBar.appendChild(tLog); acctMod.appendChild(tBar);
+
+        function mkInp(ph, type) {
+          var g = mk("div", "form-group");
+          var i = mk("input"); i.placeholder = ph; if (type) i.type = type;
+          g.appendChild(i); acctMod.appendChild(g); return i;
+        }
+        var inTag = mkInp("Gamertag / Full Name *");
+        var inEmail = mkInp("Email Address *", "email");
+        var inPass = mkInp("Password *", "password");
+        var inLoc = mkInp("US City/State or Staten Island Pickup *");
+
+        tSign.onclick = function() { mode = "signup"; tSign.classList.add("active"); tLog.classList.remove("active"); title.textContent = "Create MS Gaming Lab Account"; inTag.parentElement.style.display = "block"; inLoc.parentElement.style.display = "block"; };
+        tLog.onclick = function() { mode = "login"; tLog.classList.add("active"); tSign.classList.remove("active"); title.textContent = "Log In to MS Gaming Lab"; inTag.parentElement.style.display = "none"; inLoc.parentElement.style.display = "none"; };
+
+        var acts = mk("div", "modal-actions");
+        var cBtn = mk("button", "btn-outline"); cBtn.textContent = "Cancel"; cBtn.onclick = function() { acctBack.style.display = "none"; };
+        var subBtn = mk("button", "btn-primary"); subBtn.textContent = "Continue";
+        subBtn.onclick = function() {
+          var em = inEmail.value.trim().toLowerCase();
+          var pw = inPass.value.trim();
+          if (!em || !pw) { alert("Enter email and password."); return; }
+          if (mode === "signup") {
+            var tg = inTag.value.trim(); var lc = inLoc.value.trim();
+            if (!tg || !lc) { alert("Enter Gamertag and Location."); return; }
+            var newUser = { gamertag: tg, email: em, password: pw, location: lc };
+            usersDB.push(newUser); currentUser = newUser; addXP(50);
+          } else {
+            var found = usersDB.find(function(u) { return u.email === em && u.password === pw; });
+            if (!found) { alert("Account not found on this browser yet. Sign up first!"); return; }
+            currentUser = found;
+          }
+          saveAllStorage(); refreshAccountBtn(); renderLeaderboard(); acctBack.style.display = "none";
+        };
+        acts.appendChild(cBtn); acts.appendChild(subBtn); acctMod.appendChild(acts);
+      }
+      acctBack.style.display = "flex";
+    }
+    var cartBack = mk("div", "drawer-backdrop");
+    var drawer = mk("div", "cart-drawer");
+    var drawerTop = mk("div");
+    var dHead = mk("div", "", "display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;");
+    var dh3 = mk("h3"); dh3.textContent = "Your Cart"; dHead.appendChild(dh3);
+    var dBtnWrap = mk("div", "", "display:flex;gap:5px;");
+
+    var shareCartBtn = mk("button", "btn-outline"); shareCartBtn.textContent = "Share Link";
+    shareCartBtn.onclick = function() {
+      if (cart.length === 0) { alert("Cart is empty!"); return; }
+      var encoded = btoa(encodeURIComponent(JSON.stringify(cart)));
+      var url = window.location.origin + window.location.pathname + "?cart=" + encoded;
+      if (navigator.clipboard) navigator.clipboard.writeText(url);
+      alert("Shareable Cart URL copied! Send this link to friends or parents to load your exact cart.");
+    };
+
+    var pngBtn = mk("button", "btn-outline"); pngBtn.textContent = "Loadout PNG";
+    pngBtn.onclick = function() {
+      if (cart.length === 0) { alert("Cart is empty!"); return; }
+      var cv = document.createElement("canvas");
+      cv.width = 600; cv.height = 360;
+      var cx = cv.getContext("2d");
+      cx.fillStyle = "#070b16"; cx.fillRect(0, 0, 600, 360);
+      cx.strokeStyle = "#f5b014"; cx.lineWidth = 6; cx.strokeRect(10, 10, 580, 340);
+      cx.fillStyle = "#ffd13b"; cx.font = "900 26px system-ui"; cx.fillText("MS GAMING LAB — LAUNCH LOADOUT", 32, 55);
+      cx.fillStyle = "#f8fafc"; cx.font = "600 17px system-ui";
+      for (var i = 0; i < Math.min(6, cart.length); i++) {
+        cx.fillText("• " + cart[i].qty + "x " + cart[i].name + " (" + cart[i].color + ")", 32, 98 + i * 32);
+      }
+      cx.fillStyle = "#ff6b00"; cx.font = "900 22px system-ui";
+      cx.fillText("Estimated Total: " + totalVal.textContent, 32, 322);
+      var link = document.createElement("a");
+      link.download = "MS-Gaming-Lab-Loadout.png";
+      link.href = cv.toDataURL("image/png");
+      link.click();
+    };
+
+    var clearCartBtn = mk("button", "btn-outline"); clearCartBtn.textContent = "Clear";
+    clearCartBtn.onclick = function() { cart = new Array(); saveAllStorage(); updateCartUI(); };
+
+    var dClose = mk("button", "btn-outline"); dClose.textContent = "X";
+    dClose.onclick = function() { cartBack.style.display = "none"; };
+
+    dBtnWrap.appendChild(shareCartBtn); dBtnWrap.appendChild(pngBtn); dBtnWrap.appendChild(clearCartBtn); dBtnWrap.appendChild(dClose);
+    dHead.appendChild(dBtnWrap); drawerTop.appendChild(dHead);
+
+    var shipMeter = mk("div", "ship-meter");
+    var shipText = mk("div", "", "font-weight:700;color:var(--gold-bright);");
+    var shipTrack = mk("div", "ship-track");
+    var shipFill = mk("div", "ship-fill");
+    shipTrack.appendChild(shipFill);
+    shipMeter.appendChild(shipText); shipMeter.appendChild(shipTrack);
+    drawerTop.appendChild(shipMeter);
+
+    var cartList = mk("div"); drawerTop.appendChild(cartList);
+    var savedWrap = mk("div", "", "margin-top:12px;"); drawerTop.appendChild(savedWrap);
+    drawer.appendChild(drawerTop);
+
+    var drawerBot = mk("div", "", "border-top:1px solid var(--border);padding-top:12px;margin-top:12px;");
+
+    var fulRow = mk("div", "form-group", "display:flex;gap:8px;");
+    var fulSel = mk("select", "", "flex:2;");
+    var fO1 = mk("option"); fO1.value = "ship"; fO1.textContent = "USPS 50-State Shipping ($5.99 / Free $50+)";
+    var fO2 = mk("option"); fO2.value = "pickup"; fO2.textContent = "Staten Island Free Pickup ($0.00)";
+    fulSel.appendChild(fO1); fulSel.appendChild(fO2);
+
+    var stSel = mk("select", "", "flex:1;");
+    var stKeys = Object.keys(stateTaxRates);
+    for (var s = 0; s < stKeys.length; s++) {
+      var so = mk("option"); so.value = stKeys[s]; so.textContent = stKeys[s];
+      stSel.appendChild(so);
+    }
+    fulSel.onchange = updateCartUI;
+    stSel.onchange = updateCartUI;
+    fulRow.appendChild(fulSel); fulRow.appendChild(stSel);
+    drawerBot.appendChild(fulRow);
+
+    var optsRow = mk("div", "", "font-size:0.78rem;color:var(--text-muted);margin-bottom:10px;display:flex;flex-direction:column;gap:5px;");
+    function mkChk(lblText) {
+      var l = mk("label", "", "display:flex;align-items:center;gap:7px;cursor:pointer;");
+      var c = mk("input"); c.type = "checkbox"; c.onchange = updateCartUI;
+      l.appendChild(c); l.appendChild(document.createTextNode(lblText));
+      optsRow.appendChild(l);
+      return c;
+    }
+    var chkShorts = mkChk("Film my order printing on @MSGaming0227 Shorts! (Free)");
+    var chkMysteryRoll = mkChk("Mystery Spool Roll Discount (-$3.00 Off using loaded AMS colors)");
+    var chkRush = mkChk("Priority Rush Print Queue (+$5.00)");
+    drawerBot.appendChild(optsRow);
+
+    var promoRow = mk("div", "form-group", "display:flex;gap:8px;");
+    var promoInp = mk("input"); promoInp.placeholder = "Promo code (try MSGAMING10)";
+    var promoBtn = mk("button", "btn-outline"); promoBtn.textContent = "Apply";
+    promoBtn.onclick = function() {
+      var code = promoInp.value.trim().toUpperCase();
+      if (code === "MSGAMING10") { activePromoDiscount = 0.10; activePromoLabel = "10% Off"; updateCartUI(); }
+      else if (code === "MSVIP15") { activePromoDiscount = 0.15; activePromoLabel = "15% Off"; updateCartUI(); }
+      else if (code === "MSLAB5") { activePromoDiscount = 0.05; activePromoLabel = "5% Off"; updateCartUI(); }
+      else alert("Try MSGAMING10 or spin the wheel!");
+    };
+    promoRow.appendChild(promoInp); promoRow.appendChild(promoBtn); drawerBot.appendChild(promoRow);
+
+    var breakdownBox = mk("div", "spec-box", "margin:8px 0;font-size:0.8rem;");
+    drawerBot.appendChild(breakdownBox);
+
+    var subRow = mk("div", "", "display:flex;justify-content:space-between;font-size:1.1rem;font-weight:900;margin-bottom:10px;");
+    subRow.appendChild(document.createTextNode("Estimated Total:"));
+    var totalVal = mk("span", "", "color:var(--gold-bright);"); totalVal.textContent = "$0.00";
+    subRow.appendChild(totalVal); drawerBot.appendChild(subRow);
+    var chkForm = mk("div");
+    function addChkInput(ph) {
+      var g = mk("div", "form-group");
+      var inp = mk("input"); inp.placeholder = ph;
+      g.appendChild(inp); chkForm.appendChild(g);
+      return inp;
+    }
+    var chkName = addChkInput("Full Name or Gamertag *");
+    var chkContact = addChkInput("Email or Discord Handle *");
+    var chkAddr = addChkInput("Street Address, City, ZIP (or Staten Island Pickup) *");
+    var chkGift = addChkInput("Optional 3D-Printed Gift Tag Message");
+    drawerBot.appendChild(chkForm);
+
+    var placeBtn = mk("button", "btn-primary", "width:100%;padding:11px;");
+    placeBtn.textContent = "Place Pre-Launch Reservation ($0 Due Now)";
+    placeBtn.onclick = function() {
+      if (cart.length === 0) { alert("Your cart is empty!"); return; }
+      if (!chkName.value.trim() || !chkContact.value.trim() || !chkAddr.value.trim()) {
+        alert("Please fill in Name, Email/Discord, and Shipping/Pickup Address.");
+        return;
+      }
+      var orderNum = "MS-" + Math.floor(1000 + Math.random() * 9000);
+      var totalStr = totalVal.textContent;
+      var savedName = chkName.value.trim();
+      var summaryParts = new Array();
+      for (var c = 0; c < cart.length; c++) summaryParts.push(cart[c].qty + "x " + cart[c].name);
+      if (chkShorts.checked) summaryParts.push("[Film on Shorts]");
+      if (chkRush.checked) summaryParts.push("[Rush Print]");
+      ordersDB.push({
+        id: orderNum,
+        date: new Date().toLocaleDateString(),
+        total: totalStr,
+        summary: summaryParts.join(", ")
+      });
+      cart = new Array();
+      activePromoDiscount = 0;
+      activePromoLabel = "";
+      promoInp.value = "";
+      addXP(100);
       saveAllStorage();
       updateCartUI();
-      return;
-    }
-  }
-  cart.push({ key: key, name: name, color: color, price: price, qty: qty });
-  saveAllStorage();
-  updateCartUI();
-}
-
-function updateCartUI() {
-  var count = 0; var total = 0;
-  cartList.textContent = "";
-  if (cart.length === 0) {
-    var empty = mk("p", "", "color:var(--text-muted);padding:20px 0;text-align:center;");
-    empty.textContent = "Your cart is currently empty. Add any of the 20 launch accessories or bundles!";
-    cartList.appendChild(empty);
-  }
-  for (var i = 0; i < cart.length; i++) {
-    (function(idx) {
-      var it = cart[idx];
-      count += it.qty;
-      total += it.price * it.qty;
-      var row = mk("div", "cart-item");
-      var left = mk("div");
-      var nm = mk("strong", "", "font-size:0.9rem;display:block;"); nm.textContent = it.name; left.appendChild(nm);
-      var cl = mk("span", "", "font-size:0.76rem;color:var(--gold-bright);"); cl.textContent = it.color + " • $" + it.price + " each"; left.appendChild(cl);
-
-      var qBar = mk("div", "qty-ctrl");
-      var minus = mk("button", "qty-btn"); minus.textContent = "-";
-      minus.onclick = function() {
-        it.qty--;
-        if (it.qty <= 0) cart.splice(idx, 1);
-        saveAllStorage();
-        updateCartUI();
-      };
-      var qNum = mk("span", "", "font-weight:700;font-size:0.86rem;"); qNum.textContent = it.qty;
-      var plus = mk("button", "qty-btn"); plus.textContent = "+";
-      plus.onclick = function() { it.qty++; saveAllStorage(); updateCartUI(); };
-      qBar.appendChild(minus); qBar.appendChild(qNum); qBar.appendChild(plus);
-      left.appendChild(qBar);
-      row.appendChild(left);
-
-      var right = mk("strong", "", "color:var(--gold-bright);");
-      right.textContent = "$" + (it.price * it.qty).toFixed(2);
-      row.appendChild(right);
-      cartList.appendChild(row);
-    })(i);
-  }
-  var pct = Math.min(100, Math.round((total / 50) * 100));
-  shipFill.style.width = pct + "%";
-  if (total >= 50) {
-    shipText.textContent = "Unlocked: FREE US Shipping (or $0 Staten Island Pickup)!";
-  } else {
-    shipText.textContent = "Add $" + (50 - total).toFixed(2) + " more for FREE US Shipping (Staten Island Pickup always $0)";
-  }
-
-  if (activePromoDiscount > 0) total = total * (1 - activePromoDiscount);
-  cartBadge.textContent = count;
-  subVal.textContent = "$" + total.toFixed(2) + (activePromoDiscount > 0 ? " (" + activePromoLabel + ")" : "");
-}
-
-function openCart() {
-  if (currentUser) {
-    if (!chkName.value) chkName.value = currentUser.gamertag;
-    if (!chkContact.value) chkContact.value = currentUser.email;
-    if (!chkAddr.value) chkAddr.value = currentUser.location;
-  }
-  updateCartUI();
-  cartBack.style.display = "flex";
-}
-
-function openDetail(item) {
-  recentIDs = recentIDs.filter(function(x) { return x !== item.id; });
-  recentIDs.unshift(item.id);
-  if (recentIDs.length > 4) recentIDs.pop();
-  saveAllStorage();
-  renderRecent();
-
-  var sc = colorSchemes[selectedColors[item.id]];
-  var act = getActiveItemData(item);
-  detTitle.textContent = "#" + item.id + " " + act.displayName + " — $" + act.price + ".00";
-  detDesc.textContent = item.desc;
-  qSel.value = "1";
-  populateStage(detStage, item, sc, false);
-
-  detVarWrap.textContent = "";
-  if (item.variants && item.variants.length > 0) {
-    var vLbl = mk("div", "swatch-label", "margin-top:8px;");
-    vLbl.textContent = "Select Style Option:";
-    detVarWrap.appendChild(vLbl);
-    var vRow = mk("div", "variant-pills");
-    for (var v = 0; v < item.variants.length; v++) {
-      (function(vIdx) {
-        var vp = mk("button", "var-pill" + (vIdx === selectedVariants[item.id] ? " active" : ""));
-        vp.textContent = item.variants[vIdx].name + " ($" + item.variants[vIdx].price + ")";
-        vp.onclick = function() {
-          selectedVariants[item.id] = vIdx;
-          renderGrid();
-          openDetail(item);
-        };
-        vRow.appendChild(vp);
-      })(v);
-    }
-    detVarWrap.appendChild(vRow);
-  }
-
-  detCustomWrap.textContent = "";
-  var engraveInp = null;
-  if (item.customTag) {
-    var eg = mk("div", "form-group", "margin-top:10px;");
-    var el = mk("span", "", "display:block;font-size:0.82rem;font-weight:700;margin-bottom:5px;color:var(--gold-bright);");
-    el.textContent = "Custom Gamertag / Emblem Text (Optional):";
-    engraveInp = mk("input");
-    engraveInp.placeholder = "e.g., MS Gaming or @YourTag";
-    eg.appendChild(el); eg.appendChild(engraveInp);
-    detCustomWrap.appendChild(eg);
-  }
-
-  detSpecs.textContent = "";
-  function addSpec(label, val) {
-    var row = mk("div");
-    var b = mk("strong"); b.textContent = label; row.appendChild(b);
-    row.appendChild(document.createTextNode(val));
-    detSpecs.appendChild(row);
-  }
-  addSpec("Selected Filament Finish: ", sc.name);
-  addSpec("Material: ", item.mat + " (Printed on Bambu Lab A1 Combo)");
-  addSpec("Est. Print Time & Weight: ", act.printTime);
-  addSpec("Dimensions: ", act.dims);
-  addSpec("Rating: ", "★★★★★ " + item.rating.toFixed(1) + " / 5.0");
-
-  detAdd.onclick = function() {
-    var latest = getActiveItemData(item);
-    var customNote = (engraveInp && engraveInp.value.trim()) ? (" [Tag: " + engraveInp.value.trim() + "]") : "";
-    var finalTitle = latest.displayName + customNote;
-    addToCart(item.id + "-" + finalTitle + "-" + sc.name, finalTitle, sc.name, latest.price, Number(qSel.value));
-    detBack.style.display = "none";
-    openCart();
-  };
-
-  revBox.textContent = "";
-  var rh = mk("strong", "", "color:var(--gold-bright);display:block;margin-bottom:6px;");
-  rh.textContent = "Community Feedback & Requests";
-  revBox.appendChild(rh);
-
-  var itemRevs = reviewsDB[item.id] || new Array({ user: "MS Gaming Lab", text: "Test-fitted & sliced for clean AMS multi-color printing." });
-  for (var r = 0; r < itemRevs.length; r++) {
-    var rp = mk("div", "", "margin-bottom:6px;font-size:0.82rem;color:var(--text-muted);");
-    rp.textContent = "★★★★★ " + itemRevs[r].user + ": " + itemRevs[r].text;
-    revBox.appendChild(rp);
-  }
-
-  var rForm = mk("div", "", "display:flex;gap:8px;margin-top:8px;");
-  var rInp = mk("input", "", "flex:1;padding:7px 10px;border-radius:6px;background:#0f172e;border:1px solid var(--border);color:#fff;font-size:0.82rem;");
-  rInp.placeholder = "Add a comment or color request...";
-  var rBtn = mk("button", "btn-outline", "padding:6px 10px;font-size:0.78rem;");
-  rBtn.textContent = "Post";
-  rBtn.onclick = function() {
-    if (!rInp.value.trim()) return;
-    if (!reviewsDB[item.id]) reviewsDB[item.id] = new Array({ user: "MS Gaming Lab", text: "Test-fitted & sliced for clean AMS multi-color printing." });
-    reviewsDB[item.id].push({ user: currentUser ? currentUser.gamertag : "Gamer", text: rInp.value.trim() });
-    saveAllStorage();
-    openDetail(item);
-  };
-  rForm.appendChild(rInp); rForm.appendChild(rBtn);
-  revBox.appendChild(rForm);
-
-  detBack.style.display = "flex";
-}
-
-function updateEstimate() {
-  var s = Number(document.getElementById("calcSize").value);
-  var m = Number(document.getElementById("calcMat").value);
-  var c = Number(document.getElementById("calcColor").value);
-  estOut.textContent = "$" + (s + m + c).toFixed(2);
-}
-
-var cats = new Array("All", "Wishlist", "PC & Keyboard", "Console & VR", "Desk & Streaming", "Collectibles");
-var labels = new Array("All 20 Items", "♥ Wishlist (" + wishlist.length + ")", "PC & Keyboard", "Console & VR", "Desk & Streaming", "Collectibles");
-for (var f = 0; f < cats.length; f++) {
-  (function(cat, lbl, idx) {
-    var b = mk("button", "filter-btn" + (idx === 0 ? " active" : ""));
-    b.textContent = lbl;
-    if (cat === "Wishlist") wishFilterBtnRef = b;
-    b.onclick = function() {
-      var all = filterBar.querySelectorAll(".filter-btn");
-      for (var j = 0; j < all.length; j++) all[j].classList.remove("active");
-      b.classList.add("active");
-      currentFilter = cat;
-      renderGrid();
+      renderLeaderboard();
+      cartBack.style.display = "none";
+      alert("Order " + orderNum + " Reserved (+100 MS XP)!\n\nThank you, " + savedName + "! Your Founder Keychain + reservation (" + totalStr + ") is saved in Track Order.");
     };
-    filterBar.appendChild(b);
-  })(cats[f], labels[f], f);
-}
+    drawerBot.appendChild(placeBtn);
+    drawer.appendChild(drawerBot);
+    cartBack.appendChild(drawer); app.appendChild(cartBack);
 
-function renderGrid() {
-  grid.textContent = "";
-  var list = products.filter(function(p) {
-    var matchCat = (currentFilter === "All") || (currentFilter === "Wishlist" && isWishlisted(p.id)) || (p.cat === currentFilter);
-    var variantText = "";
-    if (p.variants) {
-      for (var v = 0; v < p.variants.length; v++) variantText += " " + p.variants[v].name;
+    function addToCart(key, name, color, price, qty) {
+      for (var i = 0; i < cart.length; i++) {
+        if (cart[i].key === key) {
+          cart[i].qty += qty;
+          saveAllStorage();
+          updateCartUI();
+          return;
+        }
+      }
+      cart.push({ key: key, name: name, color: color, price: price, qty: qty });
+      saveAllStorage();
+      updateCartUI();
     }
-    var blob = (p.name + " " + p.desc + " " + p.cat + variantText).toLowerCase();
-    var matchSearch = (!currentSearch || blob.indexOf(currentSearch) !== -1);
-    return matchCat && matchSearch;
-  });
 
-  if (currentSort === "low") list.sort(function(a, b) { return getActiveItemData(a).price - getActiveItemData(b).price; });
-  else if (currentSort === "high") list.sort(function(a, b) { return getActiveItemData(b).price - getActiveItemData(a).price; });
-  else if (currentSort === "rating") list.sort(function(a, b) { return b.rating - a.rating; });
+    function updateCartUI() {
+      var count = 0; var sub = 0;
+      cartList.textContent = "";
+      if (cart.length === 0) {
+        var empty = mk("p", "", "color:var(--text-muted);padding:16px 0;text-align:center;font-size:0.84rem;");
+        empty.textContent = "Your cart is empty. Add gear, bundles, or ask MS Lab AI!";
+        cartList.appendChild(empty);
+      }
+      for (var i = 0; i < cart.length; i++) {
+        (function(idx) {
+          var it = cart[idx];
+          count += it.qty;
+          sub += it.price * it.qty;
+          var row = mk("div", "cart-item");
+          var left = mk("div");
+          var nm = mk("strong", "", "font-size:0.86rem;display:block;"); nm.textContent = it.name; left.appendChild(nm);
+          var cl = mk("span", "", "font-size:0.74rem;color:var(--gold-bright);"); cl.textContent = it.color + " • $" + it.price; left.appendChild(cl);
 
-  if (list.length === 0) {
-    var emptyMsg = mk("p", "", "color:var(--text-muted);grid-column:1/-1;text-align:center;padding:30px;");
-    emptyMsg.textContent = currentFilter === "Wishlist" ? "Your Wishlist is empty! Tap the ♥ heart on any product card to save it here." : "No matching gear found.";
-    grid.appendChild(emptyMsg);
-    return;
-  }
+          var qBar = mk("div", "qty-ctrl");
+          var minus = mk("button", "qty-btn"); minus.textContent = "-";
+          minus.onclick = function() { it.qty--; if (it.qty <= 0) cart.splice(idx, 1); saveAllStorage(); updateCartUI(); };
+          var qNum = mk("span", "", "font-weight:700;font-size:0.82rem;"); qNum.textContent = it.qty;
+          var plus = mk("button", "qty-btn"); plus.textContent = "+";
+          plus.onclick = function() { it.qty++; saveAllStorage(); updateCartUI(); };
+          var saveBtn = mk("button", "btn-outline", "padding:2px 6px;font-size:0.68rem;margin-left:4px;"); saveBtn.textContent = "Save Later";
+          saveBtn.onclick = function() {
+            savedForLater.push(it);
+            cart.splice(idx, 1);
+            saveAllStorage();
+            updateCartUI();
+          };
+          qBar.appendChild(minus); qBar.appendChild(qNum); qBar.appendChild(plus); qBar.appendChild(saveBtn);
+          left.appendChild(qBar);
+          row.appendChild(left);
 
-  for (var i = 0; i < list.length; i++) {
-    (function(item) {
-      var cIdx = selectedColors[item.id];
-      var scheme = colorSchemes[cIdx];
+          var right = mk("strong", "", "color:var(--gold-bright);font-size:0.9rem;");
+          right.textContent = "$" + (it.price * it.qty).toFixed(2);
+          row.appendChild(right);
+          cartList.appendChild(row);
+        })(i);
+      }
+
+      savedWrap.textContent = "";
+      if (savedForLater.length > 0) {
+        var sh = mk("strong", "", "color:var(--gold-bright);font-size:0.82rem;display:block;margin-bottom:6px;");
+        sh.textContent = "Saved for Later (" + savedForLater.length + ")";
+        savedWrap.appendChild(sh);
+        for (var s = 0; s < savedForLater.length; s++) {
+          (function(sIdx) {
+            var sv = savedForLater[sIdx];
+            var sr = mk("div", "cart-item", "padding:8px;");
+            var sn = mk("span", "", "font-size:0.8rem;"); sn.textContent = sv.name + " ($" + sv.price + ")";
+            var mv = mk("button", "btn-outline", "padding:3px 7px;font-size:0.7rem;"); mv.textContent = "Move to Cart";
+            mv.onclick = function() {
+              cart.push(sv);
+              savedForLater.splice(sIdx, 1);
+              saveAllStorage();
+              updateCartUI();
+            };
+            sr.appendChild(sn); sr.appendChild(mv); savedWrap.appendChild(sr);
+          })(s);
+        }
+      }
+
+      var bulkDisc = count >= 5 ? 0.15 : count >= 3 ? 0.10 : 0;
+      var discAmt = sub * Math.max(activePromoDiscount, bulkDisc);
+      if (chkMysteryRoll.checked && sub > 0) discAmt += 3;
+      var afterDisc = Math.max(0, sub - discAmt);
+      var rushFee = (chkRush.checked && sub > 0) ? 5 : 0;
+      var shipFee = (sub === 0 || fulSel.value === "pickup" || afterDisc >= 50) ? 0 : 5.99;
+      var taxRate = stateTaxRates[stSel.value] || 0;
+      var taxAmt = (afterDisc + shipFee + rushFee) * taxRate;
+      var finalTotal = afterDisc + shipFee + rushFee + taxAmt;
+
+      var pct = Math.min(100, Math.round((afterDisc / 50) * 100));
+      shipFill.style.width = pct + "%";
+      if (fulSel.value === "pickup") shipText.textContent = "Staten Island Local Pickup Selected: $0.00 Shipping!";
+      else if (afterDisc >= 50) shipText.textContent = "Unlocked: FREE 50-State US Shipping!";
+      else shipText.textContent = "Add $" + (50 - afterDisc).toFixed(2) + " more for FREE US Shipping ($5.99 otherwise)";
+
+      breakdownBox.textContent = "Items: $" + sub.toFixed(2) +
+        (discAmt > 0 ? (" • Savings: -$" + discAmt.toFixed(2)) : "") +
+        " • Shipping: $" + shipFee.toFixed(2) +
+        (rushFee > 0 ? (" • Rush: $" + rushFee.toFixed(2)) : "") +
+        " • " + stSel.value + " Tax (" + (taxRate * 100).toFixed(2) + "%): $" + taxAmt.toFixed(2);
+
+      cartBadge.textContent = count;
+      totalVal.textContent = "$" + finalTotal.toFixed(2);
+    }
+
+    function openCart() {
+      if (currentUser) {
+        if (!chkName.value) chkName.value = currentUser.gamertag;
+        if (!chkContact.value) chkContact.value = currentUser.email;
+        if (!chkAddr.value) chkAddr.value = currentUser.location;
+      }
+      updateCartUI();
+      cartBack.style.display = "flex";
+    }
+    var aiFab = mk("button", "ai-fab"); aiFab.textContent = "Ask MS Lab AI";
+    var aiPanel = mk("div", "ai-panel");
+    var aiTop = mk("div", "", "display:flex;justify-content:space-between;align-items:center;");
+    var aiTitle = mk("strong", "", "color:var(--gold-bright);"); aiTitle.textContent = "MS Lab AI Setup Assistant";
+    var aiCl = mk("button", "btn-outline", "padding:2px 8px;"); aiCl.textContent = "X";
+    aiCl.onclick = function() { aiPanel.style.display = "none"; };
+    aiTop.appendChild(aiTitle); aiTop.appendChild(aiCl); aiPanel.appendChild(aiTop);
+
+    var aiLog = mk("div", "ai-log");
+    var wMsg = mk("div", "ai-msg-bot");
+    wMsg.textContent = "Hey! I'm trained on every MS Gaming Lab 3D print, GPU pillar size, PLA+/PETG material, and Staten Island/US shipping rule. Ask me anything or tell me your setup & budget!";
+    aiLog.appendChild(wMsg);
+    aiPanel.appendChild(aiLog);
+
+    var aiRow = mk("div", "", "display:flex;gap:6px;");
+    var aiInp = mk("input", "", "flex:1;padding:7px 10px;border-radius:8px;background:#070b16;border:1px solid var(--border);color:#fff;font-size:0.82rem;");
+    aiInp.placeholder = "e.g., Best setup for PS5 + Quest 3 under $50?";
+    var aiSend = mk("button", "btn-primary", "padding:7px 11px;"); aiSend.textContent = "Ask";
+    aiRow.appendChild(aiInp); aiRow.appendChild(aiSend); aiPanel.appendChild(aiRow);
+    app.appendChild(aiFab); app.appendChild(aiPanel);
+
+    aiFab.onclick = function() {
+      aiPanel.style.display = aiPanel.style.display === "flex" ? "none" : "flex";
+    };
+
+    function handleAIChat() {
+      var q = aiInp.value.trim();
+      if (!q) return;
+      var uDiv = mk("div", "ai-msg-usr"); uDiv.textContent = q; aiLog.appendChild(uDiv);
+      aiInp.value = "";
+      var low = q.toLowerCase();
+      var bDiv = mk("div", "ai-msg-bot");
+      var recIds = new Array();
+
+      if (low.indexOf("gpu") !== -1 || low.indexOf("sag") !== -1 || low.indexOf("rtx") !== -1) {
+        bDiv.textContent = "For heavy triple-fan GPUs, I recommend #2 Screw-Adjustable GPU Anti-Sag Pillar ($18, high-heat PETG up to 80°C) + #3 120mm Honeycomb Fan Grill ($14).";
+        recIds = new Array(2, 3);
+      } else if (low.indexOf("quest") !== -1 || low.indexOf("vr") !== -1 || low.indexOf("ps5") !== -1 || low.indexOf("console") !== -1) {
+        bDiv.textContent = "For Console & VR setups, #8 Meta Quest 3 Desk Stand ($24), #6 Dual Controller Tower ($22), and #9 PS5 Slim Wide-Stance Feet ($15) are our top picks!";
+        recIds = new Array(8, 6, 9);
+      } else if (low.indexOf("ship") !== -1 || low.indexOf("staten") !== -1 || low.indexOf("tax") !== -1) {
+        bDiv.textContent = "We ship to all 50 US states via USPS Ground Advantage for $5.99 (FREE on orders $50+), plus $0 Free Local Pickup in Staten Island! Sales tax is calculated automatically by your state.";
+      } else if (low.indexOf("head") !== -1 || low.indexOf("scan") !== -1 || low.indexOf("bust") !== -1) {
+        bDiv.textContent = "You can scan your head with KIRI Engine on Android/iPhone and order a Custom 3D Head-Scan Mini-Bust ($28 base) in our Custom Studio section!";
+      } else {
+        bDiv.textContent = "Our top creator combo is #1 WASD Keyboard Thumbstick Mod ($14), #5 Weighted Headset Tower ($22), and #16 Dual-Color 3D Gamertag Sign ($20). Tap below to add any to cart!";
+        recIds = new Array(1, 5, 16);
+      }
+
+      if (recIds.length > 0) {
+        var btnStrip = mk("div", "", "display:flex;gap:5px;flex-wrap:wrap;margin-top:6px;");
+        for (var r = 0; r < recIds.length; r++) {
+          (function(pid) {
+            var it = products.find(function(x) { return x.id === pid; });
+            if (!it) return;
+            var ab = mk("button", "btn-primary", "padding:4px 8px;font-size:0.72rem;");
+            ab.textContent = "+ #" + it.id + " ($" + it.price + ")";
+            ab.onclick = function() {
+              addToCart(it.id + "-" + it.name + "-MS Navy & Gold", it.name, "MS Navy & Gold", it.price, 1);
+              openCart();
+            };
+            btnStrip.appendChild(ab);
+          })(recIds[r]);
+        }
+        bDiv.appendChild(btnStrip);
+      }
+      aiLog.appendChild(bDiv);
+      aiLog.scrollTop = aiLog.scrollHeight;
+    }
+    aiSend.onclick = handleAIChat;
+    aiInp.onkeypress = function(e) { if (e.key === "Enter") handleAIChat(); };
+    var spinAngle = 0;
+    function openDetail(item) {
+      recentIDs = recentIDs.filter(function(x) { return x !== item.id; });
+      recentIDs.unshift(item.id);
+      if (recentIDs.length > 4) recentIDs.pop();
+      saveAllStorage();
+
+      var sc = colorSchemes[selectedColors[item.id]];
       var act = getActiveItemData(item);
-      var card = mk("div", "card");
-      card.onclick = function() { openDetail(item); };
+      detTitle.textContent = "#" + item.id + " " + act.displayName + " — $" + act.price + ".00";
+      detDesc.textContent = item.desc;
+      qSel.value = "1";
+      spinAngle = 0;
+      populateStage(detStage, item, sc, false);
 
-      var top = mk("div");
-      var stage = mk("div", "cad-stage");
-      populateStage(stage, item, scheme, true);
-      top.appendChild(stage);
+      rotBtn.onclick = function() {
+        spinAngle += 90;
+        var m = detStage.querySelector(".model-box");
+        if (m) m.style.transform = "rotate(" + spinAngle + "deg) scale(1.18)";
+      };
+      scaleBtn.onclick = function() {
+        alert("True-to-Life Scale Reference:\n\n• " + act.displayName + ": " + act.dims + "\n• Standard PS5 DualSense Controller: 160 x 106 x 66 mm\n• Standard 12oz Soda Can: 122 mm tall x 66 mm wide");
+      };
+      infillBtn.onclick = function() {
+        alert("Bambu Lab A1 Structural Strength:\n\n• Material: " + item.mat + " (" + (item.mat === "PETG" ? "High-Heat up to 80°C" : "Matte/Silk+ up to 55°C") + ")\n• Layer Height: 0.20mm Precision\n• Internal Infill: 25% Gyroid Honeycomb (Rated for 5+ lb load)");
+      };
 
-      var rRow = mk("div", "rating-row");
-      rRow.textContent = "★★★★★ " + item.rating.toFixed(1) + " • " + act.printTime;
-      top.appendChild(rRow);
-
-      var h3 = mk("h3");
-      h3.textContent = "#" + item.id + " " + act.displayName;
-      top.appendChild(h3);
-
-      var p = mk("p"); p.textContent = item.desc; top.appendChild(p);
-      card.appendChild(top);
-
-      var bot = mk("div");
-
+      detVarWrap.textContent = "";
       if (item.variants && item.variants.length > 0) {
+        var vLbl = mk("div", "swatch-label", "margin-top:8px;");
+        vLbl.textContent = "Select Style Option:";
+        detVarWrap.appendChild(vLbl);
         var vRow = mk("div", "variant-pills");
-        var shortLabels = new Array("Cyber Dragon ($18)", "Iron Man Helmet ($15)", "Hex Tiles 6-Pk ($20)");
         for (var v = 0; v < item.variants.length; v++) {
           (function(vIdx) {
             var vp = mk("button", "var-pill" + (vIdx === selectedVariants[item.id] ? " active" : ""));
-            vp.textContent = shortLabels[vIdx];
-            vp.onclick = function(e) {
-              e.stopPropagation();
+            vp.textContent = item.variants[vIdx].name + " ($" + item.variants[vIdx].price + ")";
+            vp.onclick = function() {
               selectedVariants[item.id] = vIdx;
               renderGrid();
+              openDetail(item);
             };
             vRow.appendChild(vp);
           })(v);
         }
-        bot.appendChild(vRow);
+        detVarWrap.appendChild(vRow);
       }
 
-      var lbl = mk("div", "swatch-label"); lbl.textContent = "Color: " + scheme.name; bot.appendChild(lbl);
-      var swRow = mk("div", "swatches");
-      for (var s = 0; s < colorSchemes.length; s++) {
-        (function(idx) {
-          var sw = mk("div", "swatch" + (idx === cIdx ? " active" : ""), "background:" + colorSchemes[idx].dot);
-          sw.title = colorSchemes[idx].name;
-          sw.onclick = function(e) {
-            e.stopPropagation();
-            selectedColors[item.id] = idx;
-            var sc = colorSchemes[idx];
-            populateStage(stage, item, sc, true);
-            lbl.textContent = "Color: " + sc.name;
-            var allSw = swRow.querySelectorAll(".swatch");
-            for (var k = 0; k < allSw.length; k++) allSw[k].classList.remove("active");
-            sw.classList.add("active");
-          };
-          swRow.appendChild(sw);
-        })(s);
+      detCustomWrap.textContent = "";
+      var engraveInp = null;
+      var livePreview = null;
+      if (item.customTag) {
+        var eg = mk("div", "form-group", "margin-top:8px;");
+        var el = mk("span", "", "display:block;font-size:0.8rem;font-weight:700;margin-bottom:4px;color:var(--gold-bright);");
+        el.textContent = "Live 3D Gamertag Preview:";
+        engraveInp = mk("input");
+        engraveInp.placeholder = "Type your gamertag (e.g., MS Gaming)...";
+        livePreview = mk("div", "", "margin-top:6px;padding:8px 12px;border-radius:8px;font-weight:900;text-align:center;letter-spacing:1px;border:2px solid var(--gold);background:" + sc.primary + ";color:" + sc.accent + ";");
+        livePreview.textContent = "YOUR GAMERTAG";
+        engraveInp.oninput = function() {
+          livePreview.textContent = engraveInp.value.trim() ? engraveInp.value.trim().toUpperCase() : "YOUR GAMERTAG";
+        };
+        eg.appendChild(el); eg.appendChild(engraveInp); eg.appendChild(livePreview);
+        detCustomWrap.appendChild(eg);
       }
-      bot.appendChild(swRow);
 
-      var foot = mk("div", "card-footer");
-      var pr = mk("div", "price");
-      pr.appendChild(document.createTextNode("$" + act.price + ".00"));
-      var sm = mk("small"); sm.textContent = "Pre-Launch Reserve"; pr.appendChild(sm);
-      var btn = mk("button", "btn-add"); btn.textContent = "+ Add to Cart";
-      btn.onclick = function(e) {
-        e.stopPropagation();
-        var sc = colorSchemes[selectedColors[item.id]];
+      if (item.id === 2) {
+        var gg = mk("div", "form-group", "margin-top:8px;");
+        var gl = mk("span", "", "display:block;font-size:0.8rem;font-weight:700;margin-bottom:4px;color:var(--gold-bright);");
+        gl.textContent = "GPU Sag Height Helper:";
+        var gSel = mk("select");
+        var gOpts = new Array("Select GPU Series -> Recommended Pillar Height", "RTX 4060 / 5060 Dual-Fan -> Set to 75mm", "RTX 4070 / 5070 Triple-Fan -> Set to 92mm", "RTX 4080 / 4090 / 5080 / 5090 -> Set to 108mm");
+        for (var g = 0; g < gOpts.length; g++) { var go = mk("option"); go.textContent = gOpts[g]; gSel.appendChild(go); }
+        gg.appendChild(gl); gg.appendChild(gSel);
+        detCustomWrap.appendChild(gg);
+      }
+
+      detSpecs.textContent = "";
+      function addSpec(label, val) {
+        var row = mk("div");
+        var b = mk("strong"); b.textContent = label; row.appendChild(b);
+        row.appendChild(document.createTextNode(val));
+        detSpecs.appendChild(row);
+      }
+      addSpec("Compatibility: ", item.compat);
+      addSpec("Selected Filament: ", sc.name + " (" + item.mat + ")");
+      addSpec("Print Time & Weight: ", act.printTime);
+      addSpec("Dimensions: ", act.dims);
+      addSpec("Price vs. Retail: ", "$" + act.price + ".00 (Retail $" + act.retail + ".00 — Save $" + (act.retail - act.price) + ")");
+
+      detAdd.onclick = function() {
         var latest = getActiveItemData(item);
-        addToCart(item.id + "-" + latest.displayName + "-" + sc.name, latest.displayName, sc.name, latest.price, 1);
+        var customNote = (engraveInp && engraveInp.value.trim()) ? (" [Tag: " + engraveInp.value.trim() + "]") : "";
+        var finalTitle = latest.displayName + customNote;
+        addToCart(item.id + "-" + finalTitle + "-" + sc.name, finalTitle, sc.name, latest.price, Number(qSel.value));
+        addXP(20);
+        detBack.style.display = "none";
         openCart();
       };
-      foot.appendChild(pr); foot.appendChild(btn); bot.appendChild(foot);
-      card.appendChild(bot);
-      grid.appendChild(card);
-    })(list[i]);
-  }
-}
 
-renderRecent();
-updateCartUI();
-renderGrid();
+      revBox.textContent = "";
+      var rh = mk("strong", "", "color:var(--gold-bright);display:block;margin-bottom:6px;");
+      rh.textContent = "Community Feedback & Requests (+15 XP per post)";
+      revBox.appendChild(rh);
+
+      var itemRevs = reviewsDB[item.id] || new Array({ user: "MS Gaming Lab", text: "Test-fitted & sliced for clean AMS multi-color printing." });
+      for (var r = 0; r < itemRevs.length; r++) {
+        var rp = mk("div", "", "margin-bottom:5px;font-size:0.8rem;color:var(--text-muted);");
+        rp.textContent = "★★★★★ " + itemRevs[r].user + ": " + itemRevs[r].text;
+        revBox.appendChild(rp);
+      }
+
+      var rForm = mk("div", "", "display:flex;gap:8px;margin-top:8px;");
+      var rInp = mk("input", "", "flex:1;padding:6px 10px;border-radius:6px;background:#0f172e;border:1px solid var(--border);color:#fff;font-size:0.8rem;");
+      rInp.placeholder = "Add a review or color request...";
+      var rBtn = mk("button", "btn-outline"); rBtn.textContent = "Post";
+      rBtn.onclick = function() {
+        if (!rInp.value.trim()) return;
+        if (!reviewsDB[item.id]) reviewsDB[item.id] = new Array({ user: "MS Gaming Lab", text: "Test-fitted & sliced for clean AMS multi-color printing." });
+        reviewsDB[item.id].push({ user: currentUser ? currentUser.gamertag : "Gamer", text: rInp.value.trim() });
+        addXP(15);
+        openDetail(item);
+      };
+      rForm.appendChild(rInp); rForm.appendChild(rBtn);
+      revBox.appendChild(rForm);
+
+      detBack.style.display = "flex";
+    }
+    function updateEstimate() {
+      var s = Number(document.getElementById("calcSize").value);
+      var m = Number(document.getElementById("calcMat").value);
+      var c = Number(document.getElementById("calcColor").value);
+      estOut.textContent = "$" + (s + m + c).toFixed(2);
+    }
+
+    var cats = new Array("All", "Wishlist", "PC & Keyboard", "Console & VR", "Desk & Streaming", "Collectibles");
+    var labels = new Array("All 20 Items", "♥ Wishlist (" + wishlist.length + ")", "PC & Keyboard", "Console & VR", "Desk & Streaming", "Collectibles");
+    for (var f = 0; f < cats.length; f++) {
+      (function(cat, lbl, idx) {
+        var b = mk("button", "filter-btn" + (idx === 0 ? " active" : ""));
+        b.textContent = lbl;
+        if (cat === "Wishlist") wishFilterBtnRef = b;
+        b.onclick = function() {
+          var all = filterBar.querySelectorAll(".filter-btn");
+          for (var j = 0; j < all.length; j++) all[j].classList.remove("active");
+          b.classList.add("active");
+          currentFilter = cat;
+          renderGrid();
+        };
+        filterBar.appendChild(b);
+      })(cats[f], labels[f], f);
+    }
+
+    function renderGrid() {
+      grid.textContent = "";
+      var list = products.filter(function(p) {
+        var matchCat = (currentFilter === "All") || (currentFilter === "Wishlist" && isWishlisted(p.id)) || (p.cat === currentFilter);
+        var variantText = "";
+        if (p.variants) {
+          for (var v = 0; v < p.variants.length; v++) variantText += " " + p.variants[v].name;
+        }
+        var blob = (p.name + " " + p.desc + " " + p.cat + variantText).toLowerCase();
+        var matchSearch = (!currentSearch || blob.indexOf(currentSearch) !== -1);
+        return matchCat && matchSearch;
+      });
+
+      if (currentSort === "low") list.sort(function(a, b) { return getActiveItemData(a).price - getActiveItemData(b).price; });
+      else if (currentSort === "high") list.sort(function(a, b) { return getActiveItemData(b).price - getActiveItemData(a).price; });
+      else if (currentSort === "rating") list.sort(function(a, b) { return b.rating - a.rating; });
+
+      if (list.length === 0) {
+        var emptyMsg = mk("p", "", "color:var(--text-muted);grid-column:1/-1;text-align:center;padding:30px;");
+        emptyMsg.textContent = currentFilter === "Wishlist" ? "Your Wishlist is empty! Tap ♥ on any card to save it here." : "No matching gear found.";
+        grid.appendChild(emptyMsg);
+        return;
+      }
+
+      for (var i = 0; i < list.length; i++) {
+        (function(item) {
+          var cIdx = selectedColors[item.id];
+          var scheme = colorSchemes[cIdx];
+          var act = getActiveItemData(item);
+          var card = mk("div", "card");
+          card.onclick = function() { openDetail(item); };
+
+          var top = mk("div");
+          var stage = mk("div", "cad-stage");
+          populateStage(stage, item, scheme, true);
+          top.appendChild(stage);
+
+          var rRow = mk("div", "rating-row");
+          rRow.textContent = "★★★★★ " + item.rating.toFixed(1) + " • " + act.printTime;
+          top.appendChild(rRow);
+
+          var h3 = mk("h3");
+          h3.textContent = "#" + item.id + " " + act.displayName;
+          top.appendChild(h3);
+
+          var p = mk("p"); p.textContent = item.desc; top.appendChild(p);
+          card.appendChild(top);
+
+          var bot = mk("div");
+
+          if (item.variants && item.variants.length > 0) {
+            var vRow = mk("div", "variant-pills");
+            var shortLabels = new Array("Cyber Dragon ($18)", "Iron Man Helmet ($15)", "Hex Tiles 6-Pk ($20)");
+            for (var v = 0; v < item.variants.length; v++) {
+              (function(vIdx) {
+                var vp = mk("button", "var-pill" + (vIdx === selectedVariants[item.id] ? " active" : ""));
+                vp.textContent = shortLabels[vIdx];
+                vp.onclick = function(e) {
+                  e.stopPropagation();
+                  selectedVariants[item.id] = vIdx;
+                  renderGrid();
+                };
+                vRow.appendChild(vp);
+              })(v);
+            }
+            bot.appendChild(vRow);
+          }
+
+          var lbl = mk("div", "swatch-label"); lbl.textContent = "Color: " + scheme.name; bot.appendChild(lbl);
+          var swRow = mk("div", "swatches");
+          for (var s = 0; s < colorSchemes.length; s++) {
+            (function(idx) {
+              var sw = mk("div", "swatch" + (idx === cIdx ? " active" : ""), "background:" + colorSchemes[idx].dot);
+              sw.title = colorSchemes[idx].name;
+              sw.onclick = function(e) {
+                e.stopPropagation();
+                selectedColors[item.id] = idx;
+                var sc = colorSchemes[idx];
+                populateStage(stage, item, sc, true);
+                lbl.textContent = "Color: " + sc.name;
+                var allSw = swRow.querySelectorAll(".swatch");
+                for (var k = 0; k < allSw.length; k++) allSw[k].classList.remove("active");
+                sw.classList.add("active");
+              };
+              swRow.appendChild(sw);
+            })(s);
+          }
+          bot.appendChild(swRow);
+
+          var foot = mk("div", "card-footer");
+          var pr = mk("div", "price");
+          pr.appendChild(document.createTextNode("$" + act.price + ".00"));
+          var sm = mk("small"); sm.textContent = "Retail $" + act.retail + " (Save $" + (act.retail - act.price) + ")"; pr.appendChild(sm);
+          var btn = mk("button", "btn-add"); btn.textContent = "+ Add to Cart";
+          btn.onclick = function(e) {
+            e.stopPropagation();
+            var sc = colorSchemes[selectedColors[item.id]];
+            var latest = getActiveItemData(item);
+            addToCart(item.id + "-" + latest.displayName + "-" + sc.name, latest.displayName, sc.name, latest.price, 1);
+            addXP(15);
+            openCart();
+          };
+          foot.appendChild(pr); foot.appendChild(btn); bot.appendChild(foot);
+          card.appendChild(bot);
+          grid.appendChild(card);
+        })(list[i]);
+      }
+    }
+
+    updateCartUI();
+    renderGrid();
   </script>
 </body>
 </html>
