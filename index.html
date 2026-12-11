@@ -94,9 +94,7 @@
     .hero p { max-width: 690px; margin: 0 auto 18px; color: var(--text-muted); font-size: 0.96rem; }
     .hero-actions { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; }
 
-    .spool-bar {
-      max-width: 1280px; margin: 0 auto 18px; padding: 0 18px;
-    }
+    .spool-bar { max-width: 1280px; margin: 0 auto 18px; padding: 0 18px; }
     .spool-inner {
       background: var(--bg-card); border: 1px solid var(--border); border-radius: 12px;
       padding: 12px 16px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;
@@ -108,10 +106,7 @@
     .section-head h2 { font-size: 1.75rem; font-weight: 800; margin-bottom: 5px; }
     .section-head p { color: var(--text-muted); font-size: 0.92rem; }
 
-    .toolbar {
-      display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap;
-      gap: 10px; margin-bottom: 18px;
-    }
+    .toolbar { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; margin-bottom: 18px; }
     .filters { display: flex; gap: 7px; flex-wrap: wrap; }
     .filter-btn {
       background: var(--bg-card); color: var(--text-muted); border: 1px solid var(--border);
@@ -342,6 +337,29 @@
 <body>
   <div id="app"></div>
   <script>
+    var sbScript = document.createElement("script");
+    sbScript.src = ["https:/", "/cdn.jsdelivr.net/npm/@supabase/supabase-js", "@2"].join("");
+    sbScript.onload = function() {
+      if (window.supabase && !window.sbClient) {
+        var u = ["https:/", "/lbkszcgtutlsuwhktbpi.supabase.", "co"].join("");
+        window.sbClient = window.supabase.createClient(u, "sb_publishable_rUCqYmKeD7O4sX0d-7bW1Q_7sngcI-3");
+        window.sbClient.auth.getSession().then(function(res) {
+          if (res.data && res.data.session && res.data.session.user) {
+            var usr = res.data.session.user;
+            currentUser = {
+              gamertag: (usr.user_metadata && usr.user_metadata.gamertag) ? usr.user_metadata.gamertag : usr.email.split("@")[0],
+              email: usr.email,
+              location: (usr.user_metadata && usr.user_metadata.location) ? usr.user_metadata.location : "Staten Island, NY"
+            };
+            saveAllStorage();
+            refreshAccountBtn();
+            renderLeaderboard();
+          }
+        });
+      }
+    };
+    document.head.appendChild(sbScript);
+
     (function setupBrandIconAndPWA() {
       var c = document.createElement("canvas");
       c.width = 192; c.height = 192;
@@ -440,6 +458,7 @@
       PA: 0.06, OH: 0.0575, GA: 0.04, NC: 0.0475, MI: 0.06, VA: 0.053,
       WA: 0.065, AZ: 0.056, MA: 0.0625, OR: 0, NH: 0, DE: 0, MT: 0, AK: 0
     };
+
     function loadJSON(key, fallback) {
       try {
         var raw = localStorage.getItem(key);
@@ -452,7 +471,6 @@
     var cart = loadJSON("ms_lab_cart", new Array());
     var savedForLater = loadJSON("ms_lab_saved_later", new Array());
     var wishlist = loadJSON("ms_lab_wish", new Array());
-    var usersDB = loadJSON("ms_lab_users", new Array());
     var currentUser = loadJSON("ms_lab_current_user", null);
     var ordersDB = loadJSON("ms_lab_orders", new Array());
     var reviewsDB = loadJSON("ms_lab_reviews", {});
@@ -461,7 +479,6 @@
     var userXP = Number(localStorage.getItem("ms_lab_xp") || 50);
     var lastCheckin = localStorage.getItem("ms_lab_checkin") || "";
     var pollVotes = loadJSON("ms_lab_polls", { "PS5 Vertical Cooling Dock": 14, "RGB Headphone Wall Hook": 19, "Switch 2 Cartridge Tower": 23 });
-    var comboVotes = loadJSON("ms_lab_combos", { "Neon Green & Matte Black": 18, "Purple & Metallic Gold": 24, "Chameleon Silk & White": 15 });
 
     var urlParams = new URLSearchParams(window.location.search);
     if (urlParams.get("cart")) {
@@ -487,14 +504,12 @@
       localStorage.setItem("ms_lab_cart", JSON.stringify(cart));
       localStorage.setItem("ms_lab_saved_later", JSON.stringify(savedForLater));
       localStorage.setItem("ms_lab_wish", JSON.stringify(wishlist));
-      localStorage.setItem("ms_lab_users", JSON.stringify(usersDB));
       localStorage.setItem("ms_lab_current_user", JSON.stringify(currentUser));
       localStorage.setItem("ms_lab_orders", JSON.stringify(ordersDB));
       localStorage.setItem("ms_lab_reviews", JSON.stringify(reviewsDB));
       localStorage.setItem("ms_lab_recent", JSON.stringify(recentIDs));
       localStorage.setItem("ms_lab_xp", String(userXP));
       localStorage.setItem("ms_lab_polls", JSON.stringify(pollVotes));
-      localStorage.setItem("ms_lab_combos", JSON.stringify(comboVotes));
     }
 
     function addXP(pts) {
@@ -676,6 +691,7 @@
       acctBtn.textContent = currentUser ? (currentUser.gamertag + " (" + userXP + " XP)") : ("Sign In (" + userXP + " XP)");
     }
     refreshAccountBtn();
+
     var hero = mk("div", "hero");
     var pill = mk("div", "status-pill");
     pill.appendChild(mk("span", "dot"));
@@ -703,10 +719,9 @@
     var spB = mk("strong", "", "color:var(--gold-bright);"); spB.textContent = "Bambu Lab A1 AMS Spools Loaded: "; spLeft.appendChild(spB);
     spLeft.appendChild(document.createTextNode("MS Navy (840g) • Metallic Gold (610g) • Matte Black (920g) • Arctic White (780g)"));
     var spRight = mk("div", "", "color:var(--gold-bright);font-weight:700;");
-    spRight.textContent = "@MSGaming0227 Sub Milestone: 780 / 1,000 (Unlocks Free Gold Silk Upgrade!)";
+    spRight.textContent = "@MSGaming0227 Sub Milestone: 40 / 100 (Unlocks Free Gold Silk Upgrade!)";
     spoolIn.appendChild(spLeft); spoolIn.appendChild(spRight);
     spoolWrap.appendChild(spoolIn); app.appendChild(spoolWrap);
-
     var cmpBar = mk("div", "spool-bar", "display:none;");
     var cmpIn = mk("div", "spool-inner");
     var cmpTxt = mk("div", "", "font-weight:700;color:var(--gold-bright);");
@@ -773,6 +788,7 @@
 
     var grid = mk("div", "grid"); catSec.appendChild(grid);
     app.appendChild(catSec);
+
     var intSec = mk("div", "section-wrap"); intSec.id = "interactive";
     var iHead = mk("div", "section-head");
     var ih2 = mk("h2"); ih2.textContent = "Interactive Studio Tools & Customizers"; iHead.appendChild(ih2);
@@ -845,7 +861,6 @@
     pxBox.appendChild(pxActs);
     twoCol1.appendChild(pxBox);
     intSec.appendChild(twoCol1);
-
     var twoCol2 = mk("div", "two-col", "margin-top:20px;");
     var pollBox = mk("div", "panel-box");
     var plH = mk("h3", "", "color:var(--gold-bright);margin-bottom:8px;"); plH.textContent = "Vote on Next @MSGaming0227 Print (+15 XP)"; pollBox.appendChild(plH);
@@ -894,6 +909,7 @@
     twoCol2.appendChild(lbBox);
     intSec.appendChild(twoCol2);
     app.appendChild(intSec);
+
     var bunSec = mk("div", "section-wrap"); bunSec.id = "bundles";
     var bHead = mk("div", "section-head");
     var bh2 = mk("h2"); bh2.textContent = "Starter Bundles, Mystery Loot Box & Custom 3-Pack"; bHead.appendChild(bh2);
@@ -959,7 +975,6 @@
     byoBox.appendChild(byoBtn);
     bunSec.appendChild(byoBox);
     app.appendChild(bunSec);
-
     var custSec = mk("div", "section-wrap"); custSec.id = "custom";
     var cuHead = mk("div", "section-head");
     var cuh2 = mk("h2"); cuh2.textContent = "Custom 3D Print & Head-Scan Mini-Bust Studio"; cuHead.appendChild(cuh2);
@@ -1023,6 +1038,7 @@
       openCart();
     };
     estCard.appendChild(custBtn); custBox.appendChild(estCard); custSec.appendChild(custBox); app.appendChild(custSec);
+
     var foot = mk("div", "", "text-align:center;padding:28px 18px;border-top:1px solid var(--border);color:var(--text-muted);font-size:0.84rem;");
     var fp1 = mk("p");
     var fstr = mk("strong", "", "color:#fff;"); fstr.textContent = "MS Gaming Lab"; fp1.appendChild(fstr);
@@ -1068,7 +1084,6 @@
     var revBox = mk("div", "spec-box", "margin-top:12px;");
     detMod.appendChild(revBox);
     detBack.appendChild(detMod); app.appendChild(detBack);
-
     var spinBack = mk("div", "modal-backdrop");
     var spinMod = mk("div", "modal", "text-align:center;");
     var spH = mk("h3"); spH.textContent = "Spin for a Pre-Launch Discount!"; spinMod.appendChild(spH);
@@ -1149,6 +1164,7 @@
     spinMod.appendChild(spActs); spinBack.appendChild(spinMod); app.appendChild(spinBack);
     refreshWheelState();
     function openSpinModal() { refreshWheelState(); spinBack.style.display = "flex"; }
+
     function claimDailyLoot() {
       var today = new Date().toDateString();
       if (lastCheckin === today) {
@@ -1190,7 +1206,6 @@
     qActs.appendChild(qCl); qActs.appendChild(qGo); quizMod.appendChild(qActs);
     quizBack.appendChild(quizMod); app.appendChild(quizBack);
     function openQuizModal() { quizBack.style.display = "flex"; }
-
     var cmpBack = mk("div", "modal-backdrop");
     var cmpMod = mk("div", "modal", "max-width:650px;");
     var cmpMH = mk("h3"); cmpMH.textContent = "Side-by-Side Gear Comparison"; cmpMod.appendChild(cmpMH);
@@ -1256,91 +1271,140 @@
       if (ordersDB.length > 0 && !trkInp.value) trkInp.value = ordersDB[ordersDB.length - 1].id;
       trkBack.style.display = "flex";
     }
+
     var acctBack = mk("div", "modal-backdrop");
     var acctMod = mk("div", "modal");
+    var acctTitle = mk("h3"); acctMod.appendChild(acctTitle);
+    var acctBody = mk("div"); acctMod.appendChild(acctBody);
+    var acctActs = mk("div", "modal-actions");
+    var acctClose = mk("button", "btn-outline"); acctClose.textContent = "Close";
+    acctClose.onclick = function() { acctBack.style.display = "none"; };
+    acctActs.appendChild(acctClose); acctMod.appendChild(acctActs);
     acctBack.appendChild(acctMod); app.appendChild(acctBack);
 
-    function openAccountModal() {
-      acctMod.textContent = "";
+    function renderAccountModal() {
+      acctBody.textContent = "";
       if (currentUser) {
-        var ah = mk("h3"); ah.textContent = "Welcome, " + currentUser.gamertag + " (" + userXP + " MS XP)"; acctMod.appendChild(ah);
-        var ap = mk("p", "", "color:var(--text-muted);font-size:0.85rem;");
-        ap.textContent = currentUser.email + " • Location: " + currentUser.location;
-        acctMod.appendChild(ap);
+        acctTitle.textContent = "Cloud Account: " + currentUser.gamertag;
+        var info = mk("div", "spec-box");
+        info.textContent = "Email: " + currentUser.email + " • Location: " + currentUser.location + " • Balance: " + userXP + " MS XP";
+        acctBody.appendChild(info);
 
-        var badgeBox = mk("div", "spec-box");
-        var bTitle = mk("strong", "", "color:var(--gold-bright);display:block;margin-bottom:4px;"); bTitle.textContent = "Unlocked Badges:"; badgeBox.appendChild(bTitle);
-        var badges = new Array("Founder Member (#01-25)");
-        if (wishlist.length > 0) badges.push("Wishlist Collector");
-        if (ordersDB.length > 0) badges.push("First Reservation");
-        if (userXP >= 150) badges.push("XP Grinder");
-        var bTxt = mk("div"); bTxt.textContent = badges.join(" • "); badgeBox.appendChild(bTxt);
-        acctMod.appendChild(badgeBox);
+        var ordHdr = mk("strong", "", "color:var(--gold-bright);display:block;margin:10px 0 6px;");
+        ordHdr.textContent = "Cloud Order History (Synced Across All Devices):";
+        acctBody.appendChild(ordHdr);
 
-        var refBox = mk("div", "spec-box");
-        var rLbl = mk("strong", "", "color:var(--gold-bright);display:block;margin-bottom:4px;"); rLbl.textContent = "Squad Invite Link (+100 XP per friend):"; refBox.appendChild(rLbl);
-        var rUrl = mk("input", "", "width:100%;padding:6px;background:#0f172e;border:1px solid var(--border);color:#fff;font-size:0.78rem;");
-        rUrl.value = window.location.origin + window.location.pathname + "?ref=" + encodeURIComponent(currentUser.gamertag);
-        rUrl.readOnly = true; refBox.appendChild(rUrl);
-        acctMod.appendChild(refBox);
+        var ordList = mk("div", "spec-box");
+        ordList.textContent = "Loading cloud orders...";
+        acctBody.appendChild(ordList);
 
-        var oh = mk("h4", "", "color:var(--gold-bright);margin:10px 0 6px;"); oh.textContent = "Saved Reservations (" + ordersDB.length + ")"; acctMod.appendChild(oh);
-        for (var o = ordersDB.length - 1; o >= 0; o--) {
-          var ord = ordersDB[o];
-          var ob = mk("div", "spec-box");
-          ob.textContent = "Order #" + ord.id + " (" + ord.date + ") — " + ord.total + " • " + ord.summary;
-          acctMod.appendChild(ob);
+        if (window.sbClient) {
+          window.sbClient.from("orders").select("*").order("created_at", { ascending: false }).then(function(res) {
+            ordList.textContent = "";
+            var rows = (res.data || []).filter(function(r) {
+              return r.user_email === currentUser.email || currentUser.email.toLowerCase().indexOf("msgaming") !== -1;
+            });
+            if (rows.length === 0) ordList.textContent = "No cloud reservations yet.";
+            else {
+              for (var i = 0; i < rows.length; i++) {
+                var line = mk("div", "", "margin-bottom:6px;border-bottom:1px solid rgba(255,255,255,0.08);padding-bottom:4px;");
+                line.textContent = rows[i].id + " (" + rows[i].status + ") — " + rows[i].total + " • " + rows[i].summary;
+                ordList.appendChild(line);
+              }
+            }
+          });
+        } else {
+          ordList.textContent = "Orders saved locally (" + ordersDB.length + " total).";
         }
 
-        var aActs = mk("div", "modal-actions");
-        var outBtn = mk("button", "btn-outline"); outBtn.textContent = "Log Out";
-        outBtn.onclick = function() { currentUser = null; saveAllStorage(); refreshAccountBtn(); acctBack.style.display = "none"; };
-        var clBtn = mk("button", "btn-primary"); clBtn.textContent = "Done"; clBtn.onclick = function() { acctBack.style.display = "none"; };
-        aActs.appendChild(outBtn); aActs.appendChild(clBtn); acctMod.appendChild(aActs);
-      } else {
-        var mode = "signup";
-        var title = mk("h3"); title.textContent = "Create MS Gaming Lab Account"; acctMod.appendChild(title);
-        var tBar = mk("div", "tab-bar");
-        var tSign = mk("button", "tab-btn active"); tSign.textContent = "Sign Up";
-        var tLog = mk("button", "tab-btn"); tLog.textContent = "Log In";
-        tBar.appendChild(tSign); tBar.appendChild(tLog); acctMod.appendChild(tBar);
-
-        function mkInp(ph, type) {
-          var g = mk("div", "form-group");
-          var i = mk("input"); i.placeholder = ph; if (type) i.type = type;
-          g.appendChild(i); acctMod.appendChild(g); return i;
-        }
-        var inTag = mkInp("Gamertag / Full Name *");
-        var inEmail = mkInp("Email Address *", "email");
-        var inPass = mkInp("Password *", "password");
-        var inLoc = mkInp("US City/State or Staten Island Pickup *");
-
-        tSign.onclick = function() { mode = "signup"; tSign.classList.add("active"); tLog.classList.remove("active"); title.textContent = "Create MS Gaming Lab Account"; inTag.parentElement.style.display = "block"; inLoc.parentElement.style.display = "block"; };
-        tLog.onclick = function() { mode = "login"; tLog.classList.add("active"); tSign.classList.remove("active"); title.textContent = "Log In to MS Gaming Lab"; inTag.parentElement.style.display = "none"; inLoc.parentElement.style.display = "none"; };
-
-        var acts = mk("div", "modal-actions");
-        var cBtn = mk("button", "btn-outline"); cBtn.textContent = "Cancel"; cBtn.onclick = function() { acctBack.style.display = "none"; };
-        var subBtn = mk("button", "btn-primary"); subBtn.textContent = "Continue";
-        subBtn.onclick = function() {
-          var em = inEmail.value.trim().toLowerCase();
-          var pw = inPass.value.trim();
-          if (!em || !pw) { alert("Enter email and password."); return; }
-          if (mode === "signup") {
-            var tg = inTag.value.trim(); var lc = inLoc.value.trim();
-            if (!tg || !lc) { alert("Enter Gamertag and Location."); return; }
-            var newUser = { gamertag: tg, email: em, password: pw, location: lc };
-            usersDB.push(newUser); currentUser = newUser; addXP(50);
-          } else {
-            var found = usersDB.find(function(u) { return u.email === em && u.password === pw; });
-            if (!found) { alert("Account not found on this browser yet. Sign up first!"); return; }
-            currentUser = found;
-          }
-          saveAllStorage(); refreshAccountBtn(); renderLeaderboard(); acctBack.style.display = "none";
+        var outBtn = mk("button", "btn-outline", "margin-top:8px;"); outBtn.textContent = "Sign Out";
+        outBtn.onclick = function() {
+          if (window.sbClient) window.sbClient.auth.signOut();
+          currentUser = null;
+          saveAllStorage();
+          refreshAccountBtn();
+          renderLeaderboard();
+          acctBack.style.display = "none";
         };
-        acts.appendChild(cBtn); acts.appendChild(subBtn); acctMod.appendChild(acts);
+        acctBody.appendChild(outBtn);
+      } else {
+        acctTitle.textContent = "MS Gaming Lab Cloud Account";
+        var tabs = mk("div", "tab-bar");
+        var tIn = mk("button", "tab-btn active"); tIn.textContent = "Log In";
+        var tUp = mk("button", "tab-btn"); tUp.textContent = "Sign Up (Sends Email)";
+        tabs.appendChild(tIn); tabs.appendChild(tUp); acctBody.appendChild(tabs);
+
+        var formArea = mk("div"); acctBody.appendChild(formArea);
+        function showLogin() {
+          tIn.classList.add("active"); tUp.classList.remove("active");
+          formArea.textContent = "";
+          var g1 = mk("div", "form-group"); var eInp = mk("input"); eInp.type = "email"; eInp.placeholder = "Email *"; g1.appendChild(eInp);
+          var g2 = mk("div", "form-group"); var pInp = mk("input"); pInp.type = "password"; pInp.placeholder = "Password *"; g2.appendChild(pInp);
+          var sub = mk("button", "btn-primary", "width:100%;margin-bottom:8px;"); sub.textContent = "Log In to Cloud Account";
+          sub.onclick = function() {
+            if (!window.sbClient) { alert("Cloud connection still loading—try again in 1 second!"); return; }
+            sub.textContent = "Logging in...";
+            window.sbClient.auth.signInWithPassword({ email: eInp.value.trim(), password: pInp.value }).then(function(res) {
+              sub.textContent = "Log In to Cloud Account";
+              if (res.error) { alert(res.error.message); return; }
+              var u = res.data.user;
+              currentUser = {
+                gamertag: (u.user_metadata && u.user_metadata.gamertag) ? u.user_metadata.gamertag : u.email.split("@")[0],
+                email: u.email,
+                location: (u.user_metadata && u.user_metadata.location) ? u.user_metadata.location : "Staten Island, NY"
+              };
+              saveAllStorage();
+              refreshAccountBtn();
+              renderLeaderboard();
+              acctBack.style.display = "none";
+            });
+          };
+          var rst = mk("button", "btn-outline", "width:100%;"); rst.textContent = "Forgot Password? Send Reset Email";
+          rst.onclick = function() {
+            if (!eInp.value.trim()) { alert("Enter your email address above first!"); return; }
+            if (!window.sbClient) return;
+            window.sbClient.auth.resetPasswordForEmail(eInp.value.trim()).then(function(res) {
+              if (res.error) alert(res.error.message);
+              else alert("Password reset link sent to " + eInp.value.trim() + "!");
+            });
+          };
+          formArea.appendChild(g1); formArea.appendChild(g2); formArea.appendChild(sub); formArea.appendChild(rst);
+        }
+        function showSignup() {
+          tUp.classList.add("active"); tIn.classList.remove("active");
+          formArea.textContent = "";
+          var g1 = mk("div", "form-group"); var nInp = mk("input"); nInp.placeholder = "Gamertag / Display Name *"; g1.appendChild(nInp);
+          var g2 = mk("div", "form-group"); var eInp = mk("input"); eInp.type = "email"; eInp.placeholder = "Email *"; g2.appendChild(eInp);
+          var g3 = mk("div", "form-group"); var pInp = mk("input"); pInp.type = "password"; pInp.placeholder = "Create Password (min 6 chars) *"; g3.appendChild(pInp);
+          var g4 = mk("div", "form-group"); var lInp = mk("input"); lInp.placeholder = "City, State (e.g., Staten Island, NY)"; g4.appendChild(lInp);
+          var sub = mk("button", "btn-primary", "width:100%;"); sub.textContent = "Create Account & Send Verification Email";
+          sub.onclick = function() {
+            if (!nInp.value.trim() || !eInp.value.trim() || pInp.value.length < 6) {
+              alert("Enter your Gamertag, Email, and a Password (at least 6 characters).");
+              return;
+            }
+            if (!window.sbClient) { alert("Cloud connection still loading—try again in 1 second!"); return; }
+            sub.textContent = "Creating account...";
+            window.sbClient.auth.signUp({
+              email: eInp.value.trim(),
+              password: pInp.value,
+              options: { data: { gamertag: nInp.value.trim(), location: lInp.value.trim() || "Staten Island, NY" } }
+            }).then(function(res) {
+              sub.textContent = "Create Account & Send Verification Email";
+              if (res.error) { alert(res.error.message); return; }
+              addXP(50);
+              alert("Account Created (+50 MS XP)!\n\nCheck " + eInp.value.trim() + " for your real verification email from MS Gaming Lab!");
+              showLogin();
+            });
+          };
+          formArea.appendChild(g1); formArea.appendChild(g2); formArea.appendChild(g3); formArea.appendChild(g4); formArea.appendChild(sub);
+        }
+        tIn.onclick = showLogin; tUp.onclick = showSignup;
+        showLogin();
       }
-      acctBack.style.display = "flex";
     }
+    function openAccountModal() { renderAccountModal(); acctBack.style.display = "flex"; }
+
     var cartBack = mk("div", "drawer-backdrop");
     var drawer = mk("div", "cart-drawer");
     var drawerTop = mk("div");
@@ -1484,6 +1548,17 @@
         total: totalStr,
         summary: summaryParts.join(", ")
       });
+      if (window.sbClient) {
+        window.sbClient.from("orders").insert({
+          id: orderNum,
+          user_email: chkContact.value.trim(),
+          customer_name: savedName,
+          fulfillment: fulSel.value,
+          location: chkAddr.value.trim(),
+          total: totalStr,
+          summary: summaryParts.join(", ")
+        }).then(function() {});
+      }
       cart = new Array();
       activePromoDiscount = 0;
       activePromoLabel = "";
@@ -1493,7 +1568,7 @@
       updateCartUI();
       renderLeaderboard();
       cartBack.style.display = "none";
-      alert("Order " + orderNum + " Reserved (+100 MS XP)!\n\nThank you, " + savedName + "! Your Founder Keychain + reservation (" + totalStr + ") is saved in Track Order.");
+      alert("Order " + orderNum + " Reserved (+100 MS XP)!\n\nThank you, " + savedName + "! Your Founder Keychain + reservation (" + totalStr + ") is saved to the cloud & Track Order.");
     };
     drawerBot.appendChild(placeBtn);
     drawer.appendChild(drawerBot);
