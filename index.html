@@ -1712,35 +1712,31 @@
       aiPanel.style.display = aiPanel.style.display === "flex" ? "none" : "flex";
     };
 
-    function handleAIChat() {
+       function handleAIChat() {
       var q = aiInp.value.trim();
       if (!q) return;
       var uDiv = mk("div", "ai-msg-usr"); uDiv.textContent = q; aiLog.appendChild(uDiv);
       aiInp.value = "";
-      var low = q.toLowerCase();
       var bDiv = mk("div", "ai-msg-bot");
-      var recIds = new Array();
+      bDiv.textContent = "Thinking with Gemini...";
+      aiLog.appendChild(bDiv);
+      aiLog.scrollTop = aiLog.scrollHeight;
 
-      if (low.indexOf("gpu") !== -1 || low.indexOf("sag") !== -1 || low.indexOf("rtx") !== -1) {
-        bDiv.textContent = "For heavy triple-fan GPUs, I recommend #2 Screw-Adjustable GPU Anti-Sag Pillar ($18, high-heat PETG up to 80°C) + #3 120mm Honeycomb Fan Grill ($14).";
-        recIds = new Array(2, 3);
-      } else if (low.indexOf("quest") !== -1 || low.indexOf("vr") !== -1 || low.indexOf("ps5") !== -1 || low.indexOf("console") !== -1) {
-        bDiv.textContent = "For Console & VR setups, #8 Meta Quest 3 Desk Stand ($24), #6 Dual Controller Tower ($22), and #9 PS5 Slim Wide-Stance Feet ($15) are our top picks!";
-        recIds = new Array(8, 6, 9);
-      } else if (low.indexOf("ship") !== -1 || low.indexOf("staten") !== -1 || low.indexOf("tax") !== -1) {
-        bDiv.textContent = "We ship to all 50 US states via USPS Ground Advantage for $5.99 (FREE on orders $50+), plus $0 Free Local Pickup in Staten Island! Sales tax is calculated automatically by your state.";
-      } else if (low.indexOf("head") !== -1 || low.indexOf("scan") !== -1 || low.indexOf("bust") !== -1) {
-        bDiv.textContent = "You can scan your head with KIRI Engine on Android/iPhone and order a Custom 3D Head-Scan Mini-Bust ($28 base) in our Custom Studio section!";
-      } else {
-        bDiv.textContent = "Our top creator combo is #1 WASD Keyboard Thumbstick Mod ($14), #5 Weighted Headset Tower ($22), and #16 Dual-Color 3D Gamertag Sign ($20). Tap below to add any to cart!";
-        recIds = new Array(1, 5, 16);
-      }
+      var catalogSummary = products.map(function(p) {
+        return "#" + p.id + " " + p.name + " ($" + p.price + ", " + p.mat + ", " + p.cat + ")";
+      }).join("; ");
 
-      if (recIds.length > 0) {
+      function attachQuickButtons(text) {
+        var matches = text.match(/#([1-9]|1[0-9]|20)\b/g);
+        if (!matches) return;
+        var seen = {};
         var btnStrip = mk("div", "", "display:flex;gap:5px;flex-wrap:wrap;margin-top:6px;");
-        for (var r = 0; r < recIds.length; r++) {
-          (function(pid) {
-            var it = products.find(function(x) { return x.id === pid; });
+        for (var m = 0; m < matches.length; m++) {
+          var pid = Number(matches[m].replace("#", ""));
+          if (seen[pid]) continue;
+          seen[pid] = true;
+          (function(id) {
+            var it = products.find(function(x) { return x.id === id; });
             if (!it) return;
             var ab = mk("button", "btn-primary", "padding:4px 8px;font-size:0.72rem;");
             ab.textContent = "+ #" + it.id + " ($" + it.price + ")";
@@ -1749,12 +1745,33 @@
               openCart();
             };
             btnStrip.appendChild(ab);
-          })(recIds[r]);
+          })(pid);
         }
         bDiv.appendChild(btnStrip);
       }
-      aiLog.appendChild(bDiv);
-      aiLog.scrollTop = aiLog.scrollHeight;
+
+      if (window.sbClient) {
+        window.sbClient.functions.invoke("ms-lab-ai", {
+          body: { prompt: q, catalogSummary: catalogSummary }
+        }).then(function(res) {
+          if (res.data && res.data.reply) {
+            bDiv.textContent = res.data.reply;
+            attachQuickButtons(res.data.reply);
+          } else {
+            bDiv.textContent = "For heavy GPUs try #2 ($18), for Quest 3 try #8 ($24), or for PC setups try #1 ($14) & #5 ($22)!";
+            attachQuickButtons(bDiv.textContent);
+          }
+          aiLog.scrollTop = aiLog.scrollHeight;
+        }).catch(function() {
+          bDiv.textContent = "Top picks: #1 WASD Thumbstick ($14), #2 GPU Anti-Sag Pillar ($18), and #8 Meta Quest 3 Stand ($24)!";
+          attachQuickButtons(bDiv.textContent);
+        });
+      } else {
+        bDiv.textContent = "Top picks: #1 WASD Thumbstick ($14), #2 GPU Anti-Sag Pillar ($18), and #8 Meta Quest 3 Stand ($24)!";
+        attachQuickButtons(bDiv.textContent);
+      }
+    }
+
     }
     aiSend.onclick = handleAIChat;
     aiInp.onkeypress = function(e) { if (e.key === "Enter") handleAIChat(); };
